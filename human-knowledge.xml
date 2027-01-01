@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-31T19:11:00+00:00</updated>
+  <updated>2027-01-01T15:13:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Bert Hubert Discusses the Decline of Serious Software Development in New Essay</title>
+    <link href="https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/" rel="alternate" />
+    <id>https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/::v242</id>
+    <published>2027-01-01T15:13:00+00:00</published>
+    <updated>2027-01-01T15:13:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fbookafy.com%2Fwp-content%2Fuploads%2F2025%2F01%2F8e246020-b38f-4825-8962-b0fd22c8ba7a.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/">berthub.eu</a> | <a href="https://lobste.rs/s/wptag8/how_software_development_lost_its_way_how">lobsters</a></small></p><hr/><p>In a recent essay, software developer Bert Hubert argues that the widespread adoption of AI-generated code threatens the foundation of long-lived software systems. He contends that programming inherently requires human understanding, a critical element lost when developers rely on automated tools to write and manage complex codebases without reading them.</p><p>Hubert notes that software development was already burdened by excessive complexity and dependencies before the rise of AI. While large language models produce impressive short-term outputs, they lack persistent project comprehension, creating severe risks for critical infrastructure and leaving developers unprepared to troubleshoot future system failures.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fbookafy.com%2Fwp-content%2Fuploads%2F2025%2F01%2F8e246020-b38f-4825-8962-b0fd22c8ba7a.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Jan 2027, 20:55 UTC | #31628</small>]]></content>
+  </entry>
   <entry>
     <title>Philosopher Sam Baron Argues Time Is the Enabler of Causation and Change</title>
     <link href="https://theconversation.com/what-is-time-a-philosopher-explains-296145" rel="alternate" />
@@ -172,14 +181,5 @@
     <updated>2026-12-28T07:32:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.comet.com%2Fsite%2Fwp-content%2Fuploads%2F2025%2F07%2Fpretraining_tokens_log_plot_legend_title-1-1024x607.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/">joshstrange.com</a> | <a href="https://news.ycombinator.com/item?id=51074546">hacker news</a></small></p><hr/><p>In a recent essay, writer Josh Strange examines how major artificial intelligence labs like Anthropic and OpenAI are implementing restrictive usage policies under the guise of safety. These new rules explicitly ban users from employing frontier models for pre-training or building competing alternatives, effectively pulling up the ladder behind them.</p><p>Strange argues that such anti-competitive measures exacerbate societal divides by concentrating powerful capabilities exclusively within large tech companies and elite partners. He warns that restricting access to advanced language models threatens technological innovation, fosters corporate and government surveillance, and ultimately endangers open-weight models as the last bastion of digital freedom.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.comet.com%2Fsite%2Fwp-content%2Fuploads%2F2025%2F07%2Fpretraining_tokens_log_plot_legend_title-1-1024x607.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>28 Dec 2026, 01:30 UTC | #31334 | h85</small>]]></content>
-  </entry>
-  <entry>
-    <title>Gamay Rangers and Scientists Collaborate on Marine Research in Sydney</title>
-    <link href="https://theconversation.com/indigenous-rangers-and-scientists-have-joined-forces-to-care-for-a-vast-patch-of-sea-country-296923" rel="alternate" />
-    <id>https://theconversation.com/indigenous-rangers-and-scientists-have-joined-forces-to-care-for-a-vast-patch-of-sea-country-296923::v242</id>
-    <published>2026-12-27T18:42:00+00:00</published>
-    <updated>2026-12-27T18:42:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F776142%2Foriginal%2Ffile-20261204-62-del8vt.JPG%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/indigenous-rangers-and-scientists-have-joined-forces-to-care-for-a-vast-patch-of-sea-country-296923">theconversation.com</a></small></p><hr/><p>Indigenous Gamay Rangers and university scientists are conducting joint marine research off the coast of Sydney, collecting seawater samples near Brown's Mountain. The team uses environmental DNA (eDNA) sampling to detect local marine biodiversity, tracking species like humpback whales and dolphins without needing direct visual sightings.</p><p>This ongoing collaboration supports long-term marine conservation and provides hands-on research experience for the Gamay Ranger team. Integrating traditional Indigenous knowledge systems with modern scientific methods helps communities manage Sea Country, inform policy decisions, and better understand how coastal ecosystems respond to environmental pressures like climate change.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F776142%2Foriginal%2Ffile-20261204-62-del8vt.JPG%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>27 Dec 2026, 23:50 UTC | #31318</small>]]></content>
   </entry>
 </feed>

@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Bert Hubert Discusses the Decline of Serious Software Development in New Essay</h2>
+<a name="story-31628"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbookafy.com%2Fwp-content%2Fuploads%2F2025%2F01%2F8e246020-b38f-4825-8962-b0fd22c8ba7a.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>In a recent essay, software developer Bert Hubert argues that the widespread adoption of AI-generated code threatens the foundation of long-lived software systems. He contends that programming inherently requires human understanding, a critical element lost when developers rely on automated tools to write and manage complex codebases without reading them.</p><p>Hubert notes that software development was already burdened by excessive complexity and dependencies before the rise of AI. While large language models produce impressive short-term outputs, they lack persistent project comprehension, creating severe risks for critical infrastructure and leaving developers unprepared to troubleshoot future system failures.</p>
+<p>Jan 1 · <a href="https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/">berthub.eu</a> | <a href="https://lobste.rs/s/wptag8/how_software_development_lost_its_way_how">lobsters</a></p>
+<br clear="all" />
+
 <h2>Philosopher Sam Baron Argues Time Is the Enabler of Causation and Change</h2>
 <a name="story-31582"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.unicist-school.org%2Fcomplexity-sciences%2Fwp-content%2Fuploads%2F2024%2F03%2FTime2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Philosophers Sam Baron and Floris Eskens propose a functional account of time, arguing that time is "the great enabler" rather than a single fixed entity. By defining time through its role in making causation and change possible, they accommodate multiple historical frameworks from Isaac Newton, Albert Einstein, and dynamic theorists.</p><p>This perspective suggests that time remains resilient even at the most fundamental levels of physics where traditional chronological models break down. Because conscious experiences and physical interactions inherently rely on causal processes and dynamical evolution, the functional presence of time persists regardless of changing scientific paradigms and physical models.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-31373"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F775204%2Foriginal%2Ffile-20261201-62-xkxxng.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Geroscientist Paul D. Chantler examines the biological mechanisms of aging and argues that cardiovascular aging can be slowed or partially reversed. While chronological age indicates time passed, biological age reflects organ health, with arterial stiffening and cardiac thickening serving as early markers of physical decline.</p><p>Although genetics accounts for roughly half of human lifespan variation, lifestyle factors like regular aerobic exercise, proper sleep, and stress management significantly impact healthspan. Cardiorespiratory fitness remains a strong predictor of life expectancy, helping mitigate age-related organ deterioration and reduce the risk of heart failure.</p>
 <p>Dec 28 · <a href="https://theconversation.com/is-it-possible-to-slow-or-reverse-aging-when-it-comes-to-your-heart-the-answer-is-yes-296117">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>Mathias Klang Examines How Fitness Trackers Substitute Scores for Health Goals</h2>
-<a name="story-31374"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F778512%2Foriginal%2Ffile-20261214-62-xe4m28.jpeg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Fitness trackers increasingly replace actual health and well-being goals with quantified metrics like sleep scores, step counts, and recovery indicators. Writing for The Conversation, researcher Mathias Klang argues that these precise numbers create arbitrary pass-fail tests that cause technostress and erode users' trust in their own bodies.</p><p>While wearable devices can initially motivate users to increase physical activity, engagement-driven software relies on streaks and scores to maintain daily usage. This dynamic can lead to obsessive tracking behaviors known as orthosomnia, where individuals prioritize device metrics over personal rest, bodily intuition, and social experiences.</p>
-<p>Dec 28 · <a href="https://theconversation.com/fitness-trackers-substitute-scores-for-health-goals-stressing-users-and-undermining-their-judgment-297602">theconversation.com</a></p>
 <br clear="all" />
 
 ---
