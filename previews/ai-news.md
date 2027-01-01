@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Grok 5 Scores 60 on Artificial Analysis Intelligence Index</h2>
+<a name="story-31594"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F6vfeftx9%2Farticles%2Feea4ef9143fcff2943d1383c103f3d9443b7f36f-2232x1036.png%3Fw%3D1200%26auto%3Dformat&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Artificial Analysis evaluated Grok 5, awarding it a score of 60 on the Intelligence Index, a 25-point improvement over Grok 4.7. The model secured the top position on the AA-Briefcase benchmark for agentic knowledge work with an 1822 Elo rating, showing substantial gains in terminal use and scientific reasoning capabilities.</p><p>Grok 5 features a 500,000-token context window and provides significant cost-efficiency improvements, reducing task costs by up to 89% compared to its predecessor. While outperforming earlier versions across most metrics, it ranks behind models from Anthropic and OpenAI on the overall index, and is currently available via the SpaceX platform.</p>
+<p>Jan 1 · <a href="https://artificialanalysis.ai/articles/grok-5">artificialanalysis.ai</a></p>
+<br clear="all" />
+
 <h2>SpaceX Super Intelligence Releases Grok 5 in Beta</h2>
 <a name="story-31591"><img src="https://wsrv.nl/?url=https%3A%2F%2Faigptjournal.com%2Fwp-content%2Fuploads%2F2025%2F04%2FxAI-Grok-Displayed-on-Smartphone-and-Desktop-Interface.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>SpaceX Super Intelligence has launched Grok 5 in beta, presenting it as a frontier artificial intelligence model designed for coding, engineering, and knowledge work. According to the organization, the model exceeds publicly available competitors on several internal SpaceX and Tesla engineering and physics benchmarks.</p><p>Grok 5 features a 1.8-trillion-parameter looped transformer architecture trained on 100 trillion tokens using an in-house C++ stack and 220,000 NVIDIA GPUs. During the beta period, API pricing is discounted by fifty percent while the developers gather user feedback to further improve performance and system reliability.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>Mustafa Suleyman Outlines 15 AI Predictions for 2027</h2>
 <p>Microsoft AI CEO Mustafa Suleyman published a list of 15 predictions for AI in 2027, headlined by the claim that frontier labs will pull ahead with roughly 100x more compute than rivals, that recursive self-improvement could trigger an "intelligence takeoff," and that open-weight models will fall behind. Coverage of the post says the list also forecasts AI surpassing every human by the end of 2027.</p><p>Elsewhere in the list, Suleyman predicts AI could automate most digital knowledge-worker tasks by August 2027, more than 100,000 humanoid robots shipping that year, and frontier training runs costing tens of billions, possibly $100 billion. Other items include AI beating doctors at diagnosis, an industry slowdown, agents running companies, difficulty switching systems off, and a push for AI rights.</p>
 <p>Dec 30 · <a href="https://x.com/mustafasuleyman/status/2137942334503370810">x.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yx4tsu/mustafa_suleyman_microsoft_ai_15_predictions_for/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=51135083">hacker news</a></p>
-<br clear="all" />
-
-<h2>Blog Post Traces Wave of Similar AI-Made Browser Games to Expiring Model Quotas</h2>
-<a name="story-31514"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhkattelu.com%2Fimages%2Fmirage%2Fshuto-edenfall.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A December 2026 blog analysis argues the surge of near-identical browser games on social feeds stems from the sunk-cost incentive to burn expiring AI subscription quota, not renewed interest in games. The author compared prompts and screenshots from X posts and agentprompt galleries, finding duplicated 23-word prompt strings and matched cyberpunk racing games, and a pair of games both named Fall Line.</p><p>The wave coincides with OpenAI's December 11 GPT-6.3 Astra launch (3x usage) and Anthropic's December 21 Opus 5.6/Sonnet 5.6 release with a holiday promotion doubling usage through January 3. The post catalogs name collisions (Frostline, Low Sun, Dusk Patrol, Neon Breaker, Emberdeep, Mothlight), identical HUD layouts, and the repeated "no game engine" marketing phrase, drawing on 43 prompt entries and 903 pairwise comparisons.</p>
-<p>Dec 30 · <a href="https://hkattelu.com/blog/why-is-everyone-making-the-same-game/">hkattelu.com</a> | <a href="https://news.ycombinator.com/item?id=51110905">hacker news</a></p>
 <br clear="all" />
 
 ---

@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>Grok 5 Scores 60 on Artificial Analysis Intelligence Index</title>
+    <link href="https://artificialanalysis.ai/articles/grok-5" rel="alternate" />
+    <id>https://artificialanalysis.ai/articles/grok-5::v242</id>
+    <published>2027-01-01T00:35:00+00:00</published>
+    <updated>2027-01-01T00:35:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F6vfeftx9%2Farticles%2Feea4ef9143fcff2943d1383c103f3d9443b7f36f-2232x1036.png%3Fw%3D1200%26auto%3Dformat&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://artificialanalysis.ai/articles/grok-5">artificialanalysis.ai</a></small></p><hr/><p>Artificial Analysis evaluated Grok 5, awarding it a score of 60 on the Intelligence Index, a 25-point improvement over Grok 4.7. The model secured the top position on the AA-Briefcase benchmark for agentic knowledge work with an 1822 Elo rating, showing substantial gains in terminal use and scientific reasoning capabilities.</p><p>Grok 5 features a 500,000-token context window and provides significant cost-efficiency improvements, reducing task costs by up to 89% compared to its predecessor. While outperforming earlier versions across most metrics, it ranks behind models from Anthropic and OpenAI on the overall index, and is currently available via the SpaceX platform.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F6vfeftx9%2Farticles%2Feea4ef9143fcff2943d1383c103f3d9443b7f36f-2232x1036.png%3Fw%3D1200%26auto%3Dformat&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Jan 2027, 07:42 UTC | #31594 | t82</small>]]></content>
+  </entry>
+  <entry>
     <title>SpaceX Super Intelligence Releases Grok 5 in Beta</title>
     <link href="https://spacexsi.com/news/grok-5" rel="alternate" />
     <id>https://spacexsi.com/news/grok-5::v242</id>
