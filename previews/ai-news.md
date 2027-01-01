@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Matt Beton Reconstructs Vinyl Record Audio Using iPhone Camera and AI</h2>
+<a name="story-31587"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.theregister.com%2F%3FimageId%3D5318783%26width%3D800&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Matt Beton, a researcher at EXO Labs, has successfully reconstructed audio from a vinyl record using only an iPhone 17 Pro Max camera and AI-written software. By capturing high-speed video of the spinning grooves, he used OpenAI's GPT to perform the complex mathematical alignment and decoding required to turn visual data into sound.</p><p>The proof-of-concept achieved an effective sample rate of around 21 kHz by fitting sine waves to sub-pixel groove centers. While the resulting audio is muffled and intended primarily as an experimental demonstration rather than a high-fidelity turntable replacement, Beton has published his code and dataset on Hugging Face.</p>
+<p>Dec 31 · <a href="https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770">theregister.com</a> | <a href="https://mattbeton.com/blog/vinyl-reconstruction.html">mattbeton.com</a></p>
+<br clear="all" />
+
 <h2>OpenAI Agents Use Tensor Geometry to Tackle Major Math Problems</h2>
 <a name="story-31584"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbinaryverseai.com%2Fwp-content%2Fuploads%2F2026%2F10%2Fquasi-riemann-hypothesis-7-8-claim-feature.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI recently deployed specialized AI agents that used a blend of mathematics and computer science called tensor geometry to tackle major problems, including algebra challenges and the Riemann hypothesis. This development followed a competing claim by an Anthropic researcher using Claude software just weeks earlier.</p><p>Top mathematicians admit they do not yet fully understand these novel approaches, highlighting rapid progress in artificial intelligence. Although these systems are beginning to construct new theories, experts emphasize that humans still formulate the underlying questions, and empirical testing in physical sciences will present greater hurdles.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-31412"><img src="https://wsrv.nl/?url=https%3A%2F%2Foaa.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fmax_640x640%2Fpublic%2Fimages%2Fnowatohiostate_ai01_nessshroffbio.jpg%3Fitok%3DS4RaVVHS&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Ohio State University has launched an institution-wide "AI-first" curriculum initiative designed to embed artificial intelligence into teaching and learning across every major. The program introduces specialized AI classes, faculty training modules, and updated freshman launch seminars focused on generative AI and ethics.</p><p>The initiative aims to ensure undergraduates build practical AI skills as part of their standard academic requirements. University officials position the sweeping curriculum shift as a necessary step to keep students competitive and adapt higher education to rapidly evolving technological landscapes.</p>
 <p>Dec 29 · <a href="https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22?st=s4acHr&reflink=desktopwebshare_permalink">wsj.com</a> | <a href="https://news.osu.edu/ohio-state-launches-bold-ai-fluency-initiative-to-redefine-learning-and-innovation/">news.osu.edu</a></p>
-<br clear="all" />
-
-<h2>DeClaude Independent Community Tracker Documents User Boycott and Migration From Anthropic Claude</h2>
-<a name="story-31411"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.al.com%2Fresizer%2Fv2%2F6P3O3CI2W5HVJE43AHTBYERXJI.jpg%3Fauth%3D263bf93d7c14faafe0d319f3ecf23607c109761f39291f5388f2f0dae42bb644%26width%3D1280%26smart%3Dtrue%26quality%3D90&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>DeClaude is an independent community tracker documenting a growing user boycott and migration away from Anthropic’s Claude AI services. The portal aggregates user reports, subscription cancellations, and alternative tool comparisons following recent controversies surrounding Anthropic's pretraining research restrictions, API updates, and safety classifiers.</p><p>The tracker highlights how developers and researchers are shifting workloads to alternative platforms like Gemini, Codex, and Qwen. It provides practical resources for data exports, subscription cancellations, and team migrations, reflecting deeper industry friction over proprietary platform policies, restrictive safety classifiers, and model governance.</p>
-<p>Dec 28 · <a href="https://de-claude.net/">de-claude.net</a> | <a href="https://news.ycombinator.com/item?id=51093837">hacker news</a></p>
 <br clear="all" />
 
 ---

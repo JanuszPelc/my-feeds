@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>Matt Beton Reconstructs Vinyl Record Audio Using iPhone Camera and AI</title>
+    <link href="https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770" rel="alternate" />
+    <id>https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770::v242</id>
+    <published>2026-12-31T19:43:00+00:00</published>
+    <updated>2026-12-31T19:43:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fimage.theregister.com%2F%3FimageId%3D5318783%26width%3D800&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770">theregister.com</a> | <a href="https://mattbeton.com/blog/vinyl-reconstruction.html">mattbeton.com</a></small></p><hr/><p>Matt Beton, a researcher at EXO Labs, has successfully reconstructed audio from a vinyl record using only an iPhone 17 Pro Max camera and AI-written software. By capturing high-speed video of the spinning grooves, he used OpenAI's GPT to perform the complex mathematical alignment and decoding required to turn visual data into sound.</p><p>The proof-of-concept achieved an effective sample rate of around 21 kHz by fitting sine waves to sub-pixel groove centers. While the resulting audio is muffled and intended primarily as an experimental demonstration rather than a high-fidelity turntable replacement, Beton has published his code and dataset on Hugging Face.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.theregister.com%2F%3FimageId%3D5318783%26width%3D800&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Jan 2027, 00:49 UTC | #31587</small>]]></content>
+  </entry>
+  <entry>
     <title>OpenAI Agents Use Tensor Geometry to Tackle Major Math Problems</title>
     <link href="https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/" rel="alternate" />
     <id>https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/::v242</id>
