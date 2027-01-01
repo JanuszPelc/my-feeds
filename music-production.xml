@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2026-12-31T14:11:00+00:00</updated>
+  <updated>2027-01-01T15:10:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>discoDSP Updates Discovery Pro to 9.12 and OB-Xd to 4.5</title>
+    <link href="https://www.kvraudio.com/news/discodsp-updates-discovery-pro-to-9-12-and-ob-xd-to-4-5-70938?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70938" rel="alternate" />
+    <id>https://www.kvraudio.com/news/discodsp-updates-discovery-pro-to-9-12-and-ob-xd-to-4-5-70938?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70938::v242</id>
+    <published>2027-01-01T15:10:00+00:00</published>
+    <updated>2027-01-01T15:10:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fdpro912.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/discodsp-updates-discovery-pro-to-9-12-and-ob-xd-to-4-5-70938?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70938">kvraudio.com</a> | <a href="https://www.discodsp.com/news/archive/?id=453">discodsp.com</a></small></p><hr/><p>discoDSP has released Discovery Pro 9.12, introducing native Nord Lead 1 and Nord Lead 2 replication engines without requiring ROM files. Simultaneously, the company updated OB-Xd to version 4.5, adding three new analog-measured waveforms to both oscillators along with improvements to filter keytrack, vibrato, and aftertouch routing.</p><p>The new Nordic engines feature dedicated panels within supported skins while maintaining compatibility with the plugin's existing modulation sequencers, gates, and effects. The OB-Xd update incorporates hardware-derived wave blending, expanded filter modeling support, and preserved compatibility for presets converted from previous version three builds across supported operating systems.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fdpro912.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Jan 2027, 20:14 UTC | #31617</small>]]></content>
+  </entry>
   <entry>
     <title>Peter Semiletov Releases Drumlabooh v15.0 for Windows and Linux</title>
     <link href="https://www.kvraudio.com/news/peter-semiletov-updates-drumlabooh-free-open-source-vst3-lv2-to-v15-0-for-windows-and-linux-70930?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70930" rel="alternate" />

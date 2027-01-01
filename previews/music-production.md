@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>discoDSP Updates Discovery Pro to 9.12 and OB-Xd to 4.5</h2>
+<a name="story-31617"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fdpro912.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>discoDSP has released Discovery Pro 9.12, introducing native Nord Lead 1 and Nord Lead 2 replication engines without requiring ROM files. Simultaneously, the company updated OB-Xd to version 4.5, adding three new analog-measured waveforms to both oscillators along with improvements to filter keytrack, vibrato, and aftertouch routing.</p><p>The new Nordic engines feature dedicated panels within supported skins while maintaining compatibility with the plugin's existing modulation sequencers, gates, and effects. The OB-Xd update incorporates hardware-derived wave blending, expanded filter modeling support, and preserved compatibility for presets converted from previous version three builds across supported operating systems.</p>
+<p>Jan 1 · <a href="https://www.kvraudio.com/news/discodsp-updates-discovery-pro-to-9-12-and-ob-xd-to-4-5-70938?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70938">kvraudio.com</a> | <a href="https://www.discodsp.com/news/archive/?id=453">discodsp.com</a></p>
+<br clear="all" />
+
 <h2>Peter Semiletov Releases Drumlabooh v15.0 for Windows and Linux</h2>
 <a name="story-31573"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fv15.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Peter Semiletov has released version 15.0 of Drumlabooh, a free and open-source VST3 and LV2 drum machine plugin for Windows and Linux. The update introduces a new Tabla drumkit mapped for two-handed playing and replaces the previous velocity toggle with a continuous velocity sensitivity slider.</p><p>Additional improvements include drag-and-drop support for loading drumkit folders directly onto the plugin interface, a rewritten stereo mixer engine to match the multichannel version, and updated internal digital signal processing. The release also adds a graphical installer for Linux alongside configuration options for scanning Hydrogen and SFZ kits.</p>
@@ -90,11 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-31380"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.mydealz.de%2Fthreads%2Fraw%2FtOsp5%2F2902440_1%2Fre%2F768x768%2Fqt%2F60%2F2902440_1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Morphoice has released Polymorph, a circuit-modeled virtual analog emulation of the Soviet Formanta Polivoks synthesizer. The plugin is available for free through December 31 through Gumroad by entering zero for the price, after which it will cost €49. It captures the raw characteristics and unique filter design of the original hardware.</p><p>Polymorph functions as a monosynth or in duophonic mode, offering both low-pass and band-pass filter modes alongside 96 factory presets with Russian interface labeling. Compatible with 64-bit Windows, macOS, and Linux systems, the plugin requires downloading the software separately from the developer's website and activating it using an emailed serial number.</p>
 <p>Dec 28 · <a href="https://bedroomproducersblog.com/2026/12/28/morphoice-polivoks-free/">bedroomproducersblog.com</a> | <a href="https://www.morphoice.com/polymorph">morphoice.com</a></p>
-<br clear="all" />
-
-<h2>iZotope Japan Offers Trash Distortion Plugin Free for Limited Time</h2>
-<p>iZotope Japan is offering its full desktop distortion plugin, Trash, as a free download for users in Japan. The promotion runs until January 3, 2027, or until the allotted license pool is exhausted, marking the first time the paid software has been made entirely free in the region.</p><p>Normally valued at around 16,200 yen, the software features multiple distortion types and an XY pad for creative sound mangling. This year-end campaign follows previous promotional giveaways by the developer, though earlier events typically focused on older iterations like Trash 2 or stripped-back free tiers.</p>
-<p>Dec 28 · <a href="https://bedroomproducersblog.com/2026/12/28/izotope-japan-trash-free/">bedroomproducersblog.com</a></p>
 <br clear="all" />
 
 ---
