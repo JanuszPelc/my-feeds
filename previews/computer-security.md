@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Localhost Supports Automatic Subdomains Resolving to Loopback</h2>
+<a name="story-31631"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.codingninjas.in%2Farticle_images%2Fcustom-upload-1684329032-f9139580.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Localhost features built-in automatic subdomains that resolve directly to the loopback address 127.0.0.1. Developers can use any arbitrary subdomain name or multi-level nested structure without needing to manually modify the local hosts file.</p><p>Browsers treat these localhost subdomains as secure contexts even without HTTPS configuration. This behavior streamlines the local development and testing of complex multi-domain web applications and services by eliminating common setup friction.</p>
+<p>Jan 1 · <a href="https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/">charemza.name</a> | <a href="https://news.ycombinator.com/item?id=51146184">hacker news</a></p>
+<br clear="all" />
+
 <h2>FCC Approves Nvidia-Backed Starcloud&#x27;s 88,000-Satellite Orbital Data Center Plan</h2>
 <a name="story-31589"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbehindtheblack.com%2Fwp-content%2Fuploads%2F2026%2F03%2FStarcloud260316.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The US Federal Communications Commission has authorized Nvidia-backed startup Starcloud to deploy up to 88,000 satellites for orbital data centers. This decision marks the agency's second approval for space-based data center networks, following a major authorization granted to SpaceX in November.</p><p>The growing push for orbital infrastructure reflects mounting industry interest in utilizing space for high-density computing tasks. By launching data centers into orbit, companies aim to bypass terrestrial power constraints and leverage solar energy, though the massive constellations also raise regulatory and orbital congestion questions.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <h2>Techiavellian Explores Security Risks of OpenType Font Substitution and Clipboard Spoofing</h2>
 <p>OpenType font features allow embedded substitution rules that change displayed text without altering the underlying data. While recent projects utilize this capability for privacy features like PII redaction, it also enables malicious clipboard spoofing, where copied text differs from what users see on screen.</p><p>To demonstrate these security risks, a developer created a client-side WebAssembly tool called ttf.wtf to patch fonts and swap targeted strings or regular expressions. The article notes that AI coding assistants readily helped build the tool, and advises users to carefully verify text before copying and pasting.</p>
 <p>Dec 30 · <a href="https://techiavellian.com/fonts-can-do-what/">techiavellian.com</a> | <a href="https://lobste.rs/s/fzmi8w/fonts_can_do_what">lobsters</a></p>
-<br clear="all" />
-
-<h2>Adrian Krebs Compiles List of Websites Offline During Holiday Season</h2>
-<a name="story-31538"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbravertechnology.com%2Fwp-content%2Fuploads%2F2023%2F11%2FHoliday-cybersecurity.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Adrian Krebs has compiled a running list detailing approximately 140 organizations across 18 countries that deliberately took their online services offline or restricted access during the December 2026 and January 2027 holiday period. The shutdowns affected government portals, financial institutions, universities, and corporate websites worldwide.</p><p>While some institutions acted out of caution to protect systems against potential cyberattacks amid reduced holiday staffing, others were actively recovering from unexpected security incidents. Major disruptions included outages at the French National Assembly, various Australian government agencies, and multiple European financial service providers.</p>
-<p>Dec 30 · <a href="https://www.adriankrebs.ch/blog/holiday-shutdowns/">adriankrebs.ch</a> | <a href="https://news.ycombinator.com/item?id=51117176">hacker news</a></p>
 <br clear="all" />
 
 ---
