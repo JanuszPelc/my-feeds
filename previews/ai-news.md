@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>River AI Releases River-1-Base Open-Weight Foundation Model</h2>
+<a name="story-31579"><img src="https://wsrv.nl/?url=https%3A%2F%2Friver.ai%2Fassets%2Friver-1-architecture.svg%3Fv%3D2&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>River AI has released River-1-Base, a 2.66-trillion-parameter open-weight mixture-of-experts foundation model featuring 52.8 billion active parameters per token. Trained on 15.42 trillion tokens across 2,304 NVIDIA GB300 GPUs, the model achieves a 50.4-to-one sparsity ratio while sustaining 57 percent model floating-point utilization and high operational goodput throughout pretraining.</p><p>Built by a four-person team in approximately sixty days, the architecture incorporates 1,536 routed experts per layer, Engram conditional memory, and a native one-million-token context length using a hybrid attention mechanism. The complete model weights are now available on Hugging Face under a permissive open-weight license.</p>
+<p>Dec 31 · <a href="https://river.ai/river-1-base">river.ai</a> | <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yybnrj/river_ai_released_a_266t_openweight_foundation/">r/LocalLLaMA</a> | <a href="https://news.ycombinator.com/item?id=51136885">hacker news</a></p>
+<br clear="all" />
+
 <h2>Matt Beton Reconstructs Vinyl Record Audio Using iPhone Camera and AI</h2>
 <a name="story-31587"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage.theregister.com%2F%3FimageId%3D5318783%26width%3D800&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Matt Beton, a researcher at EXO Labs, has successfully reconstructed audio from a vinyl record using only an iPhone 17 Pro Max camera and AI-written software. By capturing high-speed video of the spinning grooves, he used OpenAI's GPT to perform the complex mathematical alignment and decoding required to turn visual data into sound.</p><p>The proof-of-concept achieved an effective sample rate of around 21 kHz by fitting sine waves to sub-pixel groove centers. While the resulting audio is muffled and intended primarily as an experimental demonstration rather than a high-fidelity turntable replacement, Beton has published his code and dataset on Hugging Face.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-31456"><img src="https://wsrv.nl/?url=https%3A%2F%2Fopenuncensored.com%2Fdesktop-agent.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenUncensored provides an OpenAI-compatible API router dedicated entirely to abliterated and uncensored artificial intelligence models. The platform offers direct GPU inference for various open-weight models, featuring zero markup pricing where users pay the serving provider's exact per-token cost without any additional platform fees, monthly subscriptions, or required account registrations.</p><p>To evaluate model reliability beyond standard benchmarks, the service introduces a proprietary leaderboard tracking intelligence, agentic task completion, and behavioral drift. Additionally, OpenUncensored provides desktop applications for macOS and Windows, integrating local coding agent capabilities with private key management and completely anonymous, prepaid access.</p>
 <p>Dec 29 · <a href="https://openuncensored.com">openuncensored.com</a> | <a href="https://news.ycombinator.com/item?id=51097527">hacker news</a></p>
-<br clear="all" />
-
-<h2>Ohio State University Launches AI-First Curriculum and Fluency Initiative</h2>
-<a name="story-31412"><img src="https://wsrv.nl/?url=https%3A%2F%2Foaa.osu.edu%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fmax_640x640%2Fpublic%2Fimages%2Fnowatohiostate_ai01_nessshroffbio.jpg%3Fitok%3DS4RaVVHS&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Ohio State University has launched an institution-wide "AI-first" curriculum initiative designed to embed artificial intelligence into teaching and learning across every major. The program introduces specialized AI classes, faculty training modules, and updated freshman launch seminars focused on generative AI and ethics.</p><p>The initiative aims to ensure undergraduates build practical AI skills as part of their standard academic requirements. University officials position the sweeping curriculum shift as a necessary step to keep students competitive and adapt higher education to rapidly evolving technological landscapes.</p>
-<p>Dec 29 · <a href="https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22?st=s4acHr&reflink=desktopwebshare_permalink">wsj.com</a> | <a href="https://news.osu.edu/ohio-state-launches-bold-ai-fluency-initiative-to-redefine-learning-and-innovation/">news.osu.edu</a></p>
 <br clear="all" />
 
 ---
