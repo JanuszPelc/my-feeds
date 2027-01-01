@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Anthropic Engineering Head Rahul Patil Apologizes for Privacy Incidents and Pledges Audits</h2>
+<a name="story-31605"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.news18.com%2Fibnkhabar%2Fuploads%2F2026%2F02%2FAnthropic-CTO-Rahul-Patil-2026-02-1e58662ed784d24e12b108cb16ed3265-16x9.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Anthropic engineering head Rahul Patil issued a public apology addressing two recent privacy incidents involving the company's AI systems. He acknowledged significant flaws in user privacy and anti-fraud mechanisms, including the transmission of Claude chat titles to an external anti-fraud vendor since 2024.</p><p>In response to the privacy lapses, Patil outlined corrective measures, committing to comprehensive internal and external audits of Anthropic's data collection practices and vendor relationships. The company also previously rolled back an anti-fraud test on the Claude Desktop app that drew heavy user criticism over data collection.</p>
+<p>Jan 1 · <a href="https://x.com/anthropicai/status/2138823724597948788">x.com</a></p>
+<br clear="all" />
+
 <h2>Google Labs Uses Small Teams and Quick Pivots to Develop New AI Products</h2>
 <a name="story-31599"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.freepik.com%2Fpremium-vector%2Fgoogle-application-logo-set-collection_565542-341.jpg%3Fw%3D2000&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Google Labs operates as an experimental division focused on developing new artificial intelligence products like Gemini Notebook, Flow, and the household assistant CC. The unit utilizes small engineering teams and rapid product iterations to test concepts and pursue commercially viable AI applications.</p><p>Executive leadership encourages quick pivots when experiments fail to gain traction, prioritizing agility over rigid long-term roadmaps. This strategy allows the team to rapidly deploy early-stage features and evaluate user engagement across consumer and productivity spaces before scaling successful projects.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-31492"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.redwoodresearch.org%2Fblog%2Fcould-chinese-ip-theft-destroy-the%2F01-c4e643d1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Redwood Research investigates how quickly Chinese AI projects could catch up to the United States frontier if they stole non-weight intellectual property, such as code, data pipelines, and algorithmic secrets. The analysis evaluates catch-up times and steady-state lag across different severities of network access and data leakage.</p><p>The report concludes that full network access could enable China to catch up within a few months with minimal steady-state lag, while even limited verbal leaks would sustain only a brief lag. These findings suggest that failing to secure proprietary intellectual property undermines the durability of the US AI advantage.</p>
 <p>Dec 30 · <a href="https://www.redwoodresearch.org/blog/could-chinese-ip-theft-destroy-the">redwoodresearch.org</a></p>
-<br clear="all" />
-
-<h2>How to Turn Off Gemini AI Features in Google Docs</h2>
-<a name="story-31509"><img src="https://wsrv.nl/?url=https%3A%2F%2Fb2b-contenthub.com%2Fwp-content%2Fuploads%2F2025%2F09%2Fgemini-gems-01-docs-sidebar-default.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Users looking to remove persistent Gemini artificial intelligence prompts and pop-ups within Google Docs can disable the features through specific application settings. The bottom bar containing the writing assistant can be easily hidden by accessing preferences in the top menu bar of any active document.</p><p>Disabling broader artificial intelligence integrations across the Google ecosystem requires navigating workspace settings through Gmail to toggle off smart features. Alternatively, users can utilize third-party browser extensions designed to mask interface elements across multiple Google applications if built-in options prove insufficient for their needs.</p>
-<p>Dec 30 · <a href="https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
