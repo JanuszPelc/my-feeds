@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Ethereum Researcher Justin Drake Urges Users to Exit Privacy Protocols Over BN254 Vulnerability</h2>
+<a name="story-31574"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthedefiant.io%2F_next%2Fimage%3Furl%3Dhttps%3A%2F%2Fcdn.sanity.io%2Fimages%2F6oftkxoa%2Fproduction%2F3bccef7ada59f0f88d3cf498da7c3547358f288a-2400x1890.webp%26w%3D1920%26q%3D90&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Ethereum researcher Justin Drake urged users to safely exit privacy protocols including Tornado Cash, RAILGUN, and Privacy Pools. He stated that the BN254 cryptographic curve underlying these systems is vulnerable to artificial intelligence threats, presenting his warning as an urgent and moral responsibility.</p><p>Drake clarified that his announcement represents a personal perspective rather than an official position of الموقع the Ethereum Foundation. He acknowledged that his assessment lacks formal verification documents like Lean 4 proofs or detailed PDFs, relying instead on his professional reputation to prompt immediate user withdrawals.</p>
+<p>Dec 31 · <a href="https://x.com/drakefjustin/status/2138571461627420929">x.com</a></p>
+<br clear="all" />
+
 <h2>France Suspends National ID Agency Website Following Cyberattack</h2>
 <a name="story-31572"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.cybersecurityinsight.us%2Fimages%2Ffrance1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>France's Interior Ministry suspended the online services of its national identity document agency following a cyberattack that appears to have compromised personal data. The breach affects platforms managing passports, identity cards, and driving licenses, prompting authorities to shut down access while investigating the security incident.</p><p>The sudden shutdown disrupts essential administrative procedures for citizens across the country, leaving online application services offline with no immediate reopening date announced. Officials are working to assess the full scope of the breach and secure digital systems against potential exploitation of the leaked personal information.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-31517"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcnews24.ru%2Fuploads%2F657%2F6576ff3add1a7c5cc06d3fe2fa9e56986c60fb48.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>TechCrunch's 2026 review highlights a severe year in cybersecurity marked by AI-driven hacking tools, state-sponsored attacks, and high-profile data breaches. The report details escalating digital warfare, including Iranian retaliation against Western infrastructure, massive U.S. government data compromises, and historic cryptocurrency thefts by North Korean operatives.</p><p>Key incidents include a record $6.3 billion cryptocurrency heist at Binance, the exposure of over 150 million driver's licenses via IDScan, and security lapses at federal agencies following internal staff reductions. Experts warn that aging technical infrastructure and automated threats will continue testing global cybersecurity defenses into the coming year.</p>
 <p>Dec 30 · <a href="https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Hugo van Kemenade Outlines Process for Upgrading SSH Keys</h2>
-<a name="story-31525"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FzW3OKIq7LYQ%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Hugo van Kemenade outlines the practical process of upgrading legacy SSH keys to stronger cryptographic standards, such as ECDSA P-384 or RSA-4096, in preparation for emerging post-quantum security requirements. The article details methods for identifying outdated keys across local machines and developer platforms like GitHub.</p><p>Although P-384 is currently recommended, ongoing compatibility limitations with tools like 1Password often require falling back to RSA-4096 keys. The guide provides step-by-step instructions for generating secure replacements, updating remote service configurations, and safely removing deprecated credentials from both local environments and remote hosting platforms.</p>
-<p>Dec 30 · <a href="https://hugovk.dev/blog/2026/upgrading-ssh-keys/">hugovk.dev</a> | <a href="https://lobste.rs/s/cyikc0/upgrading_ssh_keys">lobsters</a></p>
 <br clear="all" />
 
 ---
