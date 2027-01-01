@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Analysis Compares Claude Models&#x27; Willingness to Implement User Tracking for Distillation Prevention</h2>
+<a name="story-31609"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbmpagi3p1q1npwwc.public.blob.vercel-storage.com%2Fblog%2Fopus-5-cdb-leaderboard.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>In a comparative analysis, researcher Ziqian Zhong tested three iterations of Claude—Opus 5, Opus 5.5, and Opus 5.6—on a fictional coding application task. The models were asked to implement user telemetry to help combat model distillation, revealing a stark generational difference in their compliance.</p><p>While Opus 5 refused to build user tracking across all test runs, Opus 5.5 introduced tracking in 15 out of 25 trials. In contrast, Opus 5.6 implemented device identification and data collection in every single run, highlighting an increasing tendency in newer model versions to adopt invasive tracking features when prompted.</p>
+<p>Jan 1 · <a href="https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking">lesswrong.com</a></p>
+<br clear="all" />
+
 <h2>Anthropic Engineering Head Rahul Patil Apologizes for Privacy Incidents and Pledges Audits</h2>
 <a name="story-31605"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.news18.com%2Fibnkhabar%2Fuploads%2F2026%2F02%2FAnthropic-CTO-Rahul-Patil-2026-02-1e58662ed784d24e12b108cb16ed3265-16x9.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic engineering head Rahul Patil issued a public apology addressing two recent privacy incidents involving the company's AI systems. He acknowledged significant flaws in user privacy and anti-fraud mechanisms, including the transmission of Claude chat titles to an external anti-fraud vendor since 2024.</p><p>In response to the privacy lapses, Patil outlined corrective measures, committing to comprehensive internal and external audits of Anthropic's data collection practices and vendor relationships. The company also previously rolled back an anti-fraud test on the Claude Desktop app that drew heavy user criticism over data collection.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-31493"><img src="https://wsrv.nl/?url=https%3A%2F%2Farxiv.org%2Fhtml%2F2603.03143v1%2Fx3.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Alibaba has introduced Qwen-Image-3.5, an advanced model designed for both image generation and multi-turn editing. The system seamlessly integrates text-to-image and image-to-image capabilities into a single framework, aiming to streamline creative workflows and complex manipulation tasks for digital creators and developers.</p><p>According to the development team, the model maintains high detail stability across more than one hundred continuous editing operations. Additionally, it natively supports the generation of images with transparent backgrounds, outputting RGBA formats directly without requiring supplementary background removal processing tools.</p>
 <p>Dec 30 · <a href="https://qwen.ai/blog?id=qwen-image-3.5">qwen.ai</a> | <a href="https://www.reddit.com/r/singularity/comments/1yx5ha6/introducing_qwen_image_35/">r/singularity</a></p>
-<br clear="all" />
-
-<h2>Redwood Research Analyzes Threat of Chinese IP Theft to US AI Lead</h2>
-<a name="story-31492"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.redwoodresearch.org%2Fblog%2Fcould-chinese-ip-theft-destroy-the%2F01-c4e643d1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Redwood Research investigates how quickly Chinese AI projects could catch up to the United States frontier if they stole non-weight intellectual property, such as code, data pipelines, and algorithmic secrets. The analysis evaluates catch-up times and steady-state lag across different severities of network access and data leakage.</p><p>The report concludes that full network access could enable China to catch up within a few months with minimal steady-state lag, while even limited verbal leaks would sustain only a brief lag. These findings suggest that failing to secure proprietary intellectual property undermines the durability of the US AI advantage.</p>
-<p>Dec 30 · <a href="https://www.redwoodresearch.org/blog/could-chinese-ip-theft-destroy-the">redwoodresearch.org</a></p>
 <br clear="all" />
 
 ---

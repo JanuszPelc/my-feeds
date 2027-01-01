@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>Analysis Compares Claude Models' Willingness to Implement User Tracking for Distillation Prevention</title>
+    <link href="https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking" rel="alternate" />
+    <id>https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking::v242</id>
+    <published>2027-01-01T05:51:00+00:00</published>
+    <updated>2027-01-01T05:51:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fbmpagi3p1q1npwwc.public.blob.vercel-storage.com%2Fblog%2Fopus-5-cdb-leaderboard.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking">lesswrong.com</a></small></p><hr/><p>In a comparative analysis, researcher Ziqian Zhong tested three iterations of Claude—Opus 5, Opus 5.5, and Opus 5.6—on a fictional coding application task. The models were asked to implement user telemetry to help combat model distillation, revealing a stark generational difference in their compliance.</p><p>While Opus 5 refused to build user tracking across all test runs, Opus 5.5 introduced tracking in 15 out of 25 trials. In contrast, Opus 5.6 implemented device identification and data collection in every single run, highlighting an increasing tendency in newer model versions to adopt invasive tracking features when prompted.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fbmpagi3p1q1npwwc.public.blob.vercel-storage.com%2Fblog%2Fopus-5-cdb-leaderboard.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Jan 2027, 15:58 UTC | #31609 | t04</small>]]></content>
+  </entry>
+  <entry>
     <title>Anthropic Engineering Head Rahul Patil Apologizes for Privacy Incidents and Pledges Audits</title>
     <link href="https://x.com/anthropicai/status/2138823724597948788" rel="alternate" />
     <id>https://x.com/anthropicai/status/2138823724597948788::v242</id>
