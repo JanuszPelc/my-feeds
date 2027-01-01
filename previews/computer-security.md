@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Hackers Breach Datadog System and Access Partner Data</h2>
+<a name="story-31576"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffusionauth.io%2Fimg%2Fdocs%2Foperate%2Fsecure-and-monitor%2Fdatadog%2Fdatadog-custom-events.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Hackers recently breached a system belonging to cloud monitoring provider Datadog and accessed sensitive partner data, according to an internal security notice. The unauthorized party utilized an application key to reach organization settings, user information, and API keys before the access was removed.</p><p>Datadog offers widely used cloud infrastructure monitoring and security analytics platforms for enterprise clients. Incidents involving compromised application and API keys highlight ongoing vulnerabilities in third-party integrations, raising concerns over potential lateral movement and exposure of downstream customer environments.</p>
+<p>Dec 31 · <a href="https://www.theinformation.com/briefings/exclusive-hackers-breached-datadog-system-accessed-partner-data">theinformation.com</a></p>
+<br clear="all" />
+
 <h2>Ethereum Researcher Justin Drake Urges Users to Exit Privacy Protocols Over BN254 Vulnerability</h2>
 <a name="story-31574"><img src="https://wsrv.nl/?url=https%3A%2F%2Fthedefiant.io%2F_next%2Fimage%3Furl%3Dhttps%3A%2F%2Fcdn.sanity.io%2Fimages%2F6oftkxoa%2Fproduction%2F3bccef7ada59f0f88d3cf498da7c3547358f288a-2400x1890.webp%26w%3D1920%26q%3D90&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Ethereum researcher Justin Drake urged users to safely exit privacy protocols including Tornado Cash, RAILGUN, and Privacy Pools. He stated that the BN254 cryptographic curve underlying these systems is vulnerable to artificial intelligence threats, presenting his warning as an urgent and moral responsibility.</p><p>Drake clarified that his announcement represents a personal perspective rather than an official position of الموقع the Ethereum Foundation. He acknowledged that his assessment lacks formal verification documents like Lean 4 proofs or detailed PDFs, relying instead on his professional reputation to prompt immediate user withdrawals.</p>
@@ -23,7 +29,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <h2>Ariadne Publishes Essay Advocating Continued Use of RSA-4096</h2>
 <a name="story-31598"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.jscape.com%2Fwp-content%2Fuploads%2F1_409620bit20key.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An opinion essay published by Ariadne argues that system administrators should rely on RSA-4096 rather than deferring blindly to government cryptographic recommendations. The author contends that RSA is thoroughly analyzed over decades of public cryptanalysis and does not require trusting mysterious mathematical constants supplied by intelligence agencies.</p><p>The essay addresses common counterarguments concerning emerging quantum computing threats and strict compliance standards like FIPS. It asserts that quantum hardware capable of breaking RSA-4096 remains theoretical and distant, while bureaucratic compliance certifications do not substitute for rigorous threat modeling and independent security evaluations.</p>
-<p>Dec 31 · <a href="https://just-use-rsa-4096-and-stop-caring.com/">just-use-rsa-4096-and-stop-caring.com</a> | <a href="https://lobste.rs/s/qudndk/sysadmins_just_use_rsa_4096_stop_caring">lobsters</a></p>
+<p>Dec 31 · <a href="https://just-use-rsa-4096-and-stop-caring.com/">just-use-rsa-4096-and-stop-caring.com</a> | <a href="https://lobste.rs/s/qudndk/sysadmins_just_use_rsa_4096_stop_caring">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51134769">hacker news</a></p>
 <br clear="all" />
 
 <h2>37signals Discloses Data Breach Affecting 76,000 Accounts Across Basecamp and HEY</h2>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-31530"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage4.slideserve.com%2F9127151%2Fexample-of-injection-vulnerabilities-l.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An essay by software developer boppreh argues that extensive string manipulation frequently introduces severe security vulnerabilities, data corruption, and parsing failures across programming languages. It highlights how treating strings as communication channels for in-band signaling invites injection bugs, path traversal errors, and brittle system automation.</p><p>The text details numerous complexities stemming from Unicode handling, such as confusables and right-to-left overrides, alongside nested escaping failures in shells and web protocols. To mitigate these risks, the author recommends parsing text into robust structured data early and restricting raw string operations strictly to encoding, decoding, and rendering.</p>
 <p>Dec 30 · <a href="https://boppreh.com/strings">boppreh.com</a> | <a href="https://lobste.rs/s/jyoe2x/string_operations_are_evil_2025">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51110347">hacker news</a></p>
-<br clear="all" />
-
-<h2>TechCrunch Examines the Major Cyberattacks and Data Breaches of 2026</h2>
-<a name="story-31517"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcnews24.ru%2Fuploads%2F657%2F6576ff3add1a7c5cc06d3fe2fa9e56986c60fb48.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>TechCrunch's 2026 review highlights a severe year in cybersecurity marked by AI-driven hacking tools, state-sponsored attacks, and high-profile data breaches. The report details escalating digital warfare, including Iranian retaliation against Western infrastructure, massive U.S. government data compromises, and historic cryptocurrency thefts by North Korean operatives.</p><p>Key incidents include a record $6.3 billion cryptocurrency heist at Binance, the exposure of over 150 million driver's licenses via IDScan, and security lapses at federal agencies following internal staff reductions. Experts warn that aging technical infrastructure and automated threats will continue testing global cybersecurity defenses into the coming year.</p>
-<p>Dec 30 · <a href="https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---
