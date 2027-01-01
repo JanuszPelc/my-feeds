@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Philosopher Sam Baron Argues Time Is the Enabler of Causation and Change</h2>
+<a name="story-31582"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.unicist-school.org%2Fcomplexity-sciences%2Fwp-content%2Fuploads%2F2024%2F03%2FTime2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Philosophers Sam Baron and Floris Eskens propose a functional account of time, arguing that time is "the great enabler" rather than a single fixed entity. By defining time through its role in making causation and change possible, they accommodate multiple historical frameworks from Isaac Newton, Albert Einstein, and dynamic theorists.</p><p>This perspective suggests that time remains resilient even at the most fundamental levels of physics where traditional chronological models break down. Because conscious experiences and physical interactions inherently rely on causal processes and dynamical evolution, the functional presence of time persists regardless of changing scientific paradigms and physical models.</p>
+<p>Dec 31 · <a href="https://theconversation.com/what-is-time-a-philosopher-explains-296145">theconversation.com</a></p>
+<br clear="all" />
+
 <h2>Fujian Normal University Researchers Reconstruct 500 Years of Earth Rotation Using Tree Rings</h2>
 <a name="story-31564"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpub.mdpi-res.com%2Fatmosphere%2Fatmosphere-11-01082%2Farticle_deploy%2Fhtml%2Fimages%2Fatmosphere-11-01082-g002.png%3F1602402145&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Researchers from Fujian Normal University analyzed global tree rings dating back 500 years to reconstruct historical variations in Earth’s rotation rate. The study reveals an unprecedented increase in rotational instability and seasonal length-of-day fluctuations, particularly since the late twentieth century, linking these shifts to accelerated climate change.</p><p>Vegetation cover affects surface roughness and atmospheric momentum, allowing tree rings from wind-dominated regions to serve as indirect proxies for planetary spin. Extreme climate events like El Niño and long-term warming trends align with widening seasonal gaps, posing potential challenges for modern precision timekeeping and navigation systems.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-31374"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F778512%2Foriginal%2Ffile-20261214-62-xe4m28.jpeg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Fitness trackers increasingly replace actual health and well-being goals with quantified metrics like sleep scores, step counts, and recovery indicators. Writing for The Conversation, researcher Mathias Klang argues that these precise numbers create arbitrary pass-fail tests that cause technostress and erode users' trust in their own bodies.</p><p>While wearable devices can initially motivate users to increase physical activity, engagement-driven software relies on streaks and scores to maintain daily usage. This dynamic can lead to obsessive tracking behaviors known as orthosomnia, where individuals prioritize device metrics over personal rest, bodily intuition, and social experiences.</p>
 <p>Dec 28 · <a href="https://theconversation.com/fitness-trackers-substitute-scores-for-health-goals-stressing-users-and-undermining-their-judgment-297602">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>American Historical Association Essay Explores How Writing Leads to Thinking</h2>
-<a name="story-31378"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.freepik.com%2Fpremium-photo%2Fengaging-traditional-art-writing-historical-manuscripts-by-candlelight-using-quill-pen-aig58_31965-591980.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>An essay published in the American Historical Association’s Perspectives explores the relationship between writing and historical research, arguing that writing is not merely the transcription of preexisting thoughts. Instead, the physical process of drafting prose acts as a cognitive catalyst that generates new insights and crystallizes half-formed ideas.</p><p>The author offers practical guidance for overcoming writer's block during historical projects, advising scholars to avoid excessive note-rereading and focus on steady page generation. Emphasizing that revision and authenticity are central to scholarship, the text calls for greater institutional attention to writing instruction in graduate programs.</p>
-<p>Dec 28 · <a href="https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/">historians.org</a> | <a href="https://news.ycombinator.com/item?id=51081074">hacker news</a></p>
 <br clear="all" />
 
 ---

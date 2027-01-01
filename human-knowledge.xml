@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2026-12-31T12:01:00+00:00</updated>
+  <updated>2026-12-31T19:11:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Philosopher Sam Baron Argues Time Is the Enabler of Causation and Change</title>
+    <link href="https://theconversation.com/what-is-time-a-philosopher-explains-296145" rel="alternate" />
+    <id>https://theconversation.com/what-is-time-a-philosopher-explains-296145::v242</id>
+    <published>2026-12-31T19:11:00+00:00</published>
+    <updated>2026-12-31T19:11:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.unicist-school.org%2Fcomplexity-sciences%2Fwp-content%2Fuploads%2F2024%2F03%2FTime2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://theconversation.com/what-is-time-a-philosopher-explains-296145">theconversation.com</a></small></p><hr/><p>Philosophers Sam Baron and Floris Eskens propose a functional account of time, arguing that time is "the great enabler" rather than a single fixed entity. By defining time through its role in making causation and change possible, they accommodate multiple historical frameworks from Isaac Newton, Albert Einstein, and dynamic theorists.</p><p>This perspective suggests that time remains resilient even at the most fundamental levels of physics where traditional chronological models break down. Because conscious experiences and physical interactions inherently rely on causal processes and dynamical evolution, the functional presence of time persists regardless of changing scientific paradigms and physical models.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.unicist-school.org%2Fcomplexity-sciences%2Fwp-content%2Fuploads%2F2024%2F03%2FTime2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Jan 2027, 00:12 UTC | #31582</small>]]></content>
+  </entry>
   <entry>
     <title>Fujian Normal University Researchers Reconstruct 500 Years of Earth Rotation Using Tree Rings</title>
     <link href="https://www.404media.co/earths-rotation-is-becoming-more-unstable-scientists-discover/" rel="alternate" />
