@@ -3,7 +3,7 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2027-01-01T18:15:00+00:00</updated>
+  <updated>2027-01-01T23:29:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
@@ -11,9 +11,9 @@
     <link href="https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/" rel="alternate" />
     <id>https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/::v242</id>
     <published>2027-01-01T15:18:00+00:00</published>
-    <updated>2027-01-01T15:18:00+00:00</updated>
+    <updated>2027-01-01T23:29:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ffiles.codingninjas.in%2Farticle_images%2Fcustom-upload-1684329032-f9139580.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/">charemza.name</a> | <a href="https://news.ycombinator.com/item?id=51146184">hacker news</a></small></p><hr/><p>Localhost features built-in automatic subdomains that resolve directly to the loopback address 127.0.0.1. Developers can use any arbitrary subdomain name or multi-level nested structure without needing to manually modify the local hosts file.</p><p>Browsers treat these localhost subdomains as secure contexts even without HTTPS configuration. This behavior streamlines the local development and testing of complex multi-domain web applications and services by eliminating common setup friction.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.codingninjas.in%2Farticle_images%2Fcustom-upload-1684329032-f9139580.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Jan 2027, 22:09 UTC | #31631</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/">charemza.name</a> | <a href="https://news.ycombinator.com/item?id=51146184">hacker news</a></small></p><hr/><p>Localhost features built-in automatic subdomains that resolve directly to the loopback address 127.0.0.1. Developers can use any arbitrary subdomain name or multi-level nested structure without needing to manually modify the local hosts file.</p><p>Browsers treat these localhost subdomains as secure contexts even without HTTPS configuration. This behavior streamlines the local development and testing of complex multi-domain web applications and services by eliminating common setup friction.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.codingninjas.in%2Farticle_images%2Fcustom-upload-1684329032-f9139580.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Jan 2027, 22:09 UTC | #31631 | h57</small>]]></content>
   </entry>
   <entry>
     <title>FCC Approves Nvidia-Backed Starcloud's 88,000-Satellite Orbital Data Center Plan</title>

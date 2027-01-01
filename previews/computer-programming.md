@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Qubes OS Releases Virtio-GPU Technical Preview</h2>
+<p>An initial public technical preview of the Qubes virtio-gpu graphics stack has been released, introducing modern desktop features like per-monitor fractional display scaling, touchpad gestures, multi-touch input, and GPU rendering. This alternative integration aims to modernize graphical workflows within the security-focused operating system.</p><p>The release is an early work-in-progress provided without guarantees of security, reliability, or performance, and is intended for testing on secondary hardware. Setup requires a development build, a Wayland session in dom0, and specific kernel configurations, with current support focused primarily on AMD and Intel integrated graphics drivers.</p>
+<p>Jan 1 · <a href="https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790">forum.qubes-os.org</a> | <a href="https://lobste.rs/s/gmvfn9/qubes_virtio_gpu_technical_preview">lobsters</a></p>
+<br clear="all" />
+
 <h2>Mitchell Vitez Publishes Exercise-Driven Haskell Tutorial on Functor, Applicative, and Monad</h2>
 <a name="story-31630"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.ploeh.dk%2Fcontent%2Fbinary%2Ffunctors-applicatives-monads.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Mitchell Vitez has released an exercise-driven Haskell tutorial centered on functors, applicatives, and monads. Designed for active practice rather than passive consumption, the guide encourages programmers to discover fundamental functional programming concepts independently through a comprehensive series of structured coding exercises.</p><p>The resource features an experimental, Socratic approach that includes detailed instructions for educators. It covers random learner selection techniques to maximize student engagement and cognition during live presentations, drawing direct inspiration from established community-driven resources like the Monad Challenges.</p>
@@ -88,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31549"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic0.howtogeekimages.com%2Fwordpress%2Fwp-content%2Fuploads%2F2025%2F07%2Frss-social-media.jpg%3F%26fit%3Dcrop%26w%3D1600%26h%3D900&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A personal blog essay by Chrs56k argues that RSS functions as an ideal alternative social media platform, offering a slower, more deliberate pace compared to traditional corporate networks. The author contends that massive online town squares overwhelm human psychology, whereas decentralized, text-based feeds foster healthier engagement.</p><p>Highlighting RSS for its lack of intrusive notifications, real-time pings, and algorithmic acceleration, the piece compares it favorably to both mainstream corporate platforms and the Fediverse. By encouraging thoughtful responses on personal blogs rather than rapid-fire hot takes, the protocol revives an older, more intentional web culture.</p>
 <p>Dec 30 · <a href="https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html">chrs.wales</a> | <a href="https://news.ycombinator.com/item?id=51123718">hacker news</a></p>
-<br clear="all" />
-
-<h2>Ladybird Web Browser Releases Windows Alpha</h2>
-<a name="story-31535"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpiunikaweb.com%2Fwp-content%2Fuploads%2F2026%2F06%2Fladybird-browser-mac-photo.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Ladybird web browser project has released its alpha version for Windows, starting with version 2026.53.0. This native x64 build features Direct3D rendering, GPU-accelerated video decoding, a sandboxed web content environment, and integration with Windows services like spell checking and media controls.</p><p>While originally planned for a later date, user demand prompted the developers to prioritize the Windows port alongside existing macOS and Linux builds. Because it is the newest version, developers expect unique bugs and encourage users to submit crash reports and broken-site notifications through the browser's built-in reporting tools.</p>
-<p>Dec 30 · <a href="https://ladybird.org/posts/windows-alpha/">ladybird.org</a> | <a href="https://news.ycombinator.com/item?id=51120999">hacker news</a></p>
 <br clear="all" />
 
 ---

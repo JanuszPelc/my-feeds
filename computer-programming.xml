@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Qubes OS Releases Virtio-GPU Technical Preview</title>
+    <link href="https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790" rel="alternate" />
+    <id>https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790::v242</id>
+    <published>2027-01-01T18:04:00+00:00</published>
+    <updated>2027-01-01T18:04:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790">forum.qubes-os.org</a> | <a href="https://lobste.rs/s/gmvfn9/qubes_virtio_gpu_technical_preview">lobsters</a></small></p><hr/><p>An initial public technical preview of the Qubes virtio-gpu graphics stack has been released, introducing modern desktop features like per-monitor fractional display scaling, touchpad gestures, multi-touch input, and GPU rendering. This alternative integration aims to modernize graphical workflows within the security-focused operating system.</p><p>The release is an early work-in-progress provided without guarantees of security, reliability, or performance, and is intended for testing on secondary hardware. Setup requires a development build, a Wayland session in dom0, and specific kernel configurations, with current support focused primarily on AMD and Intel integrated graphics drivers.</p><hr/><small>1 Jan 2027, 23:29 UTC | #31633</small>]]></content>
+  </entry>
+  <entry>
     <title>Mitchell Vitez Publishes Exercise-Driven Haskell Tutorial on Functor, Applicative, and Monad</title>
     <link href="https://vitez.me/functor-applicative-monad" rel="alternate" />
     <id>https://vitez.me/functor-applicative-monad::v242</id>
