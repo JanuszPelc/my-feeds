@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Max Bernstein Builds a Tiny Proof Checker in OCaml</h2>
+<a name="story-31601"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbernsteinbear.com%2Fassets%2Fimg%2Flean-imp-0.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Max Bernstein explores the mechanics of proof assistants by building a minimalist proof checker in OCaml based on the simply-typed lambda calculus. Treating types as theorems and expressions as proofs, the implementation demonstrates how formal verification corresponds directly to type checking.</p><p>The project walks through defining propositions and implications, writing a type inference function using typing rules, and implementing a small tactics layer modeled after Lean's proof language. By stripping away complex syntax and internal machinery, the project provides a clearer mental model for how interactive theorem provers operate under the hood.</p>
+<p>Dec 31 · <a href="https://bernsteinbear.com/blog/tiny-proof/">bernsteinbear.com</a> | <a href="https://lobste.rs/s/yapdmp/building_tiny_proof_checker">lobsters</a></p>
+<br clear="all" />
+
 <h2>Robert Lillack Proposes Sending HTML Email by Default</h2>
 <a name="story-31593"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsnov.io%2Fblog%2Fwp-content%2Fuploads%2F2020%2F10%2FCopy-of-Plain-text-emails.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Software developer Robert Lillack argues that outdated technical strictures demanding plain-text email wrapped at 72 characters no longer fit modern communication habits. He contends that clean, structured HTML should become the default format for email messages, with plain text reserved strictly for backwards compatibility.</p><p>Criticizing legacy restrictions still enforced by technical mailing lists and command-line clients, Lillack emphasizes that modern hardware and mobile devices automatically handle reflowing text and structural elements. To demonstrate practical viability, he highlights terminal-based mail clients that natively render HTML without external filters or security risks.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31519"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.ofdisorder.de%2Fblogs%2F006-001.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An experienced developer shares seven key reasons for adopting the Julia programming language, highlighting its code clarity, robust package management, and superior suitability for scientific computing tasks compared to traditional alternatives like C++, Python, R, and MATLAB. The author emphasizes how these features solve common workflow frustrations found in other languages.</p><p>The post explores Julia's LLVM-based performance, native multithreading, GPU parallelism, and convenience for inline command-line scripting. It notes that while proper type specification and code precompilation are necessary to minimize compilation delays, these optimization mechanisms ultimately enable execution speeds comparable to traditional low-level languages.</p>
 <p>Dec 30 · <a href="https://blog.ofdisorder.de/blogs/006.html">blog.ofdisorder.de</a> | <a href="https://lobste.rs/s/hmqabp/why_i_love_julia">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51116563">hacker news</a></p>
-<br clear="all" />
-
-<h2>Matthew Sanabria Moves Personal Projects Off GitHub</h2>
-<a name="story-31506"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.ctfassets.net%2F8aevphvgewt8%2F5IdZ8KizWhMOGixAmVSw0g%2Ff81f5f263a88eabe5d3e102300d44a88%2Fgithub-copilot-social-img.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Software developer Matthew Sanabria has announced that he will stop using GitHub for all personal software projects starting January 1, 2027, transitioning instead to the decentralized alternative platform Tangled. He will, however, continue utilizing GitHub exclusively for professional work required by his current employer.</p><p>Sanabria cites long-term platform stagnation, declining service availability, reliability issues, and conflicting architectural personas as primary reasons for his departure from the ecosystem. Furthermore, he outlines specific operational frustrations regarding slow pull request review speeds, restrictive issue-tracking workflows tied strictly to individual repositories, and inflexible comment structures.</p>
-<p>Dec 30 · <a href="https://matthewsanabria.com/posts/leaving-github-personally/">matthewsanabria.com</a> | <a href="https://lobste.rs/s/yyyevd/i_m_leaving_github_personally">lobsters</a></p>
 <br clear="all" />
 
 ---

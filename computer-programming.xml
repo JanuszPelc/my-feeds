@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Max Bernstein Builds a Tiny Proof Checker in OCaml</title>
+    <link href="https://bernsteinbear.com/blog/tiny-proof/" rel="alternate" />
+    <id>https://bernsteinbear.com/blog/tiny-proof/::v242</id>
+    <published>2026-12-31T19:47:00+00:00</published>
+    <updated>2026-12-31T19:47:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fbernsteinbear.com%2Fassets%2Fimg%2Flean-imp-0.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bernsteinbear.com/blog/tiny-proof/">bernsteinbear.com</a> | <a href="https://lobste.rs/s/yapdmp/building_tiny_proof_checker">lobsters</a></small></p><hr/><p>Max Bernstein explores the mechanics of proof assistants by building a minimalist proof checker in OCaml based on the simply-typed lambda calculus. Treating types as theorems and expressions as proofs, the implementation demonstrates how formal verification corresponds directly to type checking.</p><p>The project walks through defining propositions and implications, writing a type inference function using typing rules, and implementing a small tactics layer modeled after Lean's proof language. By stripping away complex syntax and internal machinery, the project provides a clearer mental model for how interactive theorem provers operate under the hood.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fbernsteinbear.com%2Fassets%2Fimg%2Flean-imp-0.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Jan 2027, 01:36 UTC | #31601</small>]]></content>
+  </entry>
+  <entry>
     <title>Robert Lillack Proposes Sending HTML Email by Default</title>
     <link href="https://roblillack.net/write-html-email" rel="alternate" />
     <id>https://roblillack.net/write-html-email::v242</id>
