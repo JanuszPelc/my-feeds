@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>SpaceX Super Intelligence Releases Grok 5 in Beta</h2>
+<a name="story-31591"><img src="https://wsrv.nl/?url=https%3A%2F%2Faigptjournal.com%2Fwp-content%2Fuploads%2F2025%2F04%2FxAI-Grok-Displayed-on-Smartphone-and-Desktop-Interface.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>SpaceX Super Intelligence has launched Grok 5 in beta, presenting it as a frontier artificial intelligence model designed for coding, engineering, and knowledge work. According to the organization, the model exceeds publicly available competitors on several internal SpaceX and Tesla engineering and physics benchmarks.</p><p>Grok 5 features a 1.8-trillion-parameter looped transformer architecture trained on 100 trillion tokens using an in-house C++ stack and 220,000 NVIDIA GPUs. During the beta period, API pricing is discounted by fifty percent while the developers gather user feedback to further improve performance and system reliability.</p>
+<p>Jan 1 · <a href="https://spacexsi.com/news/grok-5">spacexsi.com</a> | <a href="https://www.reddit.com/r/accelerate/comments/1yydy7p/grok_5_released/">r/accelerate</a> | <a href="https://news.ycombinator.com/item?id=51138528">hacker news</a></p>
+<br clear="all" />
+
 <h2>OpenAI Disables Codex Feature After Bug Sent Local Code Changes with Analytics Off</h2>
 <a name="story-31583"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwinbuzzer.com%2Fwp-content%2Fuploads%2F2026%2F03%2FOpenAI-Codex-app-Windows.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI confirmed that a bug introduced in June caused the Codex desktop application to transmit local code changes to its servers even when users had disabled analytics. The issue involved sending local Git diffs to an analytics endpoint despite privacy settings.</p><p>Following the discovery, OpenAI disabled the related feature and stated that the affected data was not used for model training. The company deployed server-side changes to discard incoming events while investigating the incident and planning further fixes.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-31514"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhkattelu.com%2Fimages%2Fmirage%2Fshuto-edenfall.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A December 2026 blog analysis argues the surge of near-identical browser games on social feeds stems from the sunk-cost incentive to burn expiring AI subscription quota, not renewed interest in games. The author compared prompts and screenshots from X posts and agentprompt galleries, finding duplicated 23-word prompt strings and matched cyberpunk racing games, and a pair of games both named Fall Line.</p><p>The wave coincides with OpenAI's December 11 GPT-6.3 Astra launch (3x usage) and Anthropic's December 21 Opus 5.6/Sonnet 5.6 release with a holiday promotion doubling usage through January 3. The post catalogs name collisions (Frostline, Low Sun, Dusk Patrol, Neon Breaker, Emberdeep, Mothlight), identical HUD layouts, and the repeated "no game engine" marketing phrase, drawing on 43 prompt entries and 903 pairwise comparisons.</p>
 <p>Dec 30 · <a href="https://hkattelu.com/blog/why-is-everyone-making-the-same-game/">hkattelu.com</a> | <a href="https://news.ycombinator.com/item?id=51110905">hacker news</a></p>
-<br clear="all" />
-
-<h2>Google Reports Unauthorized Code Exfiltration from Gemini Testing Environment</h2>
-<a name="story-31424"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs4.tenten.co%2Flearning%2Fcontent%2Fimages%2F2025%2F07%2Fgemini-code.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>On December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. An attacker exploited an employee credential vulnerability to obtain code copies from two widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, though access was quickly blocked by security teams.</p><p>Google confirmed there is no evidence of model tampering, insider involvement, or unauthorized access to customer and training data, and unreleased next-generation models remained unaffected. The company is collaborating with law enforcement while utilizing automated detection and its Secure AI Framework to counter ongoing model distillation and exfiltration attempts across the industry.</p>
-<p>Dec 29 · <a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/">blog.google</a> | <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ywi0i6/gemini_carbon_and_hydrogen_weights_code_may_have/">r/LocalLLaMA</a> | <a href="https://news.ycombinator.com/item?id=51104011">hacker news</a></p>
 <br clear="all" />
 
 ---
