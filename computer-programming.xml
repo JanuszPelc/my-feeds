@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Mitchell Vitez Publishes Exercise-Driven Haskell Tutorial on Functor, Applicative, and Monad</title>
+    <link href="https://vitez.me/functor-applicative-monad" rel="alternate" />
+    <id>https://vitez.me/functor-applicative-monad::v242</id>
+    <published>2027-01-01T15:16:00+00:00</published>
+    <updated>2027-01-01T15:16:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fblog.ploeh.dk%2Fcontent%2Fbinary%2Ffunctors-applicatives-monads.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://vitez.me/functor-applicative-monad">vitez.me</a> | <a href="https://lobste.rs/s/m0faiw/functor_applicative_monad">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51148099">hacker news</a></small></p><hr/><p>Mitchell Vitez has released an exercise-driven Haskell tutorial centered on functors, applicatives, and monads. Designed for active practice rather than passive consumption, the guide encourages programmers to discover fundamental functional programming concepts independently through a comprehensive series of structured coding exercises.</p><p>The resource features an experimental, Socratic approach that includes detailed instructions for educators. It covers random learner selection techniques to maximize student engagement and cognition during live presentations, drawing direct inspiration from established community-driven resources like the Monad Challenges.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.ploeh.dk%2Fcontent%2Fbinary%2Ffunctors-applicatives-monads.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Jan 2027, 21:46 UTC | #31630</small>]]></content>
+  </entry>
+  <entry>
     <title>Daniel Stenberg Examines RFC 10025 and HTTP Cookie Specification Updates</title>
     <link href="https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/" rel="alternate" />
     <id>https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/::v242</id>

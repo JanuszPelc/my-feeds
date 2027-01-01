@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Mitchell Vitez Publishes Exercise-Driven Haskell Tutorial on Functor, Applicative, and Monad</h2>
+<a name="story-31630"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.ploeh.dk%2Fcontent%2Fbinary%2Ffunctors-applicatives-monads.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Mitchell Vitez has released an exercise-driven Haskell tutorial centered on functors, applicatives, and monads. Designed for active practice rather than passive consumption, the guide encourages programmers to discover fundamental functional programming concepts independently through a comprehensive series of structured coding exercises.</p><p>The resource features an experimental, Socratic approach that includes detailed instructions for educators. It covers random learner selection techniques to maximize student engagement and cognition during live presentations, drawing direct inspiration from established community-driven resources like the Monad Challenges.</p>
+<p>Jan 1 · <a href="https://vitez.me/functor-applicative-monad">vitez.me</a> | <a href="https://lobste.rs/s/m0faiw/functor_applicative_monad">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51148099">hacker news</a></p>
+<br clear="all" />
+
 <h2>Daniel Stenberg Examines RFC 10025 and HTTP Cookie Specification Updates</h2>
 <a name="story-31626"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-wcsm.alura.com.br%2F2025%2F04%2Fimagem6-46.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Daniel Stenberg discusses the release of RFC 10025, a refreshed and updated HTTP cookie specification that supersedes RFC 6265 from 2011. He highlights key changes and clarifications introduced in the new standard, including updated terminology, explicit rules for case sensitivity, name prefixes like Secure and Host, and capped expiration limits.</p><p>The updated standard incorporates modern practices developed over the past fifteen years, such as browser-driven SameSite concepts and 400-day maximum expiration caps. Stenberg notes that while most changes are manageable and already supported by tools like curl, work on future iterations is already underway within the IETF.</p>
@@ -88,11 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31535"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpiunikaweb.com%2Fwp-content%2Fuploads%2F2026%2F06%2Fladybird-browser-mac-photo.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Ladybird web browser project has released its alpha version for Windows, starting with version 2026.53.0. This native x64 build features Direct3D rendering, GPU-accelerated video decoding, a sandboxed web content environment, and integration with Windows services like spell checking and media controls.</p><p>While originally planned for a later date, user demand prompted the developers to prioritize the Windows port alongside existing macOS and Linux builds. Because it is the newest version, developers expect unique bugs and encourage users to submit crash reports and broken-site notifications through the browser's built-in reporting tools.</p>
 <p>Dec 30 · <a href="https://ladybird.org/posts/windows-alpha/">ladybird.org</a> | <a href="https://news.ycombinator.com/item?id=51120999">hacker news</a></p>
-<br clear="all" />
-
-<h2>Josef Bacik Proposes Seals for Linux File Descriptors</h2>
-<p>Josef Bacik has proposed a new Linux kernel mechanism allowing processes to attach security seals to file descriptors. These seals restrict subsequent actions such as reopening files via proc, modifying access flags, running certain ioctl calls, or altering socket connections, thereby preventing unintended privilege escalation when descriptors are passed between processes.</p><p>The feature complements Bacik’s container cells proposal. While earlier iterations utilized a dedicated fcntl operation, the third version integrates seal requests directly into the openat2 system call via an expanded open_how structure. Although the proposal remains under active discussion and faces minor overhead concerns, it has garnered generally supportive community feedback.</p>
-<p>Dec 30 · <a href="https://lwn.net/ml/all/20261218-b4-ofd-seals-v3-0-93593b025d9b@bacik.io">lwn.net</a> | <a href="https://lobste.rs/s/e7iwsj/file_descriptors_with_strings_attached">lobsters</a></p>
 <br clear="all" />
 
 ---
