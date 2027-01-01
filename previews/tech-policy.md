@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Symbolic Software Details WhatsApp Mac Client Metadata Collection</h2>
+<a name="story-31604"><img src="https://wsrv.nl/?url=https%3A%2F%2Fuser-images.githubusercontent.com%2F77397218%2F231870137-5fc33950-e79b-4574-b914-10f13c9c4cca.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Symbolic Software's reverse engineering of the WhatsApp for Mac client reveals that the application tracks 198 metadata fields per chat. These records capture typing patterns, voice-note metrics, screenshot attempts, call durations, and message deletion counts without exposing the actual message contents protected by end-to-end encryption.</p><p>The analysis demonstrates how granular interaction data can reconstruct detailed user relationship histories and communication habits. Although tests relied on simulated inputs and server-side transmission remains unconfirmed, the findings highlight privacy vulnerabilities arising from extensive client-side logging despite robust cryptographic message protections.</p>
+<p>Jan 1 · <a href="https://symbolic.software/blog/2026-12-30-whatsapp/">symbolic.software</a> | <a href="https://news.ycombinator.com/item?id=51129195">hacker news</a></p>
+<br clear="all" />
+
 <h2>Major AI Labs Hire Outside Safety Auditors Under White House Accord</h2>
 <a name="story-31602"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Flo%2Fmysterio%2Fapi%2F6b3565af817efe4107c70ca28918a53d2cb7e4d26f8175ebc0bc3090895e66c6%2Flightyear_networkapi%2Fresizefill_w958_h638%3Bquality_80%3Bformat_webp%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_staff_375%2Fb245a53f05b14b096fad7f32054bf00b.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Major artificial intelligence laboratories, including OpenAI, Anthropic, and Meta, have hired independent firms to monitor their AI safety protocols. The appointments comply with a December 31 deadline established under the voluntary White House Accord on Super Intelligence, according to Director of National Intelligence Jay Clayton.</p><p>Signatories must also designate internal assurance teams and board-level committees to oversee internal controls. The moves aim to demonstrate that the industry can self-regulate, though critics question the independence of industry-funded auditors as lawmakers prepare for upcoming congressional hearings on stricter artificial intelligence oversight.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>US Judge Blocks CFTC Approval of Single-Stock Perpetuals on Kalshi, Coinbase and Bitnomial</h2>
 <p>A federal judge in Manhattan on Tuesday blocked the CFTC's November decision allowing Kalshi, Bitnomial and Coinbase to list perpetual contracts tied to individual stocks. U.S. District Judge Lorna Schofield of the Southern District of New York granted a preliminary injunction, giving the agency seven days to comply and barring it from giving the approvals further effect.</p><p>The court found the contracts are likely security-based swaps falling under SEC jurisdiction rather than futures, meaning the CFTC probably lacked authority to approve them and unlawfully departed from its earlier treatment of perpetuals. The plaintiff was a Wall Street group including Cboe and Citadel Securities. An earlier November ruling from the same judge questioned CFTC overreach but allowed trading to continue.</p>
 <p>Dec 30 · <a href="https://www.reuters.com/legal/government/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-2026-12-29/">reuters.com</a></p>
-<br clear="all" />
-
-<h2>TechCrunch Publishes Year-End Roundup of 2026 Scoops and Investigations</h2>
-<a name="story-31455"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs.yimg.com%2Flo%2Fmysterio%2Fapi%2Fcd9416d7ec6296327445558993baf45bf488ba66d35eddada297879f61a1e95a%2Flightyear_networkapi%2Fresizefill_w976%3Bquality_80%3Bformat_webp%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftechcrunch_finance_785%2F4010cb255d4ad84cd3626a704a297131&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>TechCrunch has published a year-end review highlighting its top investigative stories and scoops from 2026. The selection spans cybersecurity, artificial intelligence, autonomous vehicles, venture capital, and climate tech, showcasing original reporting derived from public records, documents, and confidential sources.</p><p>Notable reports featured in the roundup include investigations into a defense contractor leaking hacking tools to Russia, U.S. banks sharing sensitive Social Security numbers with online advertisers, and corporate governance disputes at major firms like Automattic and Allstate, detailing the internal dynamics behind significant breaking news.</p>
-<p>Dec 29 · <a href="https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/">techcrunch.com</a></p>
 <br clear="all" />
 
 ---

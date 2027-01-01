@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-policy.png?v=260-75-50</logo>
   <entry>
+    <title>Symbolic Software Details WhatsApp Mac Client Metadata Collection</title>
+    <link href="https://symbolic.software/blog/2026-12-30-whatsapp/" rel="alternate" />
+    <id>https://symbolic.software/blog/2026-12-30-whatsapp/::v242</id>
+    <published>2027-01-01T03:56:00+00:00</published>
+    <updated>2027-01-01T03:56:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fuser-images.githubusercontent.com%2F77397218%2F231870137-5fc33950-e79b-4574-b914-10f13c9c4cca.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://symbolic.software/blog/2026-12-30-whatsapp/">symbolic.software</a> | <a href="https://news.ycombinator.com/item?id=51129195">hacker news</a></small></p><hr/><p>Symbolic Software's reverse engineering of the WhatsApp for Mac client reveals that the application tracks 198 metadata fields per chat. These records capture typing patterns, voice-note metrics, screenshot attempts, call durations, and message deletion counts without exposing the actual message contents protected by end-to-end encryption.</p><p>The analysis demonstrates how granular interaction data can reconstruct detailed user relationship histories and communication habits. Although tests relied on simulated inputs and server-side transmission remains unconfirmed, the findings highlight privacy vulnerabilities arising from extensive client-side logging despite robust cryptographic message protections.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fuser-images.githubusercontent.com%2F77397218%2F231870137-5fc33950-e79b-4574-b914-10f13c9c4cca.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Jan 2027, 14:03 UTC | #31604 | h30,t10</small>]]></content>
+  </entry>
+  <entry>
     <title>Major AI Labs Hire Outside Safety Auditors Under White House Accord</title>
     <link href="https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord" rel="alternate" />
     <id>https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord::v242</id>
