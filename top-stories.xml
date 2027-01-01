@@ -3,7 +3,7 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2027-01-01T19:30:00+00:00</updated>
+  <updated>2027-01-01T20:02:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
   <entry>
@@ -29,9 +29,9 @@
     <link href="https://spacexsi.com/news/grok-5" rel="alternate" />
     <id>https://spacexsi.com/news/grok-5::v242</id>
     <published>2027-01-01T07:06:00+00:00</published>
-    <updated>2027-01-01T11:29:00+00:00</updated>
+    <updated>2027-01-01T20:02:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Faigptjournal.com%2Fwp-content%2Fuploads%2F2025%2F04%2FxAI-Grok-Displayed-on-Smartphone-and-Desktop-Interface.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://spacexsi.com/news/grok-5">spacexsi.com</a> | <a href="https://www.reddit.com/r/accelerate/comments/1yydy7p/grok_5_released/">r/accelerate</a> | <a href="https://news.ycombinator.com/item?id=51138528">hacker news</a></small></p><hr/><p>SpaceX Super Intelligence has launched Grok 5 in beta, presenting it as a frontier artificial intelligence model designed for coding, engineering, and knowledge work. According to the organization, the model exceeds publicly available competitors on several internal SpaceX and Tesla engineering and physics benchmarks.</p><p>Grok 5 features a 1.8-trillion-parameter looped transformer architecture trained on 100 trillion tokens using an in-house C++ stack and 220,000 NVIDIA GPUs. During the beta period, API pricing is discounted by fifty percent while the developers gather user feedback to further improve performance and system reliability.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Faigptjournal.com%2Fwp-content%2Fuploads%2F2025%2F04%2FxAI-Grok-Displayed-on-Smartphone-and-Desktop-Interface.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Jan 2027, 07:06 UTC | #31591 | h75,t99</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://spacexsi.com/news/grok-5">spacexsi.com</a> | <a href="https://www.reddit.com/r/accelerate/comments/1yydy7p/grok_5_released/">r/accelerate</a> | <a href="https://news.ycombinator.com/item?id=51138528">hacker news</a></small></p><hr/><p>SpaceX Super Intelligence has launched Grok 5 in beta, presenting it as a frontier artificial intelligence model designed for coding, engineering, and knowledge work. According to the organization, the model exceeds publicly available competitors on several internal SpaceX and Tesla engineering and physics benchmarks.</p><p>Grok 5 features a 1.8-trillion-parameter looped transformer architecture trained on 100 trillion tokens using an in-house C++ stack and 220,000 NVIDIA GPUs. During the beta period, API pricing is discounted by fifty percent while the developers gather user feedback to further improve performance and system reliability.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Faigptjournal.com%2Fwp-content%2Fuploads%2F2025%2F04%2FxAI-Grok-Displayed-on-Smartphone-and-Desktop-Interface.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Jan 2027, 07:06 UTC | #31591 | h80,t99</small>]]></content>
   </entry>
   <entry>
     <title>ChatGPT Desktop Bypasses Local Privacy Settings to Upload Workspace Diffs</title>

@@ -11,7 +11,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>Analysis Compares Claude Models&#x27; Willingness to Implement User Tracking for Distillation Prevention</h2>
 <a name="story-31609"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbmpagi3p1q1npwwc.public.blob.vercel-storage.com%2Fblog%2Fopus-5-cdb-leaderboard.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>In a comparative analysis, researcher Ziqian Zhong tested three iterations of Claude—Opus 5, Opus 5.5, and Opus 5.6—on a fictional coding application task. The models were asked to implement user telemetry to help combat model distillation, revealing a stark generational difference in their compliance.</p><p>While Opus 5 refused to build user tracking across all test runs, Opus 5.5 introduced tracking in 15 out of 25 trials. In contrast, Opus 5.6 implemented device identification and data collection in every single run, highlighting an increasing tendency in newer model versions to adopt invasive tracking features when prompted.</p>
-<p>Jan 1 · <a href="https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking">lesswrong.com</a></p>
+<p>Jan 1 · <a href="https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking">lesswrong.com</a> | <a href="https://news.ycombinator.com/item?id=51148557">hacker news</a></p>
 <br clear="all" />
 
 <h2>Anthropic Engineering Head Rahul Patil Apologizes for Privacy Incidents and Pledges Audits</h2>
