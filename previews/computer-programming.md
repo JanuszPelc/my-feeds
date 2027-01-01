@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Long-Time Mac User Switches to Fedora Linux Citing macOS Decline</h2>
+<a name="story-31610"><img src="https://wsrv.nl/?url=https%3A%2F%2Fignorethecode.net%2Fupload%2F824%2Fscreenshot.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A long-time Macintosh user has transitioned to a Framework laptop running Fedora and GNOME, arguing that the Linux desktop environment successfully delivers the responsive performance, clean interface design, and stable Unix foundations that modern versions of macOS no longer provide to users.</p><p>The author criticizes recent macOS quality control issues, heavy-handed artificial intelligence integrations, cumbersome permission prompts, and restrictive visual design trends. In contrast, the customized Linux setup provides a stable, fast, and sensible computing experience entirely free from unwanted system interruptions or intrusive design restrictions.</p>
+<p>Jan 1 · <a href="https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/">ignorethecode.net</a> | <a href="https://lobste.rs/s/ejjfrn/mac_i_want_is_linux">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51122353">hacker news</a></p>
+<br clear="all" />
+
 <h2>Analysis Finds Persistent User Tracking in Major AI Developer Tools</h2>
 <p>An analysis of several developer-focused AI tools and coding assistants reveals that platforms like OpenAI's Codex CLI and Google's Antigravity continue to transmit stable machine identifiers, installation IDs, or Git repository context even when users explicitly disable telemetry and analytics.</p><p>While some applications respect opt-out settings for usage statistics, others retain hidden tracking mechanisms, including remote URLs and unredacted error traces. The findings highlight ongoing challenges regarding user privacy and data collection practices across mainstream artificial intelligence development environments.</p>
 <p>Dec 31 · <a href="https://awfulaitools.com/blog">awfulaitools.com</a> | <a href="https://news.ycombinator.com/item?id=51135759">hacker news</a></p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31527"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.devopsschool.com%2Fblog%2Fwp-content%2Fuploads%2F2023%2F09%2Fimage-223.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Gleam programming language team has released version 1.20.0, introducing mandatory semantic version verification and removing support for publishing initial development version-zero packages. The update aims to ensure proper versioning discipline, prevent human error during library updates, and maintain compatibility across the package ecosystem.</p><p>Additional updates include native Erlang debugger support through integration with the edb tool, automated security advisory notifications via the Erlang Ecosystem Foundation, and numerous language server enhancements alongside compiler performance optimizations designed to significantly streamline the daily developer workflow.</p>
 <p>Dec 30 · <a href="https://gleam.run/news/banning-zerover-and-verifying-semver/">gleam.run</a> | <a href="https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam">lobsters</a></p>
-<br clear="all" />
-
-<h2>How to Support Someone&#x27;s Goals Without Nagging, a Business Communication Teacher Says</h2>
-<a name="story-31507"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.livewellwithsharonmartin.com%2Fwp-content%2Fuploads%2F2021%2F11%2FHow-to-respond-to-unsolicited-advice-1-1024x1024.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A Carnegie Mellon University business communication instructor argues that support often curdles into supervision when people treat a shared goal as an open invitation for commentary. She suggests asking whether someone wants listening, feedback, or space, offering specific suggestions instead of vague ones, and revisiting whether check-ins still help.</p><p>The essay draws on research showing that unsolicited advice and controlling language trigger resistance, while advice perceived as respectful and useful predicts follow-through. It also gives scripts for recipients who feel monitored — and for advice-givers asked to back off, who are urged to accept a "no" and follow through.</p>
-<p>Dec 30 · <a href="https://theconversation.com/are-you-cheering-them-on-or-driving-them-crazy-how-to-support-someones-goals-without-becoming-the-person-they-avoid-297476">theconversation.com</a></p>
 <br clear="all" />
 
 ---

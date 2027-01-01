@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Long-Time Mac User Switches to Fedora Linux Citing macOS Decline</title>
+    <link href="https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/" rel="alternate" />
+    <id>https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/::v242</id>
+    <published>2027-01-01T00:32:00+00:00</published>
+    <updated>2027-01-01T00:32:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fignorethecode.net%2Fupload%2F824%2Fscreenshot.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/">ignorethecode.net</a> | <a href="https://lobste.rs/s/ejjfrn/mac_i_want_is_linux">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51122353">hacker news</a></small></p><hr/><p>A long-time Macintosh user has transitioned to a Framework laptop running Fedora and GNOME, arguing that the Linux desktop environment successfully delivers the responsive performance, clean interface design, and stable Unix foundations that modern versions of macOS no longer provide to users.</p><p>The author criticizes recent macOS quality control issues, heavy-handed artificial intelligence integrations, cumbersome permission prompts, and restrictive visual design trends. In contrast, the customized Linux setup provides a stable, fast, and sensible computing experience entirely free from unwanted system interruptions or intrusive design restrictions.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fignorethecode.net%2Fupload%2F824%2Fscreenshot.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Jan 2027, 06:43 UTC | #31610</small>]]></content>
+  </entry>
+  <entry>
     <title>Analysis Finds Persistent User Tracking in Major AI Developer Tools</title>
     <link href="https://awfulaitools.com/blog" rel="alternate" />
     <id>https://awfulaitools.com/blog::v242</id>
