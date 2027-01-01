@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Sri Lankan Academy Continues Training Students to Produce Anti-Immigrant AI Content for British Facebook Users</h2>
+<a name="story-31603"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com%2Fcdn.sg.thesun.lk%2Fassets%2Fuploads%2Fimage_b5ea8ee452.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Investigations reveal that a Sri Lankan influencer named Geeth Sooriyapura continues to run online academies training hundreds of students to generate and monetize racist AI content targeting British Facebook users. Despite previous platform interventions, participants use fake British business profiles to evade detection and drive high-engagement reactions for financial profit.</p><p>Sooriyapura established his commercial network following Meta's expansion of creator monetization schemes. The operation exploits anti-migrant narratives and vulnerabilities in platform enforcement, highlighting ongoing challenges for social media companies in curbing coordinated disinformation networks that profit from political and racial division across borders.</p>
+<p>Dec 31 · <a href="https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite">tamilguardian.com</a> | <a href="https://www.thetimes.com/uk/technology-uk/article/sri-lanka-academy-britain-ai-hate-machine-0zhhzwxd9">thetimes.com</a> | <a href="https://news.ycombinator.com/item?id=51130327">hacker news</a></p>
+<br clear="all" />
+
 <h2>Xcel Energy Signs 20-Year Power Deal for Unnamed Hyperscaler Data Center</h2>
 <a name="story-31567"><img src="https://wsrv.nl/?url=https%3A%2F%2Fshop.pv-magazine.com%2Fwp-content%2Fuploads%2F2019%2F07%2Fxcel_energy_building_ucs.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>US utility Xcel Energy disclosed in a regulatory filing that it has entered into a 20-year electric service agreement with an unnamed hyperscaler to supply power for a data center. The project involves about $8 billion in incremental capital investment and approximately 4.4 gigawatts of new generation capacity.</p><p>The agreement is supported by roughly 3,000 megawatts of company-owned generation and 1,400 megawatts from power purchase agreements. Regulatory approval filings for the arrangement are expected to take place in 2027.</p>
@@ -87,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-31480"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.trendforce.com%2Fblog%2Fwp-content%2Fuploads%2F2026%2F12%2F30112907%2FGoogle-TPU-shipments-vs.-NVIDIA.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Industry projections indicate Google expects to match Nvidia in artificial intelligence chip production volumes by 2027 at contract manufacturers like TSMC. This shift comes as customers become increasingly open to alternative suppliers, challenging Nvidia's long-standing dominance in the specialized hardware market.</p><p>Analysts report that Google's production plans could scale up significantly toward 2028, potentially rivaling total accelerator shipments. Capacity bottlenecks at primary foundries are also pushing major technology firms to explore alternative semiconductor foundries, opening new competitive opportunities across the industry.</p>
 <p>Dec 30 · <a href="https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/">reuters.com</a></p>
-<br clear="all" />
-
-<h2>Oracle Arranges Up to $15.7B Loan From Broadcom to Buy OpenAI&#x27;s Jalapeño Chips</h2>
-<p>Oracle has arranged a secured delayed-draw term loan of up to $15.7 billion from Broadcom, per regulatory filings, with the borrowing intended to fund purchases of OpenAI's custom-designed Jalapeño data center chips developed jointly with Broadcom. The filing does not name the lender; The Information's sources identify Broadcom and the intended chip purchase.</p><p>The loan agreement carries aggregate commitments drawable through March 2029 at a fixed 5.50% rate, and nothing was drawn as of quarter-end. The structure adds to concerns about circular financing across the AI buildout, with the Wall Street Journal reporting Broadcom has sought over $50 billion in financing for custom OpenAI chips.</p>
-<p>Dec 30 · <a href="https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips">theinformation.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yx5l7l/oracle_lines_up_to_157_billion_from_broadcom_for/">r/technology</a></p>
 <br clear="all" />
 
 ---

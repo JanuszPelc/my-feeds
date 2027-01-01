@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>France Suspends National ID Agency Website Following Cyberattack</h2>
+<a name="story-31572"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.cybersecurityinsight.us%2Fimages%2Ffrance1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>France's Interior Ministry suspended the online services of its national identity document agency following a cyberattack that appears to have compromised personal data. The breach affects platforms managing passports, identity cards, and driving licenses, prompting authorities to shut down access while investigating the security incident.</p><p>The sudden shutdown disrupts essential administrative procedures for citizens across the country, leaving online application services offline with no immediate reopening date announced. Officials are working to assess the full scope of the breach and secure digital systems against potential exploitation of the leaked personal information.</p>
+<p>Dec 31 · <a href="https://www.bloomberg.com/news/articles/2026-12-31/france-s-id-card-agency-suspends-site-after-cyberattack">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Ariadne Publishes Essay Advocating Continued Use of RSA-4096</h2>
 <a name="story-31598"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.jscape.com%2Fwp-content%2Fuploads%2F1_409620bit20key.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An opinion essay published by Ariadne argues that system administrators should rely on RSA-4096 rather than deferring blindly to government cryptographic recommendations. The author contends that RSA is thoroughly analyzed over decades of public cryptanalysis and does not require trusting mysterious mathematical constants supplied by intelligence agencies.</p><p>The essay addresses common counterarguments concerning emerging quantum computing threats and strict compliance standards like FIPS. It asserts that quantum hardware capable of breaking RSA-4096 remains theoretical and distant, while bureaucratic compliance certifications do not substitute for rigorous threat modeling and independent security evaluations.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-31525"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FzW3OKIq7LYQ%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Hugo van Kemenade outlines the practical process of upgrading legacy SSH keys to stronger cryptographic standards, such as ECDSA P-384 or RSA-4096, in preparation for emerging post-quantum security requirements. The article details methods for identifying outdated keys across local machines and developer platforms like GitHub.</p><p>Although P-384 is currently recommended, ongoing compatibility limitations with tools like 1Password often require falling back to RSA-4096 keys. The guide provides step-by-step instructions for generating secure replacements, updating remote service configurations, and safely removing deprecated credentials from both local environments and remote hosting platforms.</p>
 <p>Dec 30 · <a href="https://hugovk.dev/blog/2026/upgrading-ssh-keys/">hugovk.dev</a> | <a href="https://lobste.rs/s/cyikc0/upgrading_ssh_keys">lobsters</a></p>
-<br clear="all" />
-
-<h2>Linux Kernel CVE-2026-157840 Memory Corruption Flaw Discovered</h2>
-<a name="story-31487"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcoreupdate.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fschema-confusedtcp-en-1024x646.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A type confusion flaw in the Linux IP/TCP stack, dubbed "ConfusedTCP" (CVE-2026-157840), allows remote unauthenticated attackers to trigger kernel memory corruption. The vulnerability exists in versions v3.6 through v7.4 and can lead to a kernel panic or remote code execution under specific conditions.</p><p>The flaw arises because the kernel fails to verify if a socket is communicating over IPv6 while processing IPv4 ICMP errors. Attackers can exploit this via hash collisions, SYN cookie guesses, or L2TP tunnels. Patches are available for stable branches 7.3.11 and 6.18.71.</p>
-<p>Dec 30 · <a href="https://www.openwall.com/lists/oss-security/2026/12/29/9">openwall.com</a> | <a href="https://agus.red/ConfusedTCP">agus.red</a> | <a href="https://lobste.rs/s/0jq2xi/oss_security_cve_2026_157840_confusedtcp">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51109304">hacker news</a></p>
 <br clear="all" />
 
 ---

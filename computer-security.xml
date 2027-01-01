@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>France Suspends National ID Agency Website Following Cyberattack</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-31/france-s-id-card-agency-suspends-site-after-cyberattack" rel="alternate" />
+    <id>https://www.bloomberg.com/news/articles/2026-12-31/france-s-id-card-agency-suspends-site-after-cyberattack::v242</id>
+    <published>2026-12-31T19:49:00+00:00</published>
+    <updated>2026-12-31T19:49:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.cybersecurityinsight.us%2Fimages%2Ffrance1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bloomberg.com/news/articles/2026-12-31/france-s-id-card-agency-suspends-site-after-cyberattack">bloomberg.com</a></small></p><hr/><p>France's Interior Ministry suspended the online services of its national identity document agency following a cyberattack that appears to have compromised personal data. The breach affects platforms managing passports, identity cards, and driving licenses, prompting authorities to shut down access while investigating the security incident.</p><p>The sudden shutdown disrupts essential administrative procedures for citizens across the country, leaving online application services offline with no immediate reopening date announced. Officials are working to assess the full scope of the breach and secure digital systems against potential exploitation of the leaked personal information.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.cybersecurityinsight.us%2Fimages%2Ffrance1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Jan 2027, 02:31 UTC | #31572 | t10</small>]]></content>
+  </entry>
+  <entry>
     <title>Ariadne Publishes Essay Advocating Continued Use of RSA-4096</title>
     <link href="https://just-use-rsa-4096-and-stop-caring.com/" rel="alternate" />
     <id>https://just-use-rsa-4096-and-stop-caring.com/::v242</id>
