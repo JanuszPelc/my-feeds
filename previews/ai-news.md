@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>OpenAI Disables Codex Feature After Bug Sent Local Code Changes with Analytics Off</h2>
+<a name="story-31583"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwinbuzzer.com%2Fwp-content%2Fuploads%2F2026%2F03%2FOpenAI-Codex-app-Windows.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenAI confirmed that a bug introduced in June caused the Codex desktop application to transmit local code changes to its servers even when users had disabled analytics. The issue involved sending local Git diffs to an analytics endpoint despite privacy settings.</p><p>Following the discovery, OpenAI disabled the related feature and stated that the affected data was not used for model training. The company deployed server-side changes to discard incoming events while investigating the incident and planning further fixes.</p>
+<p>Dec 31 · <a href="https://x.com/thsottiaux/status/2138705110570336332">x.com</a> | <a href="https://github.com/openai/codex/issues/71902">github.com</a></p>
+<br clear="all" />
+
 <h2>River AI Releases River-1-Base Open-Weight Foundation Model</h2>
 <a name="story-31579"><img src="https://wsrv.nl/?url=https%3A%2F%2Friver.ai%2Fassets%2Friver-1-architecture.svg%3Fv%3D2&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>River AI has released River-1-Base, a 2.66-trillion-parameter open-weight mixture-of-experts foundation model featuring 52.8 billion active parameters per token. Trained on 15.42 trillion tokens across 2,304 NVIDIA GB300 GPUs, the model achieves a 50.4-to-one sparsity ratio while sustaining 57 percent model floating-point utilization and high operational goodput throughout pretraining.</p><p>Built by a four-person team in approximately sixty days, the architecture incorporates 1,536 routed experts per layer, Engram conditional memory, and a native one-million-token context length using a hybrid attention mechanism. The complete model weights are now available on Hugging Face under a permissive open-weight license.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-31424"><img src="https://wsrv.nl/?url=https%3A%2F%2Fs4.tenten.co%2Flearning%2Fcontent%2Fimages%2F2025%2F07%2Fgemini-code.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>On December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. An attacker exploited an employee credential vulnerability to obtain code copies from two widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, though access was quickly blocked by security teams.</p><p>Google confirmed there is no evidence of model tampering, insider involvement, or unauthorized access to customer and training data, and unreleased next-generation models remained unaffected. The company is collaborating with law enforcement while utilizing automated detection and its Secure AI Framework to counter ongoing model distillation and exfiltration attempts across the industry.</p>
 <p>Dec 29 · <a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/">blog.google</a> | <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ywi0i6/gemini_carbon_and_hydrogen_weights_code_may_have/">r/LocalLLaMA</a> | <a href="https://news.ycombinator.com/item?id=51104011">hacker news</a></p>
-<br clear="all" />
-
-<h2>OpenUncensored Launches OpenAI-Compatible API Router for Uncensored LLMs</h2>
-<a name="story-31456"><img src="https://wsrv.nl/?url=https%3A%2F%2Fopenuncensored.com%2Fdesktop-agent.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenUncensored provides an OpenAI-compatible API router dedicated entirely to abliterated and uncensored artificial intelligence models. The platform offers direct GPU inference for various open-weight models, featuring zero markup pricing where users pay the serving provider's exact per-token cost without any additional platform fees, monthly subscriptions, or required account registrations.</p><p>To evaluate model reliability beyond standard benchmarks, the service introduces a proprietary leaderboard tracking intelligence, agentic task completion, and behavioral drift. Additionally, OpenUncensored provides desktop applications for macOS and Windows, integrating local coding agent capabilities with private key management and completely anonymous, prepaid access.</p>
-<p>Dec 29 · <a href="https://openuncensored.com">openuncensored.com</a> | <a href="https://news.ycombinator.com/item?id=51097527">hacker news</a></p>
 <br clear="all" />
 
 ---

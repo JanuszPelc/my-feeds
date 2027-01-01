@@ -3,17 +3,26 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2027-01-01T01:24:00+00:00</updated>
+  <updated>2027-01-01T05:26:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>OpenAI Disables Codex Feature After Bug Sent Local Code Changes with Analytics Off</title>
+    <link href="https://x.com/thsottiaux/status/2138705110570336332" rel="alternate" />
+    <id>https://x.com/thsottiaux/status/2138705110570336332::v242</id>
+    <published>2026-12-31T23:24:00+00:00</published>
+    <updated>2026-12-31T23:24:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwinbuzzer.com%2Fwp-content%2Fuploads%2F2026%2F03%2FOpenAI-Codex-app-Windows.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://x.com/thsottiaux/status/2138705110570336332">x.com</a> | <a href="https://github.com/openai/codex/issues/71902">github.com</a></small></p><hr/><p>OpenAI confirmed that a bug introduced in June caused the Codex desktop application to transmit local code changes to its servers even when users had disabled analytics. The issue involved sending local Git diffs to an analytics endpoint despite privacy settings.</p><p>Following the discovery, OpenAI disabled the related feature and stated that the affected data was not used for model training. The company deployed server-side changes to discard incoming events while investigating the incident and planning further fixes.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwinbuzzer.com%2Fwp-content%2Fuploads%2F2026%2F03%2FOpenAI-Codex-app-Windows.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Jan 2027, 05:26 UTC | #31583 | t69</small>]]></content>
+  </entry>
   <entry>
     <title>River AI Releases River-1-Base Open-Weight Foundation Model</title>
     <link href="https://river.ai/river-1-base" rel="alternate" />
     <id>https://river.ai/river-1-base::v242</id>
     <published>2026-12-31T23:22:00+00:00</published>
-    <updated>2026-12-31T23:22:00+00:00</updated>
+    <updated>2027-01-01T05:26:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Friver.ai%2Fassets%2Friver-1-architecture.svg%3Fv%3D2&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://river.ai/river-1-base">river.ai</a> | <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yybnrj/river_ai_released_a_266t_openweight_foundation/">r/LocalLLaMA</a> | <a href="https://news.ycombinator.com/item?id=51136885">hacker news</a></small></p><hr/><p>River AI has released River-1-Base, a 2.66-trillion-parameter open-weight mixture-of-experts foundation model featuring 52.8 billion active parameters per token. Trained on 15.42 trillion tokens across 2,304 NVIDIA GB300 GPUs, the model achieves a 50.4-to-one sparsity ratio while sustaining 57 percent model floating-point utilization and high operational goodput throughout pretraining.</p><p>Built by a four-person team in approximately sixty days, the architecture incorporates 1,536 routed experts per layer, Engram conditional memory, and a native one-million-token context length using a hybrid attention mechanism. The complete model weights are now available on Hugging Face under a permissive open-weight license.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Friver.ai%2Fassets%2Friver-1-architecture.svg%3Fv%3D2&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Jan 2027, 05:02 UTC | #31579 | t95</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://river.ai/river-1-base">river.ai</a> | <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yybnrj/river_ai_released_a_266t_openweight_foundation/">r/LocalLLaMA</a> | <a href="https://news.ycombinator.com/item?id=51136885">hacker news</a></small></p><hr/><p>River AI has released River-1-Base, a 2.66-trillion-parameter open-weight mixture-of-experts foundation model featuring 52.8 billion active parameters per token. Trained on 15.42 trillion tokens across 2,304 NVIDIA GB300 GPUs, the model achieves a 50.4-to-one sparsity ratio while sustaining 57 percent model floating-point utilization and high operational goodput throughout pretraining.</p><p>Built by a four-person team in approximately sixty days, the architecture incorporates 1,536 routed experts per layer, Engram conditional memory, and a native one-million-token context length using a hybrid attention mechanism. The complete model weights are now available on Hugging Face under a permissive open-weight license.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Friver.ai%2Fassets%2Friver-1-architecture.svg%3Fv%3D2&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Jan 2027, 05:02 UTC | #31579 | h49,t95</small>]]></content>
   </entry>
   <entry>
     <title>Matt Beton Reconstructs Vinyl Record Audio Using iPhone Camera and AI</title>
