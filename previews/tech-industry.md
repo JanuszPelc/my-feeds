@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Tesla Unveils Optimus Gen 3 Humanoid Robot in Autonomous Demonstrations</h2>
+<a name="story-31596"><img src="https://wsrv.nl/?url=https%3A%2F%2Frmf24.rmffm.pl%2Fattachments%2F000M5AH42CKVQ0U8-C0.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Tesla has released video footage showcasing its new Optimus Gen 3 humanoid robots performing various tasks autonomously and without teleoperation. The demonstrations feature the machines playing soccer against one another, lifting and carrying a sofa, and sorting groceries within simulated home and work environments.</p><p>The long-awaited debut follows earlier schedule adjustments as engineers applied final refinements to the platform. Although the footage highlights major advancements in bipedal dexterity and autonomous coordination, Tesla has not yet disclosed official pricing or a definitive commercial release date for outside customers.</p>
+<p>Jan 1 · <a href="https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/">forbes.com</a></p>
+<br clear="all" />
+
 <h2>US Government Secures Warrant for Stake in AI Contractor Air Space Intelligence</h2>
 <a name="story-31585"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdronexl.co%2Fwp-content%2Fuploads%2F2024%2F05%2FFAA-Expands-Drone-Integration-with-New-Service-Supplier-Applications-2000x1119.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The U.S. government secured a warrant allowing it to acquire up to a 10 percent equity stake in Air Space Intelligence. The startup previously secured an $875 million Federal Aviation Administration contract in June to develop advanced artificial intelligence tools for air traffic management.</p><p>Valued at $3 billion in September, the company's arrangement with the federal government has raised questions regarding the regulator's legal authority to hold equity stakes in its technology contractors, drawing scrutiny over the unique public-private partnership model in aviation modernization efforts.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-31486"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.techspot.com%2Fimages2%2Fnews%2Fts3_thumbs%2F2024%2F01%2F2024-01-03-ts3_thumbs-8ae.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>SK Hynix has disclosed plans to spend approximately $7 billion on advanced deep ultraviolet lithography equipment from ASML Holding over a two-year period. The substantial investment aims to significantly boost the memory maker's artificial intelligence chip production capacity starting in 2027.</p><p>The regulatory filing indicates the South Korean semiconductor giant will acquire the DUV scanners incrementally, paying per machine as deliveries occur through 2028. This move follows previous high-value equipment agreements and underscores the industry-wide rush to secure essential manufacturing hardware to meet soaring AI hardware demands.</p>
 <p>Dec 30 · <a href="https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear">bloomberg.com</a></p>
-<br clear="all" />
-
-<h2>Amazon, Alphabet, Meta, Microsoft, and Oracle Projected to Reach $1.2 Trillion in 2027 Capex</h2>
-<a name="story-31481"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHKjXiC4bAAA1vF9.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Visible Alpha consensus estimates indicate that Amazon, Alphabet, Meta, Microsoft, and Oracle will spend a combined $1.2 trillion on capital expenditures in 2027. This projected figure surpasses the total capital spending of all other S&amp;P 500 companies combined, driven by massive investments in artificial intelligence infrastructure.</p><p>The unprecedented spending surge underscores the aggressive infrastructure buildout required to support generative artificial intelligence workloads. Analysts note that such capital allocation levels highlight both the high stakes of the ongoing technology arms race and the growing financial pressure on major hyperscalers' balance sheets and cash flows.</p>
-<p>Dec 30 · <a href="https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55">ft.com</a></p>
 <br clear="all" />
 
 ---
