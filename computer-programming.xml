@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Daniel Stenberg Examines RFC 10025 and HTTP Cookie Specification Updates</title>
+    <link href="https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/" rel="alternate" />
+    <id>https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/::v242</id>
+    <published>2027-01-01T07:33:00+00:00</published>
+    <updated>2027-01-01T07:33:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn-wcsm.alura.com.br%2F2025%2F04%2Fimagem6-46.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/">daniel.haxx.se</a> | <a href="https://lobste.rs/s/yvvcny/cookies_refreshed_rfc_10025">lobsters</a></small></p><hr/><p>Daniel Stenberg discusses the release of RFC 10025, a refreshed and updated HTTP cookie specification that supersedes RFC 6265 from 2011. He highlights key changes and clarifications introduced in the new standard, including updated terminology, explicit rules for case sensitivity, name prefixes like Secure and Host, and capped expiration limits.</p><p>The updated standard incorporates modern practices developed over the past fifteen years, such as browser-driven SameSite concepts and 400-day maximum expiration caps. Stenberg notes that while most changes are manageable and already supported by tools like curl, work on future iterations is already underway within the IETF.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-wcsm.alura.com.br%2F2025%2F04%2Fimagem6-46.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Jan 2027, 18:15 UTC | #31626</small>]]></content>
+  </entry>
+  <entry>
     <title>The Last Shelf Open-Source Book Preservation App</title>
     <link href="https://thelastshelf.org/" rel="alternate" />
     <id>https://thelastshelf.org/::v242</id>

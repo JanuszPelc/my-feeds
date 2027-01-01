@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Daniel Stenberg Examines RFC 10025 and HTTP Cookie Specification Updates</h2>
+<a name="story-31626"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn-wcsm.alura.com.br%2F2025%2F04%2Fimagem6-46.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Daniel Stenberg discusses the release of RFC 10025, a refreshed and updated HTTP cookie specification that supersedes RFC 6265 from 2011. He highlights key changes and clarifications introduced in the new standard, including updated terminology, explicit rules for case sensitivity, name prefixes like Secure and Host, and capped expiration limits.</p><p>The updated standard incorporates modern practices developed over the past fifteen years, such as browser-driven SameSite concepts and 400-day maximum expiration caps. Stenberg notes that while most changes are manageable and already supported by tools like curl, work on future iterations is already underway within the IETF.</p>
+<p>Jan 1 · <a href="https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/">daniel.haxx.se</a> | <a href="https://lobste.rs/s/yvvcny/cookies_refreshed_rfc_10025">lobsters</a></p>
+<br clear="all" />
+
 <h2>The Last Shelf Open-Source Book Preservation App</h2>
 <a name="story-31615"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.istockphoto.com%2Fid%2F1352653419%2Fvector%2Fplenty-of-books-on-the-shelves-in-blue-shadows-vector-illustration.jpg%3Fs%3D612x612%26w%3D0%26k%3D20%26c%3DoUnu4QgRV3Si1OoeVl38fBLfoXsX01NKKbcqm1-vFCU%3D&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Last Shelf is a free, open-source application designed to help preserve digital literature by distributing books and papers across a decentralized network using BitTorrent. Users can search a catalog containing 157 million titles, select specific files to keep locally, and share them with other network participants without requiring accounts.</p><p>Operating independently from other digital repositories such as Anna's Archive and Library Genesis, the project relies exclusively on publicly available metadata and torrent lists. The application avoids hosting files directly, instead functioning solely as a catalog and peer-to-peer coordinator designed to prevent the permanent loss of vulnerable library collections.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Josef Bacik Proposes Seals for Linux File Descriptors</h2>
 <p>Josef Bacik has proposed a new Linux kernel mechanism allowing processes to attach security seals to file descriptors. These seals restrict subsequent actions such as reopening files via proc, modifying access flags, running certain ioctl calls, or altering socket connections, thereby preventing unintended privilege escalation when descriptors are passed between processes.</p><p>The feature complements Bacik’s container cells proposal. While earlier iterations utilized a dedicated fcntl operation, the third version integrates seal requests directly into the openat2 system call via an expanded open_how structure. Although the proposal remains under active discussion and faces minor overhead concerns, it has garnered generally supportive community feedback.</p>
 <p>Dec 30 · <a href="https://lwn.net/ml/all/20261218-b4-ofd-seals-v3-0-93593b025d9b@bacik.io">lwn.net</a> | <a href="https://lobste.rs/s/e7iwsj/file_descriptors_with_strings_attached">lobsters</a></p>
-<br clear="all" />
-
-<h2>Chris Curry, Acorn Computers Co-founder Behind the BBC Micro, Dies Aged 80</h2>
-<a name="story-31496"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.computinghistory.org.uk%2Fuserdata%2Fimages%2Flarge%2F31%2F50%2Fproduct-73150.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Chris Curry, the businessman and computing pioneer who co-founded Acorn Computers and won the 1979 BBC contract to build the BBC Micro, has died aged 80. Acorn sold 1.5m Micros to schools, colleges and homes, and his deeper legacy is the ARM processor developed at Acorn, now central to smartphones, cloud servers and Nvidia's AI data-centre hardware.</p><p>Curry worked at Sinclair Radionics from 1966, helping develop the Sinclair Executive slimline calculator before co-founding Cambridge Processor Unit in 1978 with Hermann Hauser and Andy Hopper. Acorn's 1990 joint venture with Apple and VLSI Technology became Arm Holdings, valued around $170bn; Martin Freeman played him in the 2009 TV film Micro Men.</p>
-<p>Dec 30 · <a href="https://www.theguardian.com/technology/2026/dec/29/chris-curry-obituary">theguardian.com</a> | <a href="https://en.wikipedia.org/wiki/Christopher_Curry_(businessman)">en.wikipedia.org</a></p>
 <br clear="all" />
 
 ---

@@ -3,7 +3,7 @@
   <title>computer-security</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml</id>
-  <updated>2027-01-01T13:06:00+00:00</updated>
+  <updated>2027-01-01T18:15:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
@@ -56,9 +56,9 @@
     <link href="https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/" rel="alternate" />
     <id>https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/::v242</id>
     <published>2026-12-31T16:13:00+00:00</published>
-    <updated>2026-12-31T16:13:00+00:00</updated>
+    <updated>2027-01-01T18:15:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmarvel-b1-cdn.bc0a.com%2Ff00000000310757%2Fwww.fortinet.com%2Fcontent%2Fdam%2Ffortinet%2Fimages%2Fcyberglossary%2Fdata-breach.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/">9to5mac.com</a> | <a href="https://37signals.com/notice/2026-12-30">37signals.com</a></small></p><hr/><p>37signals revealed that an internal key mistakenly published in public code allowed unauthorized access to account details for approximately 76,000 users across Basecamp, HEY, Fizzy, and older products. The compromised data included names, email addresses, billing details, and partial credit card information, though passwords and full card numbers remained safe.</p><p>Although the exposure lasted for over a year, company logs only trace activity back about a month, leaving prior access unconfirmed. Impacted account holders are receiving notification emails, and 37signals has advised users to remain vigilant against potential phishing attempts leveraging the exposed contact information and account details.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmarvel-b1-cdn.bc0a.com%2Ff00000000310757%2Fwww.fortinet.com%2Fcontent%2Fdam%2Ffortinet%2Fimages%2Fcyberglossary%2Fdata-breach.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>31 Dec 2026, 21:39 UTC | #31562 | t69</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/">9to5mac.com</a> | <a href="https://37signals.com/notice/2026-12-30">37signals.com</a> | <a href="https://news.ycombinator.com/item?id=51147603">hacker news</a></small></p><hr/><p>37signals revealed that an internal key mistakenly published in public code allowed unauthorized access to account details for approximately 76,000 users across Basecamp, HEY, Fizzy, and older products. The compromised data included names, email addresses, billing details, and partial credit card information, though passwords and full card numbers remained safe.</p><p>Although the exposure lasted for over a year, company logs only trace activity back about a month, leaving prior access unconfirmed. Impacted account holders are receiving notification emails, and 37signals has advised users to remain vigilant against potential phishing attempts leveraging the exposed contact information and account details.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmarvel-b1-cdn.bc0a.com%2Ff00000000310757%2Fwww.fortinet.com%2Fcontent%2Fdam%2Ffortinet%2Fimages%2Fcyberglossary%2Fdata-breach.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>31 Dec 2026, 21:39 UTC | #31562 | t69</small>]]></content>
   </entry>
   <entry>
     <title>Researcher Publishes Raw Claude Desktop Cache Files Showing Sift Science Beacon Data</title>
