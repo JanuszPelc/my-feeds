@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>FCC Approves Nvidia-Backed Starcloud&#x27;s 88,000-Satellite Orbital Data Center Plan</h2>
+<a name="story-31589"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbehindtheblack.com%2Fwp-content%2Fuploads%2F2026%2F03%2FStarcloud260316.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The US Federal Communications Commission has authorized Nvidia-backed startup Starcloud to deploy up to 88,000 satellites for orbital data centers. This decision marks the agency's second approval for space-based data center networks, following a major authorization granted to SpaceX in November.</p><p>The growing push for orbital infrastructure reflects mounting industry interest in utilizing space for high-density computing tasks. By launching data centers into orbit, companies aim to bypass terrestrial power constraints and leverage solar energy, though the massive constellations also raise regulatory and orbital congestion questions.</p>
+<p>Jan 1 · <a href="https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers">bloomberg.com</a></p>
+<br clear="all" />
+
 <h2>Hackers Breach Datadog System and Access Partner Data</h2>
 <a name="story-31576"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffusionauth.io%2Fimg%2Fdocs%2Foperate%2Fsecure-and-monitor%2Fdatadog%2Fdatadog-custom-events.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Hackers recently breached a system belonging to cloud monitoring provider Datadog and accessed sensitive partner data, according to an internal security notice. The unauthorized party utilized an application key to reach organization settings, user information, and API keys before the access was removed.</p><p>Datadog offers widely used cloud infrastructure monitoring and security analytics platforms for enterprise clients. Incidents involving compromised application and API keys highlight ongoing vulnerabilities in third-party integrations, raising concerns over potential lateral movement and exposure of downstream customer environments.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-31538"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbravertechnology.com%2Fwp-content%2Fuploads%2F2023%2F11%2FHoliday-cybersecurity.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Adrian Krebs has compiled a running list detailing approximately 140 organizations across 18 countries that deliberately took their online services offline or restricted access during the December 2026 and January 2027 holiday period. The shutdowns affected government portals, financial institutions, universities, and corporate websites worldwide.</p><p>While some institutions acted out of caution to protect systems against potential cyberattacks amid reduced holiday staffing, others were actively recovering from unexpected security incidents. Major disruptions included outages at the French National Assembly, various Australian government agencies, and multiple European financial service providers.</p>
 <p>Dec 30 · <a href="https://www.adriankrebs.ch/blog/holiday-shutdowns/">adriankrebs.ch</a> | <a href="https://news.ycombinator.com/item?id=51117176">hacker news</a></p>
-<br clear="all" />
-
-<h2>Boppreh Examines Security and Data Risks of String Manipulation</h2>
-<a name="story-31530"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimage4.slideserve.com%2F9127151%2Fexample-of-injection-vulnerabilities-l.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>An essay by software developer boppreh argues that extensive string manipulation frequently introduces severe security vulnerabilities, data corruption, and parsing failures across programming languages. It highlights how treating strings as communication channels for in-band signaling invites injection bugs, path traversal errors, and brittle system automation.</p><p>The text details numerous complexities stemming from Unicode handling, such as confusables and right-to-left overrides, alongside nested escaping failures in shells and web protocols. To mitigate these risks, the author recommends parsing text into robust structured data early and restricting raw string operations strictly to encoding, decoding, and rendering.</p>
-<p>Dec 30 · <a href="https://boppreh.com/strings">boppreh.com</a> | <a href="https://lobste.rs/s/jyoe2x/string_operations_are_evil_2025">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51110347">hacker news</a></p>
 <br clear="all" />
 
 ---
