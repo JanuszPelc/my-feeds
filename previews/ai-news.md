@@ -29,7 +29,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <h2>OpenAI Disables Codex Feature After Bug Sent Local Code Changes with Analytics Off</h2>
 <a name="story-31583"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwinbuzzer.com%2Fwp-content%2Fuploads%2F2026%2F03%2FOpenAI-Codex-app-Windows.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI confirmed that a bug introduced in June caused the Codex desktop application to transmit local code changes to its servers even when users had disabled analytics. The issue involved sending local Git diffs to an analytics endpoint despite privacy settings.</p><p>Following the discovery, OpenAI disabled the related feature and stated that the affected data was not used for model training. The company deployed server-side changes to discard incoming events while investigating the incident and planning further fixes.</p>
-<p>Dec 31 · <a href="https://x.com/thsottiaux/status/2138705110570336332">x.com</a> | <a href="https://github.com/openai/codex/issues/71902">github.com</a> | <a href="https://news.ycombinator.com/item?id=51143884">hacker news</a></p>
+<p>Dec 31 · <a href="https://x.com/thsottiaux/status/2138705110570336332">x.com</a> | <a href="https://github.com/openai/codex/issues/71902">github.com</a> | <a href="https://www.reddit.com/r/singularity/comments/1yyrukk/codex_desktop_sends_raw_git_diffs_to_analytics/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=51143884">hacker news</a></p>
 <br clear="all" />
 
 <h2>River AI Releases River-1-Base Open-Weight Foundation Model</h2>
