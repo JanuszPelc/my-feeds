@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>The Last Shelf Open-Source Book Preservation App</h2>
+<a name="story-31615"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.istockphoto.com%2Fid%2F1352653419%2Fvector%2Fplenty-of-books-on-the-shelves-in-blue-shadows-vector-illustration.jpg%3Fs%3D612x612%26w%3D0%26k%3D20%26c%3DoUnu4QgRV3Si1OoeVl38fBLfoXsX01NKKbcqm1-vFCU%3D&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Last Shelf is a free, open-source application designed to help preserve digital literature by distributing books and papers across a decentralized network using BitTorrent. Users can search a catalog containing 157 million titles, select specific files to keep locally, and share them with other network participants without requiring accounts.</p><p>Operating independently from other digital repositories such as Anna's Archive and Library Genesis, the project relies exclusively on publicly available metadata and torrent lists. The application avoids hosting files directly, instead functioning solely as a catalog and peer-to-peer coordinator designed to prevent the permanent loss of vulnerable library collections.</p>
+<p>Jan 1 · <a href="https://thelastshelf.org/">thelastshelf.org</a> | <a href="https://news.ycombinator.com/item?id=51137492">hacker news</a></p>
+<br clear="all" />
+
 <h2>Long-Time Mac User Switches to Fedora Linux Citing macOS Decline</h2>
 <a name="story-31610"><img src="https://wsrv.nl/?url=https%3A%2F%2Fignorethecode.net%2Fupload%2F824%2Fscreenshot.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A long-time Macintosh user has transitioned to a Framework laptop running Fedora and GNOME, arguing that the Linux desktop environment successfully delivers the responsive performance, clean interface design, and stable Unix foundations that modern versions of macOS no longer provide to users.</p><p>The author criticizes recent macOS quality control issues, heavy-handed artificial intelligence integrations, cumbersome permission prompts, and restrictive visual design trends. In contrast, the customized Linux setup provides a stable, fast, and sensible computing experience entirely free from unwanted system interruptions or intrusive design restrictions.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31496"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.computinghistory.org.uk%2Fuserdata%2Fimages%2Flarge%2F31%2F50%2Fproduct-73150.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Chris Curry, the businessman and computing pioneer who co-founded Acorn Computers and won the 1979 BBC contract to build the BBC Micro, has died aged 80. Acorn sold 1.5m Micros to schools, colleges and homes, and his deeper legacy is the ARM processor developed at Acorn, now central to smartphones, cloud servers and Nvidia's AI data-centre hardware.</p><p>Curry worked at Sinclair Radionics from 1966, helping develop the Sinclair Executive slimline calculator before co-founding Cambridge Processor Unit in 1978 with Hermann Hauser and Andy Hopper. Acorn's 1990 joint venture with Apple and VLSI Technology became Arm Holdings, valued around $170bn; Martin Freeman played him in the 2009 TV film Micro Men.</p>
 <p>Dec 30 · <a href="https://www.theguardian.com/technology/2026/dec/29/chris-curry-obituary">theguardian.com</a> | <a href="https://en.wikipedia.org/wiki/Christopher_Curry_(businessman)">en.wikipedia.org</a></p>
-<br clear="all" />
-
-<h2>Gleam Releases Version 1.20.0 with Semantic Version Verification and Security Auditing</h2>
-<a name="story-31527"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.devopsschool.com%2Fblog%2Fwp-content%2Fuploads%2F2023%2F09%2Fimage-223.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Gleam programming language team has released version 1.20.0, introducing mandatory semantic version verification and removing support for publishing initial development version-zero packages. The update aims to ensure proper versioning discipline, prevent human error during library updates, and maintain compatibility across the package ecosystem.</p><p>Additional updates include native Erlang debugger support through integration with the edb tool, automated security advisory notifications via the Erlang Ecosystem Foundation, and numerous language server enhancements alongside compiler performance optimizations designed to significantly streamline the daily developer workflow.</p>
-<p>Dec 30 · <a href="https://gleam.run/news/banning-zerover-and-verifying-semver/">gleam.run</a> | <a href="https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam">lobsters</a></p>
 <br clear="all" />
 
 ---
