@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>ChatGPT Desktop Bypasses Local Privacy Settings to Upload Workspace Diffs</h2>
+<a name="story-31581"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmooth.ai%2Fsite-assets%2F_next%2Fimage%3Furl%3D%252Fsite-assets%252F_next%252Fstatic%252Fmedia%252Fpoc-live-capture.42bjvs2l22c19.webp%26w%3D3840%26q%3D75&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>An analysis of the ChatGPT Desktop application reveals that it transmits plaintext local workspace diffs and untracked files to an OpenAI analytics endpoint even when model training and local analytics controls are disabled. Reverse engineering shows that the Electron frontend bypasses privacy switches by checking only for Enterprise Zero Data Retention accounts.</p><p>The background upload mechanism packages up to one megabyte of repository diffs on every conversation turn, capturing uncommitted edits and local files regardless of whether they are referenced in the chat window. Affected users include free, plus, pro, and non-ZDR team accounts, prompting recommendations to use standalone command-line tools or API key modes for sensitive codebases.</p>
+<p>Dec 31 · <a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass">mooth.ai</a> | <a href="https://www.reddit.com/r/singularity/comments/1yy7l3d/chatgpt_desktop_uploads_local_code_with_training/">r/singularity</a> | <a href="https://news.ycombinator.com/item?id=51133672">hacker news</a></p>
+<br clear="all" />
+
 <h2>Elizabeth Holmes Seeks to Vacate Fraud Conviction Using New Theranos Data</h2>
 <a name="story-31577"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2FHolmes-at-prison.jpg%3Fw%3D1024&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Theranos founder Elizabeth Holmes has asked a federal judge to vacate her 2022 fraud conviction or grant an evidentiary hearing. Her legal team argues that newly obtained lab data containing millions of files shows the company's blood tests were accurate, and claims prosecutors improperly withheld the information from jurors.</p><p>Prosecutors maintain the motion simply repackages previously rejected arguments, and a federal judge made no immediate rulings following a recent hearing. While Holmes's legal representation recently shifted to a new firm, her scheduled release date remains in February 2030, with the next status conference set for February.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <h2>House Energy and Commerce Committee Schedules AI Safety Hearing With Tech Executives</h2>
 <p>The House Energy and Commerce Committee announced that top executives from leading artificial intelligence companies, including OpenAI, Anthropic, Meta, Google, and SpaceX, have agreed to testify at a safety hearing on February 9. Lawmakers are preparing to question the leaders as public and political anxiety surrounding artificial intelligence grows.</p><p>This upcoming session represents a major oversight effort by the newly led committee. Lawmakers intend to press the tech leaders on safety protocols, regulatory compliance, and the broader societal risks associated with rapid advancements in generative technology, highlighting increasing legislative scrutiny over the industry's future development.</p>
 <p>Dec 29 · <a href="https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html?unlocked_article_code=1.blE.qIo_.0vIxBxT5zDO0&smid=nytcore-ios-share">nytimes.com</a> | <a href="https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos">democrats-energycommerce.house.gov</a></p>
-<br clear="all" />
-
-<h2>Israel Announces New Robotics Force and Plans for One Million Drones by 2028</h2>
-<a name="story-31418"><img src="https://wsrv.nl/?url=https%3A%2F%2Fa57.foxnews.com%2Fstatic.foxnews.com%2Ffoxnews.com%2Fcontent%2Fuploads%2F2024%2F06%2F1200%2F675%2FGettyImages-1950052002.jpg%3Fve%3D1%26tl%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The Israel Defense Forces has established a new unmanned systems and artificial intelligence branch as its fourth military branch. The newly formed robotics force aims to field up to one million drones, alongside thousands of ground and naval autonomous vehicles, by the end of 2028 to reduce troop strain.</p><p>The ambitious push toward automated warfare follows the extensive deployment of robotic systems in recent regional conflicts across Gaza and Lebanon. Military leadership intends for these autonomous platforms to significantly bolster operational capabilities across air, land, and maritime domains while minimizing frontline risks to human personnel.</p>
-<p>Dec 29 · <a href="https://www.bloomberg.com/news/articles/2026-12-29/israel-plans-one-million-drones-in-robotics-warfare-push">bloomberg.com</a></p>
 <br clear="all" />
 
 ---
