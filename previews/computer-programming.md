@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Analysis Finds Persistent User Tracking in Major AI Developer Tools</h2>
+<p>An analysis of several developer-focused AI tools and coding assistants reveals that platforms like OpenAI's Codex CLI and Google's Antigravity continue to transmit stable machine identifiers, installation IDs, or Git repository context even when users explicitly disable telemetry and analytics.</p><p>While some applications respect opt-out settings for usage statistics, others retain hidden tracking mechanisms, including remote URLs and unredacted error traces. The findings highlight ongoing challenges regarding user privacy and data collection practices across mainstream artificial intelligence development environments.</p>
+<p>Dec 31 · <a href="https://awfulaitools.com/blog">awfulaitools.com</a> | <a href="https://news.ycombinator.com/item?id=51135759">hacker news</a></p>
+<br clear="all" />
+
 <h2>Max Bernstein Builds a Tiny Proof Checker in OCaml</h2>
 <a name="story-31601"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbernsteinbear.com%2Fassets%2Fimg%2Flean-imp-0.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Max Bernstein explores the mechanics of proof assistants by building a minimalist proof checker in OCaml based on the simply-typed lambda calculus. Treating types as theorems and expressions as proofs, the implementation demonstrates how formal verification corresponds directly to type checking.</p><p>The project walks through defining propositions and implications, writing a type inference function using typing rules, and implementing a small tactics layer modeled after Lean's proof language. By stripping away complex syntax and internal machinery, the project provides a clearer mental model for how interactive theorem provers operate under the hood.</p>
@@ -88,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31507"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.livewellwithsharonmartin.com%2Fwp-content%2Fuploads%2F2021%2F11%2FHow-to-respond-to-unsolicited-advice-1-1024x1024.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A Carnegie Mellon University business communication instructor argues that support often curdles into supervision when people treat a shared goal as an open invitation for commentary. She suggests asking whether someone wants listening, feedback, or space, offering specific suggestions instead of vague ones, and revisiting whether check-ins still help.</p><p>The essay draws on research showing that unsolicited advice and controlling language trigger resistance, while advice perceived as respectful and useful predicts follow-through. It also gives scripts for recipients who feel monitored — and for advice-givers asked to back off, who are urged to accept a "no" and follow through.</p>
 <p>Dec 30 · <a href="https://theconversation.com/are-you-cheering-them-on-or-driving-them-crazy-how-to-support-someones-goals-without-becoming-the-person-they-avoid-297476">theconversation.com</a></p>
-<br clear="all" />
-
-<h2>An Evaluation of the Julia Programming Language for Scientific Computing</h2>
-<a name="story-31519"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblog.ofdisorder.de%2Fblogs%2F006-001.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>An experienced developer shares seven key reasons for adopting the Julia programming language, highlighting its code clarity, robust package management, and superior suitability for scientific computing tasks compared to traditional alternatives like C++, Python, R, and MATLAB. The author emphasizes how these features solve common workflow frustrations found in other languages.</p><p>The post explores Julia's LLVM-based performance, native multithreading, GPU parallelism, and convenience for inline command-line scripting. It notes that while proper type specification and code precompilation are necessary to minimize compilation delays, these optimization mechanisms ultimately enable execution speeds comparable to traditional low-level languages.</p>
-<p>Dec 30 · <a href="https://blog.ofdisorder.de/blogs/006.html">blog.ofdisorder.de</a> | <a href="https://lobste.rs/s/hmqabp/why_i_love_julia">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51116563">hacker news</a></p>
 <br clear="all" />
 
 ---

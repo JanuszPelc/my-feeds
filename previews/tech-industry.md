@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>US Government Secures Warrant for Stake in AI Contractor Air Space Intelligence</h2>
+<a name="story-31585"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdronexl.co%2Fwp-content%2Fuploads%2F2024%2F05%2FFAA-Expands-Drone-Integration-with-New-Service-Supplier-Applications-2000x1119.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The U.S. government secured a warrant allowing it to acquire up to a 10 percent equity stake in Air Space Intelligence. The startup previously secured an $875 million Federal Aviation Administration contract in June to develop advanced artificial intelligence tools for air traffic management.</p><p>Valued at $3 billion in September, the company's arrangement with the federal government has raised questions regarding the regulator's legal authority to hold equity stakes in its technology contractors, drawing scrutiny over the unique public-private partnership model in aviation modernization efforts.</p>
+<p>Dec 31 · <a href="https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?st=nHZ8B6&reflink=article_copyURL_share">wsj.com</a></p>
+<br clear="all" />
+
 <h2>Sri Lankan Academy Continues Training Students to Produce Anti-Immigrant AI Content for British Facebook Users</h2>
 <a name="story-31603"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com%2Fcdn.sg.thesun.lk%2Fassets%2Fuploads%2Fimage_b5ea8ee452.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Investigations reveal that a Sri Lankan influencer named Geeth Sooriyapura continues to run online academies training hundreds of students to generate and monetize racist AI content targeting British Facebook users. Despite previous platform interventions, participants use fake British business profiles to evade detection and drive high-engagement reactions for financial profit.</p><p>Sooriyapura established his commercial network following Meta's expansion of creator monetization schemes. The operation exploits anti-migrant narratives and vulnerabilities in platform enforcement, highlighting ongoing challenges for social media companies in curbing coordinated disinformation networks that profit from political and racial division across borders.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <a name="story-31481"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHKjXiC4bAAA1vF9.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Visible Alpha consensus estimates indicate that Amazon, Alphabet, Meta, Microsoft, and Oracle will spend a combined $1.2 trillion on capital expenditures in 2027. This projected figure surpasses the total capital spending of all other S&amp;P 500 companies combined, driven by massive investments in artificial intelligence infrastructure.</p><p>The unprecedented spending surge underscores the aggressive infrastructure buildout required to support generative artificial intelligence workloads. Analysts note that such capital allocation levels highlight both the high stakes of the ongoing technology arms race and the growing financial pressure on major hyperscalers' balance sheets and cash flows.</p>
 <p>Dec 30 · <a href="https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55">ft.com</a></p>
-<br clear="all" />
-
-<h2>Google Expected to Match Nvidia AI Chip Volumes by 2027</h2>
-<a name="story-31480"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimg.trendforce.com%2Fblog%2Fwp-content%2Fuploads%2F2026%2F12%2F30112907%2FGoogle-TPU-shipments-vs.-NVIDIA.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Industry projections indicate Google expects to match Nvidia in artificial intelligence chip production volumes by 2027 at contract manufacturers like TSMC. This shift comes as customers become increasingly open to alternative suppliers, challenging Nvidia's long-standing dominance in the specialized hardware market.</p><p>Analysts report that Google's production plans could scale up significantly toward 2028, potentially rivaling total accelerator shipments. Capacity bottlenecks at primary foundries are also pushing major technology firms to explore alternative semiconductor foundries, opening new competitive opportunities across the industry.</p>
-<p>Dec 30 · <a href="https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/">reuters.com</a></p>
 <br clear="all" />
 
 ---

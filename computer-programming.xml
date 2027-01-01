@@ -3,9 +3,17 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2026-12-31T22:50:00+00:00</updated>
+  <updated>2026-12-31T23:27:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
+  <entry>
+    <title>Analysis Finds Persistent User Tracking in Major AI Developer Tools</title>
+    <link href="https://awfulaitools.com/blog" rel="alternate" />
+    <id>https://awfulaitools.com/blog::v242</id>
+    <published>2026-12-31T23:27:00+00:00</published>
+    <updated>2026-12-31T23:27:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://awfulaitools.com/blog">awfulaitools.com</a> | <a href="https://news.ycombinator.com/item?id=51135759">hacker news</a></small></p><hr/><p>An analysis of several developer-focused AI tools and coding assistants reveals that platforms like OpenAI's Codex CLI and Google's Antigravity continue to transmit stable machine identifiers, installation IDs, or Git repository context even when users explicitly disable telemetry and analytics.</p><p>While some applications respect opt-out settings for usage statistics, others retain hidden tracking mechanisms, including remote URLs and unredacted error traces. The findings highlight ongoing challenges regarding user privacy and data collection practices across mainstream artificial intelligence development environments.</p><hr/><small>1 Jan 2027, 05:40 UTC | #31607 | h29</small>]]></content>
+  </entry>
   <entry>
     <title>Max Bernstein Builds a Tiny Proof Checker in OCaml</title>
     <link href="https://bernsteinbear.com/blog/tiny-proof/" rel="alternate" />
