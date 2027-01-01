@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 ```
 
+<h2>Bryant Francis Shares Top 10 Games of 2026</h2>
+<a name="story-31597"><img src="https://wsrv.nl/?url=https%3A%2F%2Fluminatedata.com%2Fwp-content%2Fuploads%2F2026%2F02%2FBlog_02_04_2026_B-1024x642.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Game Developer editor Bryant Francis has published his personal top ten video games of 2026, highlighting major titles and indie releases that subverted his expectations. The curated list spans high-profile blockbusters, turn-based tactical experiences, and narrative-driven adventures released throughout a challenging year for the industry.</p><p>The selections emphasize games that embrace friction, failure, and complex mechanical depth, offering fresh experiences despite widespread studio closures and layoffs. Francis details how titles ranging from high-budget open worlds to introspective strategy games managed to surprise him and sustain his enthusiasm for the medium.</p>
+<p>Dec 31 · <a href="https://www.gamedeveloper.com/design/bryant-francis-top-10-games-of-the-year-2026-wrap-up">gamedeveloper.com</a></p>
+<br clear="all" />
+
 <h2>OpenAI, Apple, and Startups Plan New AI Devices for 2027 Launch</h2>
 <a name="story-31551"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffuturism.com%2Fwp-content%2Fuploads%2F2023%2F07%2Fopenai-google-self-regulate-ai.jpg%3Fquality%3D85%26w%3D1200&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>OpenAI, Apple, and various technology start-ups are reportedly preparing to unveil new AI-powered hardware devices in 2027. These forthcoming gadgets are designed to integrate artificial intelligence assistants directly into the physical world, marking a significant shift in how users interact with conversational and agentic software systems.</p><p>The wave of physical AI devices is expected to feature prominently at the CES 2027 trade show. Industry analysts note that companies are accelerating their hardware development timelines, seeking to translate software advancements into dedicated consumer electronics and mobile form factors over the coming years.</p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-consumer.xml
 <a name="story-31305"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmediaproxy.tvtropes.org%2Fwidth%2F1200%2Fhttps%3A%2F%2Fstatic.tvtropes.org%2Fpmwiki%2Fpub%2Fimages%2Fhero_sonic.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Preservation group Hidden Palace has released the source code and development files for Sonic the Hedgehog, Sonic the Hedgehog 2, and Sonic Compilation. Provided anonymously as a holiday gift, the archive totals over 5,000 files, including early level layouts, unreleased prototypes, development documents, and internal tools used by SIMS.</p><p>The release follows an earlier controversial AI-generated documentation attempt, which was subsequently replaced after the complete human-documented source material arrived. The archive offers extensive insight into classic Sega development cycles, featuring cut zones like Sand Zone and Wood Zone, early music tracks, and discarded character concepts.</p>
 <p>Dec 27 · <a href="https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN">hiddenpalace.org</a> | <a href="https://lobste.rs/s/x9vmwz/news_merry_christmas_2026_never_seen">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51052939">hacker news</a></p>
-<br clear="all" />
-
-<h2>Retro Games THEA1200 Reviewed from a Power User Perspective</h2>
-<a name="story-31229"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdatagubbe.se%2Femu1200%2Fpix%2F1200box.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A reviewer tests Retro Games' THEA1200, a full-size replica of the Commodore Amiga 1200 released in late 2025. Evaluated from a productivity and power user perspective, the machine includes an authentic-feeling keyboard, a bundled mouse and gamepad, and dual emulation modes for gaming and Workbench desktop use.</p><p>The review highlights several drawbacks, including the omission of an AC adapter, a wobbly HDMI port, a weak selection of pre-installed games lacking Amiga 1200 blockbusters, and poor display scaling options that make native PAL resolutions blurry on modern monitors, resulting in a disappointing experience for extended productivity tasks.</p>
-<p>Dec 25 · <a href="https://datagubbe.se/emu1200/">datagubbe.se</a> | <a href="https://lobste.rs/s/de2kev/thea1200_from_power_user_s_perspective">lobsters</a></p>
 <br clear="all" />
 
 ---
