@@ -3,9 +3,18 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2027-01-01T17:01:00+00:00</updated>
+  <updated>2027-01-01T18:02:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>Social Media Platforms Introduce User-Controlled Recommendation Algorithms</title>
+    <link href="https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/" rel="alternate" />
+    <id>https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/::v242</id>
+    <published>2027-01-01T18:02:00+00:00</published>
+    <updated>2027-01-01T18:02:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F06%2Fimage.jpeg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/">techcrunch.com</a></small></p><hr/><p>Social platforms like Threads, Instagram, TikTok, and Bluesky are shifting power back to users by introducing AI-driven tools that allow people to customize and train their own recommendation algorithms. Instead of a rigid, one-size-fits-all feed, users can explicitly adjust topic preferences to curate what they see.</p><p>These features range from TikTok's keyword sliders and Meta's temporary preference controls to Bluesky's open marketplace of custom feeds. By moving toward a streaming-like model, platforms aim to boost engagement while giving users granular control to filter out unwanted content and tailor their digital experiences.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F06%2Fimage.jpeg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Jan 2027, 23:07 UTC | #31624</small>]]></content>
+  </entry>
   <entry>
     <title>Robotics Companies Increasingly Turn to SPAC Mergers to Fund Capital-Intensive Scaling</title>
     <link href="https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/" rel="alternate" />
