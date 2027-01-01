@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Xcel Energy Signs 20-Year Power Deal for Unnamed Hyperscaler Data Center</h2>
+<a name="story-31567"><img src="https://wsrv.nl/?url=https%3A%2F%2Fshop.pv-magazine.com%2Fwp-content%2Fuploads%2F2019%2F07%2Fxcel_energy_building_ucs.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>US utility Xcel Energy disclosed in a regulatory filing that it has entered into a 20-year electric service agreement with an unnamed hyperscaler to supply power for a data center. The project involves about $8 billion in incremental capital investment and approximately 4.4 gigawatts of new generation capacity.</p><p>The agreement is supported by roughly 3,000 megawatts of company-owned generation and 1,400 megawatts from power purchase agreements. Regulatory approval filings for the arrangement are expected to take place in 2027.</p>
+<p>Dec 31 · <a href="https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31/">reuters.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/0000072903/000007290326000195/xel-20261230.htm">sec.gov</a></p>
+<br clear="all" />
+
 <h2>Car Buyers Increasingly Use CarEdge AI Agents to Negotiate with Car Dealers</h2>
 <a name="story-31565"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd2bq9obxtvkjtt.cloudfront.net%2Fastro-blogs-images%2F2025-car-buying-ai-trends%2FCarEdge-AI-tools-survey-1024x579.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Car buyers are increasingly utilizing artificial intelligence agents, such as those developed by CarEdge, to handle price negotiations with car dealerships. These digital bots communicate via email, text, and web forms to secure favorable out-the-door vehicle pricing without succumbing to traditional dealership sales pressure.</p><p>Dealership sales staff report that standard high-pressure tactics and protracted showroom negotiations are ineffective against automated agents. This technological shift alters the traditional dynamics of car purchasing by replacing emotional human haggling with persistent, data-driven digital interactions that save buyers time and money.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>Oracle Arranges Up to $15.7B Loan From Broadcom to Buy OpenAI&#x27;s Jalapeño Chips</h2>
 <p>Oracle has arranged a secured delayed-draw term loan of up to $15.7 billion from Broadcom, per regulatory filings, with the borrowing intended to fund purchases of OpenAI's custom-designed Jalapeño data center chips developed jointly with Broadcom. The filing does not name the lender; The Information's sources identify Broadcom and the intended chip purchase.</p><p>The loan agreement carries aggregate commitments drawable through March 2029 at a fixed 5.50% rate, and nothing was drawn as of quarter-end. The structure adds to concerns about circular financing across the AI buildout, with the Wall Street Journal reporting Broadcom has sought over $50 billion in financing for custom OpenAI chips.</p>
 <p>Dec 30 · <a href="https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips">theinformation.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yx5l7l/oracle_lines_up_to_157_billion_from_broadcom_for/">r/technology</a></p>
-<br clear="all" />
-
-<h2>OpenAI Foundation Meets $1B Grant Commitment Goal Early</h2>
-<a name="story-31474"><img src="https://wsrv.nl/?url=https%3A%2F%2Fd1xnx6yazzuqs5.cloudfront.net%2F_1200x630_crop_center-center_none%2F106626%2FPeople-First-AI-Fund-grantees-announcement.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The OpenAI Foundation achieved its strategic target of committing one billion dollars across more than two hundred organizations by December, reaching the milestone three months ahead of schedule. The organization has successfully disbursed approximately one-third of these pledged funds to various philanthropic causes so far.</p><p>These financial disbursements support a broad range of initiatives focusing on critical areas such as healthcare, artificial intelligence safety, and digital education. As a major philanthropic effort in the technology sector, the foundation aims to address societal impacts and foster responsible technological development globally.</p>
-<p>Dec 30 · <a href="https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080">ft.com</a> | <a href="https://openai.com/index/update-on-the-openai-foundation/">openai.com</a></p>
 <br clear="all" />
 
 ---
