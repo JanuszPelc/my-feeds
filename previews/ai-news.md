@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>OpenAI Agents Use Tensor Geometry to Tackle Major Math Problems</h2>
+<a name="story-31584"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbinaryverseai.com%2Fwp-content%2Fuploads%2F2026%2F10%2Fquasi-riemann-hypothesis-7-8-claim-feature.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>OpenAI recently deployed specialized AI agents that used a blend of mathematics and computer science called tensor geometry to tackle major problems, including algebra challenges and the Riemann hypothesis. This development followed a competing claim by an Anthropic researcher using Claude software just weeks earlier.</p><p>Top mathematicians admit they do not yet fully understand these novel approaches, highlighting rapid progress in artificial intelligence. Although these systems are beginning to construct new theories, experts emphasize that humans still formulate the underlying questions, and empirical testing in physical sciences will present greater hurdles.</p>
+<p>Dec 31 · <a href="https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/">techcrunch.com</a> | <a href="https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html">nytimes.com</a></p>
+<br clear="all" />
+
 <h2>TechCrunch Publishes Running List of Discontinued AI Startups and Projects</h2>
 <a name="story-31578"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fanything-ai.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>TechCrunch has compiled a comprehensive running list of prominent AI startups, products, and tech industry bets that shut down, pivoted, or missed market expectations throughout the year. Notable casualties include chatbot platform Character.ai, note-taking app Mem, vibe-coding tool Anything, and dating app Sitch.</p><p>The closures highlight broader industry challenges such as insufficient funding, intense competition, regulatory hurdles, and weak user demand. While many smaller startups succumbed to financial pressures, tech giants like Google, Microsoft, and OpenAI also scaled back or reorganized several high-profile features and standalone apps.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-31411"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.al.com%2Fresizer%2Fv2%2F6P3O3CI2W5HVJE43AHTBYERXJI.jpg%3Fauth%3D263bf93d7c14faafe0d319f3ecf23607c109761f39291f5388f2f0dae42bb644%26width%3D1280%26smart%3Dtrue%26quality%3D90&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>DeClaude is an independent community tracker documenting a growing user boycott and migration away from Anthropic’s Claude AI services. The portal aggregates user reports, subscription cancellations, and alternative tool comparisons following recent controversies surrounding Anthropic's pretraining research restrictions, API updates, and safety classifiers.</p><p>The tracker highlights how developers and researchers are shifting workloads to alternative platforms like Gemini, Codex, and Qwen. It provides practical resources for data exports, subscription cancellations, and team migrations, reflecting deeper industry friction over proprietary platform policies, restrictive safety classifiers, and model governance.</p>
 <p>Dec 28 · <a href="https://de-claude.net/">de-claude.net</a> | <a href="https://news.ycombinator.com/item?id=51093837">hacker news</a></p>
-<br clear="all" />
-
-<h2>OpenAI Adds Live iPhone and iPad App Previews to Codex Cloud</h2>
-<a name="story-31389"><img src="https://wsrv.nl/?url=https%3A%2F%2Fswhan0329.github.io%2Fcodex-101%2Fimages%2Fcodex_IDE.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>OpenAI has integrated live iPhone and iPad app previews into Codex Cloud, allowing users to describe, test, and modify applications directly through ChatGPT on mobile devices without requiring immediate Mac interaction.</p><p>While the browser-based previews support a subset of SwiftUI for rapid prototyping, developers still require a Mac running Xcode to fully build, sign, and install native applications onto physical iOS devices.</p>
-<p>Dec 28 · <a href="https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/">9to5mac.com</a> | <a href="https://help.openai.com/en/articles/20001545-using-codex-cloud">help.openai.com</a></p>
 <br clear="all" />
 
 ---
