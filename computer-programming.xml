@@ -3,7 +3,7 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2027-01-02T19:36:00+00:00</updated>
+  <updated>2027-01-02T19:46:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
@@ -20,9 +20,9 @@
     <link href="https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1" rel="alternate" />
     <id>https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1::v242</id>
     <published>2027-01-02T12:04:00+00:00</published>
-    <updated>2027-01-02T19:36:00+00:00</updated>
+    <updated>2027-01-02T19:46:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcdn.afengblog.com%2Fuploads%2F2027%2F01%2F45c0ec0e2f9bd97f0f146c75.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1">gist.github.com</a> | <a href="https://news.ycombinator.com/item?id=51156787">hacker news</a></small></p><hr/><p>A software developer has published a critical analysis examining the performance and feature claims made in the promotional video for Blood, a newly introduced programming language marketed toward AI agent workflows. The review tests multiple core benchmarks presented in the launch materials against actual repository code and third-party measurements.</p><p>The investigation reveals that several prominent performance advantages, such as speedups over libghostty and ripgrep, rely on flawed comparison configurations, outdated baselines, or algorithms adapted from unrelated libraries rather than inherent language characteristics. The findings highlight persistent discrepancies between marketing narratives and reproducible technical metrics in emerging agentic programming tools.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.afengblog.com%2Fuploads%2F2027%2F01%2F45c0ec0e2f9bd97f0f146c75.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Jan 2027, 17:43 UTC | #31660 | h49</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1">gist.github.com</a> | <a href="https://news.ycombinator.com/item?id=51156787">hacker news</a></small></p><hr/><p>A software developer has published a critical analysis examining the performance and feature claims made in the promotional video for Blood, a newly introduced programming language marketed toward AI agent workflows. The review tests multiple core benchmarks presented in the launch materials against actual repository code and third-party measurements.</p><p>The investigation reveals that several prominent performance advantages, such as speedups over libghostty and ripgrep, rely on flawed comparison configurations, outdated baselines, or algorithms adapted from unrelated libraries rather than inherent language characteristics. The findings highlight persistent discrepancies between marketing narratives and reproducible technical metrics in emerging agentic programming tools.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.afengblog.com%2Fuploads%2F2027%2F01%2F45c0ec0e2f9bd97f0f146c75.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Jan 2027, 17:43 UTC | #31660 | h50</small>]]></content>
   </entry>
   <entry>
     <title>Thunderbolt Runtime for Bolt Programming Language Introduced</title>
