@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>Top CISO Pay Rises Up to 50% Amid Demand for AI Threat Protection</h2>
+<p>Compensation for top chief information security officers has surged by up to 50 percent over the past three years. According to surveys, recruiters, and industry executives, companies are dramatically increasing salaries into the millions of dollars to secure leadership capable of combating sophisticated, AI-related cyber threats.</p><p>This rapid pay inflation reflects a broader shift in corporate priorities as artificial intelligence introduces complex new vulnerabilities. While overall executive salary growth has moderated in some areas, specialized security expertise remains in high demand, driving intense competition among firms striving to protect critical digital infrastructure.</p>
+<p>Jan 2 · <a href="https://www.ft.com/content/ce45d2a7-d097-4354-b521-0bc5d2c99e72">ft.com</a></p>
+<br clear="all" />
+
 <h2>US Data Center Developers Offer Cash Payments to Secure Local Support</h2>
 <p>US data center developers are increasingly offering direct cash payments, household rebates, and financial incentives to local residents to secure backing for their infrastructure projects. Companies are also hiring local liaisons and placing community advocates on payroll to persuade hesitant populations.</p><p>The strategy highlights growing community resistance and polarization surrounding massive artificial intelligence and cloud computing facilities. While some towns welcome the substantial financial windfalls, other residents view these direct monetary offers as controversial attempts to bypass rigorous local environmental and land-use reviews.</p>
 <p>Jan 1 · <a href="https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5">ft.com</a></p>
@@ -88,11 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>Mozilla Firefox Generates Nearly $800 Million in Revenue Driven by EU Competition Rules</h2>
 <p>Mozilla CEO Anthony Enzor-DeMeo stated that the Firefox browser has driven an $800 million business, gaining over 8 million users in Europe due to the European Union’s Digital Markets Act. The regulation mandates browser choice screens, enabling users to bypass default tech monopoly options.</p><p>While facing market declines and aggressive default practices in regions lacking similar choice mandates, Firefox maintains 205 million monthly active users globally. The platform emphasizes privacy controls, a built-in virtual private network, and modular artificial intelligence features to sustain its competitive boutique status.</p>
 <p>Dec 30 · <a href="https://fortune.com/2026/12/29/firefox-browser-revenue-ceo-anthony-enzor-demeo-interview/">fortune.com</a> | <a href="https://www.reddit.com/r/technology/comments/1ywgdox/firefox_the_little_browser_that_could_now_drives/">r/technology</a></p>
-<br clear="all" />
-
-<h2>Snap Inc. Reaches Settlement With State Attorneys General Over Teen Safety</h2>
-<p>Snap Inc. agreed to a settlement with a bipartisan coalition of state attorneys general to resolve a child safety lawsuit. The company will pay hundreds of millions of dollars over eight years and implement stricter product safeguards, including enhanced parental controls, time limits, and default quiet hours for teen accounts.</p><p>The agreement follows a massive settlement by Meta earlier in the year and marks a turning point for social media platforms facing regulatory scrutiny over youth mental health. Snap's deal includes specific messaging changes, such as a default seven-day chat retention period for minors, while other tech companies face similar pending litigation.</p>
-<p>Dec 30 · <a href="https://www.axios.com/2026/12/30/snap-meta-social-media-settlement">axios.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/1564408/000119312526514090/d194242d8k.htm">sec.gov</a></p>
 <br clear="all" />
 
 ---

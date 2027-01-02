@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Critique Examines Benchmarks and Claims of Blood Programming Language</h2>
+<a name="story-31660"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.afengblog.com%2Fuploads%2F2027%2F01%2F45c0ec0e2f9bd97f0f146c75.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>A software developer has published a critical analysis examining the performance and feature claims made in the promotional video for Blood, a newly introduced programming language marketed toward AI agent workflows. The review tests multiple core benchmarks presented in the launch materials against actual repository code and third-party measurements.</p><p>The investigation reveals that several prominent performance advantages, such as speedups over libghostty and ripgrep, rely on flawed comparison configurations, outdated baselines, or algorithms adapted from unrelated libraries rather than inherent language characteristics. The findings highlight persistent discrepancies between marketing narratives and reproducible technical metrics in emerging agentic programming tools.</p>
+<p>Jan 2 · <a href="https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1">gist.github.com</a> | <a href="https://news.ycombinator.com/item?id=51156787">hacker news</a></p>
+<br clear="all" />
+
 <h2>Thunderbolt Runtime for Bolt Programming Language Introduced</h2>
 <a name="story-31657"><img src="https://wsrv.nl/?url=https%3A%2F%2Fopengraph.githubassets.com%2F2de98d308da2f861029a7f095d7bea91298f683b98ae446beedbaa7bf5332751%2Fwolfenrain%2Fbolt&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Thunderbolt is an early-stage runtime designed specifically for the Bolt programming language, depending on a personal tree of the language maintained by the developer. The project documentation provides comprehensive build and installation instructions utilizing modern build systems like muon and meson for local testing.</p><p>The initiative maintains an active community discussion channel on Libera Chat under the #thunderbolt network. Developers can configure custom local test environments by populating source module paths or integrating the upstream Bolt tree as a Meson subproject to facilitate direct source compilation.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31593"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsnov.io%2Fblog%2Fwp-content%2Fuploads%2F2020%2F10%2FCopy-of-Plain-text-emails.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Software developer Robert Lillack argues that outdated technical strictures demanding plain-text email wrapped at 72 characters no longer fit modern communication habits. He contends that clean, structured HTML should become the default format for email messages, with plain text reserved strictly for backwards compatibility.</p><p>Criticizing legacy restrictions still enforced by technical mailing lists and command-line clients, Lillack emphasizes that modern hardware and mobile devices automatically handle reflowing text and structural elements. To demonstrate practical viability, he highlights terminal-based mail clients that natively render HTML without external filters or security risks.</p>
 <p>Dec 31 · <a href="https://roblillack.net/write-html-email">roblillack.net</a> | <a href="https://lobste.rs/s/xgv2np/i_send_html_email_you_probably_should_too">lobsters</a></p>
-<br clear="all" />
-
-<h2>Amos Wenger Discusses AI, Health Challenges, and Leaving the Rust Community</h2>
-<a name="story-31590"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.fasterthanli.me%2Fcontent%2Farticles%2Fwhere-to-find-me-2027%2Fmy-mastodon-account-deletion%402x~3c1d6d1920d60215.jxl&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Software developer Amos Wenger reflects on his professional transition toward building projects with artificial intelligence, which he credits with enabling complex physical simulations and personal creative work. He details his decision to delete his Mastodon account following persistent online hostility regarding his embrace of AI tools.</p><p>Wenger also shares his experiences navigating a severe medical misdiagnosis during 2026, detailing how he utilized data analysis tools to reassess his treatment after conventional psychiatric care failed. Consequently, he announces his withdrawal from the Rust community due to ideological dogma and outlines his plans for 2027.</p>
-<p>Dec 31 · <a href="https://fasterthanli.me/articles/where-to-find-me-2027">fasterthanli.me</a> | <a href="https://lobste.rs/s/k5ermq/where_find_me">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51129979">hacker news</a></p>
 <br clear="all" />
 
 ---
