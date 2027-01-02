@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Chinese Lifestyle App Rednote Enters AI Sector with Dots Models</h2>
+<p>Chinese lifestyle and shopping platform Rednote, known domestically as Xiaohongshu, has entered the global artificial intelligence sector. Through its Dots Studio division, the company has released open-source AI models, including the dots3-note preview, which have quietly accumulated millions of downloads on Hugging Face.</p><p>Rather than competing directly on frontier benchmark performance, Rednote is positioning its technology as practical tools tailored for everyday life and long-horizon agent tasks. The company offers a smaller model variant free through an official application programming interface, broadening its presence in the domestic and international artificial intelligence markets.</p>
+<p>Jan 2 · <a href="https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models">scmp.com</a> | <a href="https://huggingface.co/dots-studio/dots3-note-prev">huggingface.co</a></p>
+<br clear="all" />
+
 <h2>Chinese Man Uses ChatGPT to Escape Cambodian Scam Compound</h2>
 <a name="story-31639"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHa3wpvxXIAE6zha%3Fformat%3Djpg%26name%3Dlarge&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Trapped inside a forced-labor scam compound in Cambodia where he faced being sold for thousands of dollars, a Chinese man turned to ChatGPT for assistance. The artificial intelligence chatbot guided him through drafting messages, securing contact information, and safely reaching out to international agencies and Western media outlets.</p><p>The incident highlights the unconventional ways victims of human trafficking exploit digital tools to seek rescue from heavily guarded cyber-fraud operations in Southeast Asia. Investigations into his logs reveal how artificial intelligence can serve as a vital lifeline for individuals isolated inside criminal compounds with limited access to outside help.</p>
@@ -89,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-31578"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fanything-ai.jpg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>TechCrunch has compiled a comprehensive running list of prominent AI startups, products, and tech industry bets that shut down, pivoted, or missed market expectations throughout the year. Notable casualties include chatbot platform Character.ai, note-taking app Mem, vibe-coding tool Anything, and dating app Sitch.</p><p>The closures highlight broader industry challenges such as insufficient funding, intense competition, regulatory hurdles, and weak user demand. While many smaller startups succumbed to financial pressures, tech giants like Google, Microsoft, and OpenAI also scaled back or reorganized several high-profile features and standalone apps.</p>
 <p>Dec 31 · <a href="https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>Anthropic Foils Hacking Attempts Resembling Google AI Breach</h2>
-<a name="story-31522"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.cointribune.com%2Fapp%2Fuploads%2F2025%2F01%2Fbitcoin-crypto-14.jpg%3Fnowebp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Anthropic detected and successfully blocked several unauthorized attempts to breach its systems around the same time as a security incident disclosed by Google. A source familiar with the matter stated that the intrusion attempts closely resembled those faced by Google, though no company systems were successfully compromised.</p><p>Preliminary evaluations indicate that nothing was stolen during the targeted operations, and core assets including source code, customer data, and AI model weights remained entirely unaffected. The incidents highlight a broader pattern of cyber threats directed at major artificial intelligence companies operating advanced foundational models.</p>
-<p>Dec 30 · <a href="https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/">reuters.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yxl2fb/anthropic_saw_unsuccessful_hacking_attempts/">r/technology</a></p>
 <br clear="all" />
 
 ---

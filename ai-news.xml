@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>Chinese Lifestyle App Rednote Enters AI Sector with Dots Models</title>
+    <link href="https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models" rel="alternate" />
+    <id>https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models::v242</id>
+    <published>2027-01-02T07:58:00+00:00</published>
+    <updated>2027-01-02T07:58:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models">scmp.com</a> | <a href="https://huggingface.co/dots-studio/dots3-note-prev">huggingface.co</a></small></p><hr/><p>Chinese lifestyle and shopping platform Rednote, known domestically as Xiaohongshu, has entered the global artificial intelligence sector. Through its Dots Studio division, the company has released open-source AI models, including the dots3-note preview, which have quietly accumulated millions of downloads on Hugging Face.</p><p>Rather than competing directly on frontier benchmark performance, Rednote is positioning its technology as practical tools tailored for everyday life and long-horizon agent tasks. The company offers a smaller model variant free through an official application programming interface, broadening its presence in the domestic and international artificial intelligence markets.</p><hr/><small>2 Jan 2027, 16:43 UTC | #31650 | t68</small>]]></content>
+  </entry>
+  <entry>
     <title>Chinese Man Uses ChatGPT to Escape Cambodian Scam Compound</title>
     <link href="https://apnews.com/article/ai-scams-scam-compound-cambodia-trafficking-518b7dad9009e992d5f9df55733250d1" rel="alternate" />
     <id>https://apnews.com/article/ai-scams-scam-compound-cambodia-trafficking-518b7dad9009e992d5f9df55733250d1::v242</id>
