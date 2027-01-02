@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>FMJ-Software Releases Awave Studio v13.0</h2>
+<a name="story-31634"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fawmain.1773337690.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>FMJ-Software has released Awave Studio version 13.0, a major update to its audio file editor and format converter for sampled instruments. The new version introduces extensive support for reading and writing additional file formats, including Steinberg HALion VST3 programs, Propellerheads ReCycle slices, and various hardware sampler disk images and presets.</p><p>Additional enhancements include VST3 plug-in support for audio processing and auto-sampling, new instrument effects such as Lo-fi and Stereo width, and improved conversion routines. Tracker module songs can now be converted directly to MIDI, and multiple saving options have been updated to streamline workflow across various sampler formats.</p>
+<p>Jan 1 · <a href="https://www.kvraudio.com/news/fmj-software-releases-awave-studio-v13-0-70951?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70951">kvraudio.com</a></p>
+<br clear="all" />
+
 <h2>discoDSP Updates Discovery Pro to 9.12 and OB-Xd to 4.5</h2>
 <a name="story-31617"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fdpro912.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>discoDSP has released Discovery Pro 9.12, introducing native Nord Lead 1 and Nord Lead 2 replication engines without requiring ROM files. Simultaneously, the company updated OB-Xd to version 4.5, adding three new analog-measured waveforms to both oscillators along with improvements to filter keytrack, vibrato, and aftertouch routing.</p><p>The new Nordic engines feature dedicated panels within supported skins while maintaining compatibility with the plugin's existing modulation sequencers, gates, and effects. The OB-Xd update incorporates hardware-derived wave blending, expanded filter modeling support, and preserved compatibility for presets converted from previous version three builds across supported operating systems.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-31444"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fl1_sQM7JtQc%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>rncbc.org has released Qtractor version 1.7.2, an open-source audio and MIDI multi-track sequencer for GNU/Linux systems. The update introduces a custom theme preset manager for bundling color palettes, widget styles, and icon themes, alongside real-time multi-note highlighting in the piano-roll editor.</p><p>Additional improvements address playback stability and editing reliability. The release fixes an issue where MIDI Bank MSB select modes were ignored during playback, resolves MP3 seek positioning errors, and patches crashes related to maximizing audio clip editor windows and zooming in on short audio files.</p>
 <p>Dec 29 · <a href="https://www.kvraudio.com/news/rncbc-org-updates-qtractor-to-v1-7-2-for-linux-70894?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70894">kvraudio.com</a> | <a href="https://www.rncbc.org/drupal/node/3005">rncbc.org</a></p>
-<br clear="all" />
-
-<h2>Morphoice Releases Polymorph Polivoks Synthesizer Emulation</h2>
-<a name="story-31380"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.mydealz.de%2Fthreads%2Fraw%2FtOsp5%2F2902440_1%2Fre%2F768x768%2Fqt%2F60%2F2902440_1.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Morphoice has released Polymorph, a circuit-modeled virtual analog emulation of the Soviet Formanta Polivoks synthesizer. The plugin is available for free through December 31 through Gumroad by entering zero for the price, after which it will cost €49. It captures the raw characteristics and unique filter design of the original hardware.</p><p>Polymorph functions as a monosynth or in duophonic mode, offering both low-pass and band-pass filter modes alongside 96 factory presets with Russian interface labeling. Compatible with 64-bit Windows, macOS, and Linux systems, the plugin requires downloading the software separately from the developer's website and activating it using an emailed serial number.</p>
-<p>Dec 28 · <a href="https://bedroomproducersblog.com/2026/12/28/morphoice-polivoks-free/">bedroomproducersblog.com</a> | <a href="https://www.morphoice.com/polymorph">morphoice.com</a></p>
 <br clear="all" />
 
 ---
