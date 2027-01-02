@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>404 Media Highlights Notable Scientific Studies from 2026</h2>
+<a name="story-31655"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F0f%2F76%2F0f76b548-bc58-4f25-abc3-3f5ebca07da4%2Fcontent%2Fimages%2F2026%2F12%2Fdata-src-image-ef35cbe8-f662-4d77-9abb-96776664dc1d-1.jpeg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Becky Ferreira's year-end review for 404 Media highlights seven overlooked scientific studies published in 2026 across biology, astronomy, and archaeology. The curated collection features unconventional research topics, ranging from cross-species animal interactions resembling pet-keeping to new geochemical analyses of comet samples and ancient Neanderthal growth rates.</p><p>Additional studies covered in the feature examine the origins of Uranus and Neptune's moons using James Webb Space Telescope data, pre-Columbian communal salt production practices in Honduras, and legal frameworks proposing the 'Restocene' as a new epoch of human responsibility for nature restoration.</p>
+<p>Jan 2 · <a href="https://www.404media.co/heres-all-the-best-undersung-science-from-2026/">404media.co</a></p>
+<br clear="all" />
+
 <h2>Dan Wang Publishes 2026 Annual Letter</h2>
 <a name="story-31644"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-2-f.scribdassets.com%2Fimg%2Fdocument%2F903598495%2Foriginal%2Fe7df24c2cf%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Writer Dan Wang published his annual letter, reflecting on artificial intelligence, personal privacy, and human agency. The piece discusses his participation in an ETH Zurich study where an AI agent compiled a detailed dossier on him, highlighting how easily models aggregate public information and recognize distinctive writing styles.</p><p>Drawing parallels to Eugen Weber's history of rural modernization in France and James C. Scott's concepts of state evasion in Zomia, Wang argues that individuals should adopt peasant-like tactics of resistance and noncompliance against digital surveillance and the handover of personal power to AI systems.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-31431"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcarboncredits.com%2Fwp-content%2Fuploads%2F2025%2F02%2FNuScale-SMR-power-plant-view-1024x637.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Nuclear startups are increasingly scaling up the capacity of their small modular reactors, driven by the physical advantages of larger systems and specific demands from energy-intensive users like data centers. Companies such as Oklo, Holtec, NuScale, and X-energy have all expanded their planned reactor outputs since initial designs.</p><p>While the original premise of small modular reactors relied on factory mass manufacturing to lower costs, developers are discovering that larger designs and multi-reactor facilities reduce infrastructure and staffing expenses per megawatt. This trend mirrors historical shifts in the nuclear industry, raising questions about whether SMRs can maintain their projected economic advantages.</p>
 <p>Dec 29 · <a href="https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/">techcrunch.com</a></p>
-<br clear="all" />
-
-<h2>DeepSeek Engineer Liu Shengyu Reflects on AI Kernel Development and Future</h2>
-<a name="story-31440"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHSOcGEub0AAbMcT%3Fformat%3Dwebp%26name%3Dlarge&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>DeepSeek kernel optimization researcher Liu Shengyu published a year-end reflection examining how rapidly advancing artificial intelligence is transforming his work. He discusses the paradoxical reality of training AI to write kernels, automating his own specialized role, while warning of geopolitical risks and corporate monopolies shaping the global AI landscape.</p><p>Liu rejects the fatalistic "Big Sleep Theory," arguing that active human participation remains necessary to drive foundation models forward. Choosing to stay at DeepSeek, he emphasizes his hope that open-source AI improvements will genuinely elevate ordinary living standards rather than centralize unchecked power among closed-source Western competitors.</p>
-<p>Dec 29 · <a href="https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer">fredgao.com</a> | <a href="https://news.ycombinator.com/item?id=51093131">hacker news</a></p>
 <br clear="all" />
 
 ---
