@@ -3,9 +3,18 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2027-01-02T00:21:00+00:00</updated>
+  <updated>2027-01-02T01:52:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
+  <entry>
+    <title>Armin Ronacher on Why AI Agents Do Not Hallucinate in Loops</title>
+    <link href="https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/" rel="alternate" />
+    <id>https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/::v242</id>
+    <published>2027-01-01T18:11:00+00:00</published>
+    <updated>2027-01-01T18:11:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmachinelearningmastery.com%2Fwp-content%2Fuploads%2F2026%2F04%2Fbala-context-engineering.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/">lucumr.pocoo.org</a> | <a href="https://lobste.rs/s/y8xygr/agents_don_t_hallucinate">lobsters</a></small></p><hr/><p>Software engineer Armin Ronacher argues that large language models excel at in-context learning when placed in agent loops. Rather than preventing solutions, incorrect model outputs act as wasted tokens that are corrected by error messages from tools and compilers, allowing agents to successfully navigate unfamiliar environments.</p><p>Demonstrating this capability, Ronacher shows how an AI agent successfully reverse-engineered an unknown compiled programming language from its binary alone within minutes. By making guesses and using compiler feedback to narrow down syntax rules, the agent generated accurate documentation and valid example programs without prior training data.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmachinelearningmastery.com%2Fwp-content%2Fuploads%2F2026%2F04%2Fbala-context-engineering.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Jan 2027, 01:52 UTC | #31638</small>]]></content>
+  </entry>
   <entry>
     <title>Analysis Compares Claude Models' Willingness to Implement User Tracking for Distillation Prevention</title>
     <link href="https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking" rel="alternate" />
@@ -83,9 +92,9 @@
     <link href="https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/" rel="alternate" />
     <id>https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/::v242</id>
     <published>2026-12-31T19:28:00+00:00</published>
-    <updated>2027-01-02T00:21:00+00:00</updated>
+    <updated>2027-01-02T01:52:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fbinaryverseai.com%2Fwp-content%2Fuploads%2F2026%2F10%2Fquasi-riemann-hypothesis-7-8-claim-feature.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/">techcrunch.com</a> | <a href="https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html">nytimes.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yy3yb4/is_ai_generating_new_ideas_even_skeptics_now_say/">r/technology</a> | <a href="https://news.ycombinator.com/item?id=50867875">hacker news</a></small></p><hr/><p>OpenAI recently deployed specialized AI agents that used a blend of mathematics and computer science called tensor geometry to tackle major problems, including algebra challenges and the Riemann hypothesis. This development followed a competing claim by an Anthropic researcher using Claude software just weeks earlier.</p><p>Top mathematicians admit they do not yet fully understand these novel approaches, highlighting rapid progress in artificial intelligence. Although these systems are beginning to construct new theories, experts emphasize that humans still formulate the underlying questions, and empirical testing in physical sciences will present greater hurdles.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fbinaryverseai.com%2Fwp-content%2Fuploads%2F2026%2F10%2Fquasi-riemann-hypothesis-7-8-claim-feature.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Jan 2027, 00:35 UTC | #31584 | t50</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/">techcrunch.com</a> | <a href="https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html">nytimes.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yy3yb4/is_ai_generating_new_ideas_even_skeptics_now_say/">r/technology</a> | <a href="https://news.ycombinator.com/item?id=50867875">hacker news</a></small></p><hr/><p>OpenAI recently deployed specialized AI agents that used a blend of mathematics and computer science called tensor geometry to tackle major problems, including algebra challenges and the Riemann hypothesis. This development followed a competing claim by an Anthropic researcher using Claude software just weeks earlier.</p><p>Top mathematicians admit they do not yet fully understand these novel approaches, highlighting rapid progress in artificial intelligence. Although these systems are beginning to construct new theories, experts emphasize that humans still formulate the underlying questions, and empirical testing in physical sciences will present greater hurdles.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fbinaryverseai.com%2Fwp-content%2Fuploads%2F2026%2F10%2Fquasi-riemann-hypothesis-7-8-claim-feature.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Jan 2027, 00:35 UTC | #31584 | t55</small>]]></content>
   </entry>
   <entry>
     <title>TechCrunch Publishes Running List of Discontinued AI Startups and Projects</title>

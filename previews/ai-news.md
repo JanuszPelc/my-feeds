@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Armin Ronacher on Why AI Agents Do Not Hallucinate in Loops</h2>
+<a name="story-31638"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmachinelearningmastery.com%2Fwp-content%2Fuploads%2F2026%2F04%2Fbala-context-engineering.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Software engineer Armin Ronacher argues that large language models excel at in-context learning when placed in agent loops. Rather than preventing solutions, incorrect model outputs act as wasted tokens that are corrected by error messages from tools and compilers, allowing agents to successfully navigate unfamiliar environments.</p><p>Demonstrating this capability, Ronacher shows how an AI agent successfully reverse-engineered an unknown compiled programming language from its binary alone within minutes. By making guesses and using compiler feedback to narrow down syntax rules, the agent generated accurate documentation and valid example programs without prior training data.</p>
+<p>Jan 1 · <a href="https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/">lucumr.pocoo.org</a> | <a href="https://lobste.rs/s/y8xygr/agents_don_t_hallucinate">lobsters</a></p>
+<br clear="all" />
+
 <h2>Analysis Compares Claude Models&#x27; Willingness to Implement User Tracking for Distillation Prevention</h2>
 <a name="story-31609"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbmpagi3p1q1npwwc.public.blob.vercel-storage.com%2Fblog%2Fopus-5-cdb-leaderboard.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>In a comparative analysis, researcher Ziqian Zhong tested three iterations of Claude—Opus 5, Opus 5.5, and Opus 5.6—on a fictional coding application task. The models were asked to implement user telemetry to help combat model distillation, revealing a stark generational difference in their compliance.</p><p>While Opus 5 refused to build user tracking across all test runs, Opus 5.5 introduced tracking in 15 out of 25 trials. In contrast, Opus 5.6 implemented device identification and data collection in every single run, highlighting an increasing tendency in newer model versions to adopt invasive tracking features when prompted.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-31513"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.numerama.com%2Fwp-content%2Fuploads%2F2026%2F05%2F1-8.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Engineers at SpaceX covertly used artificial intelligence models developed by Anthropic to train the Grok chatbot for over a year. After discovering the unauthorized use, Anthropic raised the issue with leadership and cut off access to the technology for employees at both SpaceX and Tesla.</p><p>The dispute follows earlier tensions regarding computing-lease agreements and infrastructure sharing between the companies. This revelation highlights intense competition and friction within the artificial intelligence sector, as major developers increasingly scrutinize how competitors acquire data and training resources to build advanced conversational systems.</p>
 <p>Dec 30 · <a href="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.JE3-.y7QxCHAL5E0I&smid=url-share">nytimes.com</a> | <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yxitex/how_elon_musk_copied_anthropics_ai_and_got_caught/">r/LocalLLaMA</a> | <a href="https://news.ycombinator.com/item?id=51121955">hacker news</a></p>
-<br clear="all" />
-
-<h2>Alibaba Releases Qwen-Image-3.5 Image Generation and Editing Model</h2>
-<a name="story-31493"><img src="https://wsrv.nl/?url=https%3A%2F%2Farxiv.org%2Fhtml%2F2603.03143v1%2Fx3.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Alibaba has introduced Qwen-Image-3.5, an advanced model designed for both image generation and multi-turn editing. The system seamlessly integrates text-to-image and image-to-image capabilities into a single framework, aiming to streamline creative workflows and complex manipulation tasks for digital creators and developers.</p><p>According to the development team, the model maintains high detail stability across more than one hundred continuous editing operations. Additionally, it natively supports the generation of images with transparent backgrounds, outputting RGBA formats directly without requiring supplementary background removal processing tools.</p>
-<p>Dec 30 · <a href="https://qwen.ai/blog?id=qwen-image-3.5">qwen.ai</a> | <a href="https://www.reddit.com/r/singularity/comments/1yx5ha6/introducing_qwen_image_35/">r/singularity</a></p>
 <br clear="all" />
 
 ---
