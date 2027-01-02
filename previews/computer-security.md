@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>HexaCluster Releases pg_statement_rollback v1.7 for PostgreSQL</h2>
+<a name="story-31646"><img src="https://wsrv.nl/?url=https%3A%2F%2Fopengraph.githubassets.com%2Fbd1d0f210060844d0f92ea623131f6bd7c5c1059f278b8a3af0b726b82bec4a5%2Fdarold%2Fpg_statement_rollbackv2&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>HexaCluster has released version 1.7 of pg_statement_rollback, a PostgreSQL extension that introduces server-side transaction management with statement-level rollback capabilities. The new update immediately addresses critical security vulnerabilities, including potential server crashes that could be triggered by any unprivileged user and silent data loss issues affecting successful statements.</p><p>The release resolves specific backend crashes related to partition pruning functions and SET TRANSACTION commands executed within DO blocks. It also fixes bugs where changes were improperly discarded after automatic savepoints, planner errors, or COMMIT AND CHAIN commands. Users must install the updated library to secure their databases.</p>
+<p>Jan 1 · <a href="https://www.postgresql.org/about/news/pg_statement_rollback-v17-has-been-released-3509/">postgresql.org</a> | <a href="https://github.com/HexaCluster/pg_statement_rollback/releases/tag/v1.7">github.com</a> | <a href="https://lobste.rs/s/kffs8c/pg_statement_rollback_v1_7_has_been">lobsters</a></p>
+<br clear="all" />
+
 <h2>Plaud Discloses Security Incident Exposing User Recordings and AI Summaries</h2>
 <a name="story-31625"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.squaredtech.co%2Fwp-content%2Fuploads%2F2026%2F02%2FPlaud-Note-2-1024x447.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>AI notetaking company Plaud has disclosed a recent cybersecurity incident affecting a subset of its customers, revealing that unauthorized actors accessed certain audio recordings, transcriptions, and AI-generated summaries. The security breach was discovered on December 15 and impacted a limited portion of the company's AWS cloud storage infrastructure.</p><p>Plaud stated that the unauthorized access has been fully remediated and that affected users are currently being notified via email. Although the firm has found no evidence of data misuse, it is providing ninety days of free membership to impacted personal and team workspaces as a gesture of goodwill.</p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <h2>NIST Accelerates Post-Quantum Cryptography Migration Timelines</h2>
 <p>NIST has accelerated its migration timeline for post-quantum cryptography, establishing rigorous new deadlines to phase out quantum-vulnerable public-key algorithms. Citing recent cryptanalytic advances and Executive Order 14412, the updated guidelines supersede previous transition documents and urge organizations to quickly adopt approved post-quantum standards.</p><p>Under the revised schedule, elliptic-curve cryptography on curves smaller than 384 bits is already deprecated and will be disallowed after December 2027. Larger curves and RSA algorithms face deprecation at the end of 2028, with all quantum-vulnerable public-key algorithms planned for general disallowance by December 2032.</p>
 <p>Dec 30 · <a href="https://csrc.nist.gov/projects/crypto-transitions">csrc.nist.gov</a> | <a href="https://news.ycombinator.com/item?id=51125724">hacker news</a></p>
-<br clear="all" />
-
-<h2>Troomi Wireless Parent Portal API Flaws Exposed Sensitive Child Device Data</h2>
-<a name="story-31546"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpentester.ca%2Fassets%2Fimages%2Fblogs%2Ftroomi%2Fprivesc-roleid.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Security researcher Kae disclosed severe broken object-level authorization vulnerabilities in the Troomi Wireless parent portal API. The systemic flaws allowed any authenticated user to access, modify, or control accounts and children's devices, including call logs, contacts, and real-time settings without ownership verification.</p><p>Additional vulnerabilities permitted privilege escalation to administrator roles, exfiltration of user data, and the potential distribution of malware by replacing system application binaries. Although Troomi addressed the authorization issues following disclosure, the company did not notify affected users or implement a formal bug bounty program.</p>
-<p>Dec 30 · <a href="https://pentester.ca/blog/troomi">pentester.ca</a> | <a href="https://lobste.rs/s/li5lgt/troomi_wireless_military_grade_security">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51108351">hacker news</a></p>
 <br clear="all" />
 
 ---

@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>HexaCluster Releases pg_statement_rollback v1.7 for PostgreSQL</title>
+    <link href="https://www.postgresql.org/about/news/pg_statement_rollback-v17-has-been-released-3509/" rel="alternate" />
+    <id>https://www.postgresql.org/about/news/pg_statement_rollback-v17-has-been-released-3509/::v242</id>
+    <published>2027-01-01T20:23:00+00:00</published>
+    <updated>2027-01-01T20:23:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fopengraph.githubassets.com%2Fbd1d0f210060844d0f92ea623131f6bd7c5c1059f278b8a3af0b726b82bec4a5%2Fdarold%2Fpg_statement_rollbackv2&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.postgresql.org/about/news/pg_statement_rollback-v17-has-been-released-3509/">postgresql.org</a> | <a href="https://github.com/HexaCluster/pg_statement_rollback/releases/tag/v1.7">github.com</a> | <a href="https://lobste.rs/s/kffs8c/pg_statement_rollback_v1_7_has_been">lobsters</a></small></p><hr/><p>HexaCluster has released version 1.7 of pg_statement_rollback, a PostgreSQL extension that introduces server-side transaction management with statement-level rollback capabilities. The new update immediately addresses critical security vulnerabilities, including potential server crashes that could be triggered by any unprivileged user and silent data loss issues affecting successful statements.</p><p>The release resolves specific backend crashes related to partition pruning functions and SET TRANSACTION commands executed within DO blocks. It also fixes bugs where changes were improperly discarded after automatic savepoints, planner errors, or COMMIT AND CHAIN commands. Users must install the updated library to secure their databases.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fopengraph.githubassets.com%2Fbd1d0f210060844d0f92ea623131f6bd7c5c1059f278b8a3af0b726b82bec4a5%2Fdarold%2Fpg_statement_rollbackv2&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Jan 2027, 04:39 UTC | #31646</small>]]></content>
+  </entry>
+  <entry>
     <title>Plaud Discloses Security Incident Exposing User Recordings and AI Summaries</title>
     <link href="https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/" rel="alternate" />
     <id>https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/::v242</id>
