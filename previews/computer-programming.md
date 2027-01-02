@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Eli Bendersky Publishes Introduction to Dependent Types in Lean 4</h2>
+<p>Eli Bendersky presents an introductory overview of dependent types using the Lean 4 programming language and proof assistant. The post demonstrates how encoding values like sequence lengths directly into types enables the compiler to catch invalid operations, such as mismatched sequence zipping or out-of-bounds indexing, at compile time.</p><p>By allowing types to depend on values, Lean extends static guarantees beyond traditional generics, handling runtime-determined dimensions and complex mathematical invariants like matrix nullspaces. The article also touches on the Curry-Howard correspondence, illustrating how propositions and correctness proofs are verified before being erased during compilation.</p>
+<p>Jan 1 · <a href="https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/">eli.thegreenplace.net</a> | <a href="https://lobste.rs/s/qnnvqr/lean_introduction_dependent_types">lobsters</a></p>
+<br clear="all" />
+
 <h2>Codemanship: App Store Data Suggests Software Demand, Not Supply, Is the Bottleneck</h2>
 <a name="story-31643"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcodemanship.wordpress.com%2Fwp-content%2Fuploads%2F2026%2F08%2Fscreenshot-2026-06-05-074629.png%3Fw%3D799&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An essay arguing that app store data undermines the long-held assumption that software development suffers from a supply-side bottleneck. Citing Futigo's app store analysis, new app submissions have roughly doubled while downloads have barely moved, implying that user attention — a finite pool — has been the real constraint on value creation.</p><p>The author contends faster code generation and LLMs cannot manufacture demand, and questions whether 2027 will bring less time spent building agents and "AI factories" that serve nobody, and more effort identifying unmet user needs. The Futigo data reportedly shows new apps doubled to about 560,000 in H1 2026 while downloads rose only 2% to 17.6 billion, halving downloads per app.</p>
@@ -86,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31580"><img src="https://wsrv.nl/?url=https%3A%2F%2F100r.ca%2Fmedia%2Fcontent%2Fblog%2Fper101_063.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Devine of the Hundred Rabbits design studio details permacomputing principles in a talk transcript from Critical Signals 2025. Operating entirely from secondhand devices aboard an 1982 sailboat powered by solar panels, the studio explores how modern technology aggressively conflicts with sustainable nomadic living and ecological limits.</p><p>The framework divides permacomputing into three adaptation stages based on resource availability: frugal, salvage, and collapse computing. Emphasizing the value of absence, the presentation argues for eliminating inappropriate technologies, stopping the production of unrepairable hardware, and returning to tools that foster human independence rather than systemic dependence.</p>
 <p>Dec 31 · <a href="https://100r.co/site/permacomputing_101.html">100r.co</a> | <a href="https://lobste.rs/s/ousfca/permacomputing_101_2025">lobsters</a></p>
-<br clear="all" />
-
-<h2>Chuck Carroll Examines USB-C Compliance and Adapter Limitations</h2>
-<a name="story-31558"><img src="https://wsrv.nl/?url=https%3A%2F%2Fchuck.is%2Fusb-c%2Fshit%2520switch.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Tech blogger Chuck Carroll explores common pitfalls with USB-C implementation, highlighting issues caused by non-compliant accessories. He details a portable Ethernet switch lacking required 5.1 kΩ CC resistors that failed to power on with standard USB-C cables, requiring a USB-A connection instead.</p><p>The post also examines the specification violations of USB-C female to USB-A male adapters, which lack dual-orientation high-speed pins and can create dangerous A-to-A power loops. Additionally, Carroll notes that upgrading connections to USB 3 speeds can inadvertently trigger radio frequency interference with nearby 2.4 GHz wireless devices.</p>
-<p>Dec 31 · <a href="https://chuck.is/usb-c/">chuck.is</a> | <a href="https://news.ycombinator.com/item?id=51121362">hacker news</a></p>
 <br clear="all" />
 
 ---

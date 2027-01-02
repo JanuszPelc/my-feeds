@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>State Tech and AI Laws Take Effect Across the US in 2027</h2>
+<a name="story-31627"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.allianceforagreeneconomy.org%2Fwp-content%2Fuploads%2F2026%2F06%2FIMG_7078-1-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Several states are implementing new technology and artificial intelligence regulations addressing online mental health hazards, energy consumption, and undisclosed deepfakes. These rules introduce bans on algorithmic social media feeds for minors, mandate transparency frameworks for frontier AI developers, and establish strict age-gating requirements across multiple jurisdictions.</p><p>Key measures include California's digital age assurance framework and data center environmental mandates, New York's restricted chatbot rules and SAFE for Kids Act, and Colorado's revised automated decision-making oversight. Meanwhile, Virginia is enforcing distinct energy rate classes for large data centers to manage regional power demands.</p>
+<p>Jan 1 · <a href="https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027">theverge.com</a></p>
+<br clear="all" />
+
 <h2>Hakeem Jeffries Calls for Pause on Advanced AI Model Development</h2>
 <a name="story-31621"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.rawstory.com%2Fmedia-library%2Fhouse-minority-leader-hakeem-jeffries.jpg%3Fid%3D33727676%26width%3D1200%26height%3D866&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Incoming House Speaker Hakeem Jeffries has called for a temporary pause on advanced artificial intelligence model development. In a recent interview with the Financial Times, he emphasized that legislative priorities must center on ensuring the safety of humanity and the American people before further powerful models are deployed.</p><p>This position aligns with broader Democratic legislative proposals focusing on comprehensive artificial intelligence governance. These proposed frameworks advocate for mandatory independent safety evaluations, rigorous time-bound reviews, and strict controls allowing developers to slow down or halt systems that pose severe risks to the public.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-31490"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.cnn.com%2Fapi%2Fv1%2Fimages%2Fstellar%2Fprod%2F240325200900-npw-musk-starlink-russia.jpg%3Fc%3D16x9%26q%3Dw_1280%2Cc_fill&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Russia warned SpaceX founder Elon Musk in late summer that the company's Starlink satellites would become legitimate military targets if Ukraine continued using them for offensive strikes behind front lines. The warning highlights the growing geopolitical influence and vulnerability of commercial satellite networks in modern warfare.</p><p>As the dominant provider of satellite internet, SpaceX has frequently navigated complex diplomatic and military pressures since the war began. Musk has occasionally clashed with the Pentagon and world leaders while maintaining vital communication infrastructure for Ukrainian forces across the conflict zone.</p>
 <p>Dec 30 · <a href="https://www.wsj.com/world/elon-musk-superpower-ukraine-3e9fbe8a?st=12Z5cV">wsj.com</a></p>
-<br clear="all" />
-
-<h2>FT: Gate of the Era, Seller of ~$400M in Smuggled Nvidia B200s, Is Building an AI Business in China</h2>
-<a name="story-31478"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.tweaktown.com%2Fnews%2F1%2F0%2F106623_60_nvidia-gb200-ai-servers-being-smuggled-into-china-even-though-they-weigh-two-tons.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>According to the Financial Times, Gate of the Era — an Anhui-based reseller that moved roughly $400 million of restricted Nvidia B200 chips into China — is converting its profits and accumulated compute into legitimate operations, developing proprietary AI software and running a data center offering cloud services. The piece uses the company's corporate ties to trace how smuggled-chip vendors are attempting to become ordinary technology firms.</p><p>The report extends earlier FT reporting that at least $1 billion of Nvidia AI processors entered China in the months after Washington tightened export controls. It situates the trade within China's broader AI buildout, noting that intermediaries and third-party data center operators form the supply chain, and citing analysis on why smuggling the most advanced chips remains difficult to police.</p>
-<p>Dec 30 · <a href="https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31">ft.com</a></p>
 <br clear="all" />
 
 ---
