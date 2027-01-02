@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>How Windows 3.1 Used VGA Latches to Draw Window Outlines</title>
+    <link href="https://www.vidarholen.net/contents/blog/vga-latches/" rel="alternate" />
+    <id>https://www.vidarholen.net/contents/blog/vga-latches/::v242</id>
+    <published>2027-01-02T12:06:00+00:00</published>
+    <updated>2027-01-02T12:06:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.vidarholen.net%2Fcontents%2Fblog%2Fimg%2Fvga-latches%2Fwin311_dragndrop.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.vidarholen.net/contents/blog/vga-latches/">vidarholen.net</a> | <a href="https://lobste.rs/s/l2ci2i/how_why_windows_3_1_used_vga_latches_draw">lobsters</a></small></p><hr/><p>In the early 1990s, Windows 3.1 drew ghostly outlines of windows when dragging them across the screen to optimize performance. Because the operating system lacked modern off-screen compositing and relied on slow ISA buses connected to planar VGA graphics cards, redrawing windows directly on the framebuffer was excessively slow.</p><p>To accelerate outline rendering, developers leveraged hardware latches built into VGA chipsets. By combining a single read operation to load the latches with an XOR function select and an x86 instruction, the system could invert pixel bits across all four memory planes simultaneously without requiring cumbersome pixel backups or multiple reads.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.vidarholen.net%2Fcontents%2Fblog%2Fimg%2Fvga-latches%2Fwin311_dragndrop.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Jan 2027, 17:54 UTC | #31661</small>]]></content>
+  </entry>
+  <entry>
     <title>Critique Examines Benchmarks and Claims of Blood Programming Language</title>
     <link href="https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1" rel="alternate" />
     <id>https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1::v242</id>

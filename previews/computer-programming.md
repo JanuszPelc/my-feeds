@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>How Windows 3.1 Used VGA Latches to Draw Window Outlines</h2>
+<a name="story-31661"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.vidarholen.net%2Fcontents%2Fblog%2Fimg%2Fvga-latches%2Fwin311_dragndrop.gif&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>In the early 1990s, Windows 3.1 drew ghostly outlines of windows when dragging them across the screen to optimize performance. Because the operating system lacked modern off-screen compositing and relied on slow ISA buses connected to planar VGA graphics cards, redrawing windows directly on the framebuffer was excessively slow.</p><p>To accelerate outline rendering, developers leveraged hardware latches built into VGA chipsets. By combining a single read operation to load the latches with an XOR function select and an x86 instruction, the system could invert pixel bits across all four memory planes simultaneously without requiring cumbersome pixel backups or multiple reads.</p>
+<p>Jan 2 · <a href="https://www.vidarholen.net/contents/blog/vga-latches/">vidarholen.net</a> | <a href="https://lobste.rs/s/l2ci2i/how_why_windows_3_1_used_vga_latches_draw">lobsters</a></p>
+<br clear="all" />
+
 <h2>Critique Examines Benchmarks and Claims of Blood Programming Language</h2>
 <a name="story-31660"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.afengblog.com%2Fuploads%2F2027%2F01%2F45c0ec0e2f9bd97f0f146c75.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>A software developer has published a critical analysis examining the performance and feature claims made in the promotional video for Blood, a newly introduced programming language marketed toward AI agent workflows. The review tests multiple core benchmarks presented in the launch materials against actual repository code and third-party measurements.</p><p>The investigation reveals that several prominent performance advantages, such as speedups over libghostty and ripgrep, rely on flawed comparison configurations, outdated baselines, or algorithms adapted from unrelated libraries rather than inherent language characteristics. The findings highlight persistent discrepancies between marketing narratives and reproducible technical metrics in emerging agentic programming tools.</p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31601"><img src="https://wsrv.nl/?url=https%3A%2F%2Fbernsteinbear.com%2Fassets%2Fimg%2Flean-imp-0.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Max Bernstein explores the mechanics of proof assistants by building a minimalist proof checker in OCaml based on the simply-typed lambda calculus. Treating types as theorems and expressions as proofs, the implementation demonstrates how formal verification corresponds directly to type checking.</p><p>The project walks through defining propositions and implications, writing a type inference function using typing rules, and implementing a small tactics layer modeled after Lean's proof language. By stripping away complex syntax and internal machinery, the project provides a clearer mental model for how interactive theorem provers operate under the hood.</p>
 <p>Dec 31 · <a href="https://bernsteinbear.com/blog/tiny-proof/">bernsteinbear.com</a> | <a href="https://lobste.rs/s/yapdmp/building_tiny_proof_checker">lobsters</a></p>
-<br clear="all" />
-
-<h2>Robert Lillack Proposes Sending HTML Email by Default</h2>
-<a name="story-31593"><img src="https://wsrv.nl/?url=https%3A%2F%2Fsnov.io%2Fblog%2Fwp-content%2Fuploads%2F2020%2F10%2FCopy-of-Plain-text-emails.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Software developer Robert Lillack argues that outdated technical strictures demanding plain-text email wrapped at 72 characters no longer fit modern communication habits. He contends that clean, structured HTML should become the default format for email messages, with plain text reserved strictly for backwards compatibility.</p><p>Criticizing legacy restrictions still enforced by technical mailing lists and command-line clients, Lillack emphasizes that modern hardware and mobile devices automatically handle reflowing text and structural elements. To demonstrate practical viability, he highlights terminal-based mail clients that natively render HTML without external filters or security risks.</p>
-<p>Dec 31 · <a href="https://roblillack.net/write-html-email">roblillack.net</a> | <a href="https://lobste.rs/s/xgv2np/i_send_html_email_you_probably_should_too">lobsters</a></p>
 <br clear="all" />
 
 ---
