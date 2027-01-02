@@ -3,7 +3,7 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2027-01-02T07:22:00+00:00</updated>
+  <updated>2027-01-02T10:38:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
@@ -19,9 +19,9 @@
     <link href="https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/" rel="alternate" />
     <id>https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/::v242</id>
     <published>2027-01-01T18:57:00+00:00</published>
-    <updated>2027-01-02T07:22:00+00:00</updated>
+    <updated>2027-01-02T10:38:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fcodemanship.wordpress.com%2Fwp-content%2Fuploads%2F2026%2F08%2Fscreenshot-2026-06-05-074629.png%3Fw%3D799&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/">codemanship.wordpress.com</a> | <a href="https://news.ycombinator.com/item?id=51147917">hacker news</a></small></p><hr/><p>An essay arguing that app store data undermines the long-held assumption that software development suffers from a supply-side bottleneck. Citing Futigo's app store analysis, new app submissions have roughly doubled while downloads have barely moved, implying that user attention — a finite pool — has been the real constraint on value creation.</p><p>The author contends faster code generation and LLMs cannot manufacture demand, and questions whether 2027 will bring less time spent building agents and "AI factories" that serve nobody, and more effort identifying unmet user needs. The Futigo data reportedly shows new apps doubled to about 560,000 in H1 2026 while downloads rose only 2% to 17.6 billion, halving downloads per app.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcodemanship.wordpress.com%2Fwp-content%2Fuploads%2F2026%2F08%2Fscreenshot-2026-06-05-074629.png%3Fw%3D799&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Jan 2027, 03:19 UTC | #31643 | h40</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/">codemanship.wordpress.com</a> | <a href="https://news.ycombinator.com/item?id=51147917">hacker news</a></small></p><hr/><p>An essay arguing that app store data undermines the long-held assumption that software development suffers from a supply-side bottleneck. Citing Futigo's app store analysis, new app submissions have roughly doubled while downloads have barely moved, implying that user attention — a finite pool — has been the real constraint on value creation.</p><p>The author contends faster code generation and LLMs cannot manufacture demand, and questions whether 2027 will bring less time spent building agents and "AI factories" that serve nobody, and more effort identifying unmet user needs. The Futigo data reportedly shows new apps doubled to about 560,000 in H1 2026 while downloads rose only 2% to 17.6 billion, halving downloads per app.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fcodemanship.wordpress.com%2Fwp-content%2Fuploads%2F2026%2F08%2Fscreenshot-2026-06-05-074629.png%3Fw%3D799&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Jan 2027, 03:19 UTC | #31643 | h45</small>]]></content>
   </entry>
   <entry>
     <title>Implementing a Lisp Interpreter in SQL</title>
