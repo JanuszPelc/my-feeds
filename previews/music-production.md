@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml
 ```
 
+<h2>Dystopian Waves Releases Ledger MIDI Plugin</h2>
+<a name="story-31653"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fledger-midi-full-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Dystopian Waves has released Ledger MIDI, a plugin designed to help music producers browse, organize, analyze, and preview large collections of MIDI files. It features automated indexing that categorizes files by key, scale, tempo, chord progressions, and other musical attributes without manual tagging.</p><p>The software includes smart search filters, an interactive piano roll with A-B slicing, scale-locking tools, duplicate detection, and a built-in audition engine with instrument presets. Compatible with Windows and macOS in VST3, AU, and standalone formats, it is currently available at an introductory price.</p>
+<p>Jan 1 · <a href="https://www.kvraudio.com/news/dystopian-waves-releases-ledger-midi-70952?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70952">kvraudio.com</a> | <a href="https://dystopianwaves.gumroad.com/l/pledgermidi">dystopianwaves.gumroad.com</a></p>
+<br clear="all" />
+
 <h2>FMJ-Software Releases Awave Studio v13.0</h2>
 <a name="story-31634"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fawmain.1773337690.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>FMJ-Software has released Awave Studio version 13.0, a major update to its audio file editor and format converter for sampled instruments. The new version introduces extensive support for reading and writing additional file formats, including Steinberg HALion VST3 programs, Propellerheads ReCycle slices, and various hardware sampler disk images and presets.</p><p>Additional enhancements include VST3 plug-in support for audio processing and auto-sampling, new instrument effects such as Lo-fi and Stereo width, and improved conversion routines. Tracker module songs can now be converted directly to MIDI, and multiple saving options have been updated to streamline workflow across various sampler formats.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xm
 <a name="story-31473"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fdemo-compressor-720p.1798122933.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>APU Software has released version 7.0.1 of its comprehensive Loudness Series, encompassing plugins like Loudness Sync, Loudness Leveler, TrueGain, and Loudness Limiter. This update introduces numerous bug fixes, performance improvements, and workflow enhancements across both standalone applications and ARA-compatible plugin versions.</p><p>Key updates feature a completely redesigned user interface with new light and dark themes, sharper histograms, and flexible preset management. Additionally, the release addresses ARA processing stability, enables faster source reads, improves Ableton Live 13 Beta support, and adds safer batch export options with duplicate checking.</p>
 <p>Dec 30 · <a href="https://www.kvraudio.com/news/apu-software-updates-loudness-series-to-v7-0-1-70901?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70901">kvraudio.com</a> | <a href="https://apu.software/release-notes/">apu.software</a></p>
-<br clear="all" />
-
-<h2>rncbc.org Releases Qtractor v1.7.2 for Linux</h2>
-<a name="story-31444"><img src="https://wsrv.nl/?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fl1_sQM7JtQc%2Fmaxresdefault.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>rncbc.org has released Qtractor version 1.7.2, an open-source audio and MIDI multi-track sequencer for GNU/Linux systems. The update introduces a custom theme preset manager for bundling color palettes, widget styles, and icon themes, alongside real-time multi-note highlighting in the piano-roll editor.</p><p>Additional improvements address playback stability and editing reliability. The release fixes an issue where MIDI Bank MSB select modes were ignored during playback, resolves MP3 seek positioning errors, and patches crashes related to maximizing audio clip editor windows and zooming in on short audio files.</p>
-<p>Dec 29 · <a href="https://www.kvraudio.com/news/rncbc-org-updates-qtractor-to-v1-7-2-for-linux-70894?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70894">kvraudio.com</a> | <a href="https://www.rncbc.org/drupal/node/3005">rncbc.org</a></p>
 <br clear="all" />
 
 ---

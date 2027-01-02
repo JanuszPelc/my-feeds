@@ -3,9 +3,18 @@
   <title>music-production</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/music-production.xml</id>
-  <updated>2027-01-01T23:47:00+00:00</updated>
+  <updated>2027-01-01T23:55:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/music-production.png?v=285-75-50</logo>
+  <entry>
+    <title>Dystopian Waves Releases Ledger MIDI Plugin</title>
+    <link href="https://www.kvraudio.com/news/dystopian-waves-releases-ledger-midi-70952?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70952" rel="alternate" />
+    <id>https://www.kvraudio.com/news/dystopian-waves-releases-ledger-midi-70952?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70952::v242</id>
+    <published>2027-01-01T23:55:00+00:00</published>
+    <updated>2027-01-01T23:55:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fledger-midi-full-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.kvraudio.com/news/dystopian-waves-releases-ledger-midi-70952?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70952">kvraudio.com</a> | <a href="https://dystopianwaves.gumroad.com/l/pledgermidi">dystopianwaves.gumroad.com</a></small></p><hr/><p>Dystopian Waves has released Ledger MIDI, a plugin designed to help music producers browse, organize, analyze, and preview large collections of MIDI files. It features automated indexing that categorizes files by key, scale, tempo, chord progressions, and other musical attributes without manual tagging.</p><p>The software includes smart search filters, an interactive piano roll with A-B slicing, scale-locking tools, duplicate detection, and a built-in audition engine with instrument presets. Compatible with Windows and macOS in VST3, AU, and standalone formats, it is currently available at an introductory price.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic.kvraudio.com%2Fi%2Fb%2Fledger-midi-full-2.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Jan 2027, 08:38 UTC | #31653</small>]]></content>
+  </entry>
   <entry>
     <title>FMJ-Software Releases Awave Studio v13.0</title>
     <link href="https://www.kvraudio.com/news/fmj-software-releases-awave-studio-v13-0-70951?utm_source=kvrnewsfeed&amp;utm_medium=rssfeed&amp;utm_campaign=rss&amp;utm_content=70951" rel="alternate" />
