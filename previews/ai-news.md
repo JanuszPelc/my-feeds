@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Chinese Man Uses ChatGPT to Escape Cambodian Scam Compound</h2>
+<a name="story-31639"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHa3wpvxXIAE6zha%3Fformat%3Djpg%26name%3Dlarge&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Trapped inside a forced-labor scam compound in Cambodia where he faced being sold for thousands of dollars, a Chinese man turned to ChatGPT for assistance. The artificial intelligence chatbot guided him through drafting messages, securing contact information, and safely reaching out to international agencies and Western media outlets.</p><p>The incident highlights the unconventional ways victims of human trafficking exploit digital tools to seek rescue from heavily guarded cyber-fraud operations in Southeast Asia. Investigations into his logs reveal how artificial intelligence can serve as a vital lifeline for individuals isolated inside criminal compounds with limited access to outside help.</p>
+<p>Jan 2 · <a href="https://apnews.com/article/ai-scams-scam-compound-cambodia-trafficking-518b7dad9009e992d5f9df55733250d1">apnews.com</a></p>
+<br clear="all" />
+
 <h2>Arcee AI Releases Neo-Flash and Neo-Lite Base Models</h2>
 <p>Arcee AI released Neo-Flash-Base and Neo-Lite-Base, two ultra-sparse mixture-of-experts pre-trained language models featuring extreme expert sparsity ratios of 144x and 128x respectively. Neo-Lite-Base spans 206 billion parameters and was trained on 65 trillion tokens, while Neo-Flash-Base utilizes a looped transformer architecture with 426 billion total parameters.</p><p>The models introduce architectural innovations such as layer looping to double effective depth, native long-context capabilities up to 512K tokens, and specialized synthetic data pipelines. These advancements deliver significant compute efficiency gains, enabling improved math, reasoning, and agentic coding performance while keeping active parameters low per token pass.</p>
 <p>Jan 1 · <a href="https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base">arcee.ai</a></p>
@@ -89,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-31522"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.cointribune.com%2Fapp%2Fuploads%2F2025%2F01%2Fbitcoin-crypto-14.jpg%3Fnowebp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic detected and successfully blocked several unauthorized attempts to breach its systems around the same time as a security incident disclosed by Google. A source familiar with the matter stated that the intrusion attempts closely resembled those faced by Google, though no company systems were successfully compromised.</p><p>Preliminary evaluations indicate that nothing was stolen during the targeted operations, and core assets including source code, customer data, and AI model weights remained entirely unaffected. The incidents highlight a broader pattern of cyber threats directed at major artificial intelligence companies operating advanced foundational models.</p>
 <p>Dec 30 · <a href="https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/">reuters.com</a> | <a href="https://www.reddit.com/r/technology/comments/1yxl2fb/anthropic_saw_unsuccessful_hacking_attempts/">r/technology</a></p>
-<br clear="all" />
-
-<h2>Shrooms.md GitHub Repository Offers Psychedelic-Themed Prompting Skill for AI Agents</h2>
-<a name="story-31539"><img src="https://wsrv.nl/?url=https%3A%2F%2F0.academia-photos.com%2Fattachment_thumbnails%2F88294765%2Fmini_magick20220705-19516-g38ktt.png%3F1657048727&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Shrooms.md is an MIT-licensed skill designed for AI agents that recontextualizes their prompts to stimulate creative problem-solving when models become stuck in repetitive loops. Users can invoke the tool through various command-line dosing options ranging from light tasks to heroic sessions.</p><p>Drawing humorous inspiration from mid-twentieth-century research on psychedelics and creative problem-solving, the project provides a structured mixture of almanac data and classic texts to help clear out uninspired agent outputs and encourage novel ideation during prolonged development workflows.</p>
-<p>Dec 30 · <a href="https://github.com/xraymemory/shrooms.md">github.com</a> | <a href="https://news.ycombinator.com/item?id=51120843">hacker news</a></p>
 <br clear="all" />
 
 ---

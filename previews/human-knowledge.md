@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Stewart Brand, Creator of the Whole Earth Catalog, Dies at 88</h2>
+<a name="story-31654"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpreview.redd.it%2F3s7141rqhmx71.jpg%3Fwidth%3D1440%26format%3Dpjpg%26auto%3Dwebp%26s%3D8fa6e5b4083db0e47237f3e5c97107f4357cef66&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Stewart Brand, the visionary futurist, writer, and creator of the influential 1960s "Whole Earth Catalog," has died at the age of 88 in Petaluma, California. His countercultural publication famously provided generations of readers with access to tools for self-sufficiency, shaping early environmentalism and personal computing culture.</p><p>Beyond the catalog, Brand co-founded pioneering organizations including the WELL, one of the earliest online communities, and the Long Now Foundation, which advocates for long-term thinking. His diverse career also encompassed environmental advocacy, architecture writing, and efforts to preserve biodiversity through cutting-edge scientific initiatives.</p>
+<p>Jan 2 · <a href="https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html">nytimes.com</a> | <a href="https://news.ycombinator.com/item?id=51155532">hacker news</a></p>
+<br clear="all" />
+
 <h2>Investigation Finds Dow Chemical Plant Released Large Amount of 1,4-Dioxane into Mississippi River</h2>
 <a name="story-31637"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstorage.ghost.io%2Fc%2F95%2F96%2F9596ca6b-e09d-4cad-ac1c-03f11680f732%2Fcontent%2Fmedia%2F2026%2F12%2Fdhd-1_thumb.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>An investigation by Floodlight revealed that a Dow Chemical plant in Hahnville, Louisiana, unlawfully released over 40 tons of the likely carcinogen 1,4-dioxane into the air and Mississippi River in 2024. The massive toxic discharge, representing the largest reported to the EPA in decades, went publicly unnoticed for years.</p><p>Roughly a million downstream residents draw drinking water from the river, yet ordinary treatment cannot remove the toxin and Louisiana lacks water quality limits for it. Instead of penalizing the company, state environmental regulators subsequently loosened air emission restrictions for the facility, drawing criticism from researchers.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-31403"><img src="https://wsrv.nl/?url=https%3A%2F%2Fplatform.theverge.com%2Fwp-content%2Fuploads%2Fsites%2F2%2F2026%2F03%2F268393_Clawcon_HField_0001.jpg%3Fquality%3D90%26strip%3Dall%26crop%3D0%2C0%2C100%2C100%26w%3D1440&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The 40th Chaos Communication Congress is hosting a dedicated meetup for users, developers, and enthusiasts of Lobsters, the computing-focused link-sharing and discussion community. Scheduled for December 2026, the session aims to bring together community members to discuss the platform and share viewpoints.</p><p>Taking place at the Milliways Dome, the self-organized gathering will be led by community participants felixs and foxboron. The event offers an informal space for individuals interested in the site's governance, development, and collaborative culture to connect in person during the conference.</p>
 <p>Dec 28 · <a href="https://events.ccc.de/congress/2026/hub/en/event/lobsters-meetup/">events.ccc.de</a> | <a href="https://lobste.rs/s/m9biid/40c3_lobste_rs_meetup">lobsters</a></p>
-<br clear="all" />
-
-<h2>Space Agencies and Commercial Companies Focus on Human-Centered Design for 2027 Missions</h2>
-<a name="story-31383"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.theconversation.com%2Ffiles%2F778806%2Foriginal%2Ffile-20261215-77-8gfx94.jpg%3Fixlib%3Drb-4.1.1%26q%3D45%26auto%3Dformat%26w%3D754%26fit%3Dclip&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Space agencies and private aerospace companies are increasingly prioritizing human-centered design for upcoming 2027 missions. Moving beyond mere survival and basic mechanical performance, modern spacecraft engineering explicitly incorporates astronauts' physical and psychological needs to ensure crews can thrive during long-duration spaceflight operations.</p><p>Key milestones slated for 2027 include NASA's Artemis III orbital tests, Vast's Haven-1 commercial space station, and autonomous systems testing by companies like AstroForge. These developments test crucial life-support systems, private living quarters, and artificial intelligence capabilities required for future crewed journeys to the Moon, Mars, and beyond.</p>
-<p>Dec 28 · <a href="https://theconversation.com/in-2027-space-agencies-are-preparing-for-space-exploration-that-prioritizes-people-299178">theconversation.com</a></p>
 <br clear="all" />
 
 ---
