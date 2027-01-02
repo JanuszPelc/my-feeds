@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Codemanship: App Store Data Suggests Software Demand, Not Supply, Is the Bottleneck</h2>
+<a name="story-31643"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcodemanship.wordpress.com%2Fwp-content%2Fuploads%2F2026%2F08%2Fscreenshot-2026-06-05-074629.png%3Fw%3D799&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>An essay arguing that app store data undermines the long-held assumption that software development suffers from a supply-side bottleneck. Citing Futigo's app store analysis, new app submissions have roughly doubled while downloads have barely moved, implying that user attention — a finite pool — has been the real constraint on value creation.</p><p>The author contends faster code generation and LLMs cannot manufacture demand, and questions whether 2027 will bring less time spent building agents and "AI factories" that serve nobody, and more effort identifying unmet user needs. The Futigo data reportedly shows new apps doubled to about 560,000 in H1 2026 while downloads rose only 2% to 17.6 billion, halving downloads per app.</p>
+<p>Jan 1 · <a href="https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/">codemanship.wordpress.com</a> | <a href="https://news.ycombinator.com/item?id=51147917">hacker news</a></p>
+<br clear="all" />
+
 <h2>Implementing a Lisp Interpreter in SQL</h2>
 <p>Every New Year's Eve, the author publishes a technical project built entirely in pure SQL using PostgreSQL without user-defined functions or procedural languages. This year's project is a Lisp interpreter based on the Make A Lisp dialect, implemented inside a single SQL query using a recursive CTE virtual machine.</p><p>The interpreter uses JSONB to manage state, emulating a Turing machine with a stack, heap, and registers. While SQL lacks native recursive functions or memory manipulation, recursive Common Table Expressions emulate a loop that processes and evaluates nested Lisp S-expressions represented as JSONB arrays.</p>
 <p>Jan 1 · <a href="https://explainextended.com/2025/12/31/happy-new-year-17/">explainextended.com</a> | <a href="https://lobste.rs/s/zautck/lisp_interpreter_sql">lobsters</a></p>
@@ -86,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31558"><img src="https://wsrv.nl/?url=https%3A%2F%2Fchuck.is%2Fusb-c%2Fshit%2520switch.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Tech blogger Chuck Carroll explores common pitfalls with USB-C implementation, highlighting issues caused by non-compliant accessories. He details a portable Ethernet switch lacking required 5.1 kΩ CC resistors that failed to power on with standard USB-C cables, requiring a USB-A connection instead.</p><p>The post also examines the specification violations of USB-C female to USB-A male adapters, which lack dual-orientation high-speed pins and can create dangerous A-to-A power loops. Additionally, Carroll notes that upgrading connections to USB 3 speeds can inadvertently trigger radio frequency interference with nearby 2.4 GHz wireless devices.</p>
 <p>Dec 31 · <a href="https://chuck.is/usb-c/">chuck.is</a> | <a href="https://news.ycombinator.com/item?id=51121362">hacker news</a></p>
-<br clear="all" />
-
-<h2>Hugo Daniel Details Drawing 2D Signed Distance Fields as Vector Shapes</h2>
-<a name="story-31555"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhabrastorage.org%2Fgetpro%2Fhabr%2Fpost_images%2F41b%2Fad6%2F4c8%2F41bad64c88d9a859d2ba0eb3b7b437bf.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Hugo Daniel demonstrates how to implement vector drawing application concepts, such as layer hierarchies, transformations, constructive solid geometry, and strokes, directly inside fragment shaders using 2D signed distance fields. By constructing custom structures and composable functions in WGSL, developers can manipulate complex shapes fluidly without relying on traditional vertex-based geometry primitives.</p><p>The technique translates classic vector workflows into shader code, enabling operations like drawing subtracted holes with borders, blending shapes into squircles, and masking complex landscapes. Practical examples illustrate how transform matrices and premultiplied alpha compositing simplify layered animations for demoscene productions, offering powerful control over interactive graphical elements.</p>
-<p>Dec 31 · <a href="https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/">hugodaniel.com</a> | <a href="https://lobste.rs/s/erkoqx/drawing_2d_sdfs_as_if_they_were_vector">lobsters</a></p>
 <br clear="all" />
 
 ---
