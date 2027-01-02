@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>Virginia Declares State of Emergency Over Escalating Cyber Threats</h2>
+<a name="story-31619"><img src="https://wsrv.nl/?url=https%3A%2F%2Fc8.alamy.com%2Fcomp%2F2XN9BF6%2Fvirginia-counties-and-cities-political-map-commonwealth-of-virginia-a-state-in-the-southeastern-and-mid-atlantic-regions-of-the-united-states-2XN9BF6.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Virginia Governor Abigail Spanberger declared a state of emergency in response to escalating cyber threats and cyberattacks targeting state government agencies. The executive order aims to rapidly mobilize resources and strengthen defenses against sophisticated bad actors and artificial intelligence-driven disruptions affecting essential public services.</p><p>Virginia is the fifth state to take such emergency action recently, following similar declarations in Maryland, Missouri, Kansas, and Wyoming due to growing AI-powered attacks on public networks. The order activates National Guard support, authorizes emergency funding, and centralizes coordination through the Commonwealth's Cyber Center.</p>
+<p>Jan 1 · <a href="https://www.nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261">nbcnews.com</a> | <a href="https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html">governor.virginia.gov</a> | <a href="https://www.reddit.com/r/technology/comments/1yyb6si/virginia_governor_declares_state_of_emergency/">r/technology</a></p>
+<br clear="all" />
+
 <h2>President Donald Trump Signs Connected Vehicle Security Act</h2>
 <a name="story-31611"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.eenewseurope.com%2Fwp-content%2Fuploads%2F2024%2F09%2FChina-US-car-800x600-c-default.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>President Donald Trump has signed the Connected Vehicle Security Act into law, enacting a ban on imports, production, and sales of motor vehicles and automotive technology linked to China, Russia, Iran, and North Korea. The legislation imposes restrictions lasting at least fifteen years to address national security risks.</p><p>Passed with bipartisan support following final congressional approval of Senate amendments, the measure targets connected-vehicle software and hardware, including artificial intelligence systems. Industry stakeholders and lawmakers framed the restrictions as a vital safeguard against foreign surveillance and interference in domestic transportation infrastructure.</p>
@@ -90,11 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-31479"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mos.cms.futurecdn.net%2F8q3Vu9N7usYiqd7gy82hs4-2000-80.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>China accused Taiwan's leadership of betraying local interests by aligning with a United States export-control bill designed to restrict Beijing's access to advanced artificial intelligence semiconductors. Beijing explicitly warned that compliance with Washington's aggressive legislation would ultimately damage Taiwan's critical technology supply chain.</p><p>The diplomatic rebuke follows heightened tensions surrounding international semiconductor restrictions and trade policies involving the United States, China, and Taiwan. Beijing consistently maintains that these export controls disrupt global manufacturing networks and threaten regional economic stability amid ongoing geopolitical disputes regarding advanced technology development.</p>
 <p>Dec 30 · <a href="https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/">reuters.com</a></p>
-<br clear="all" />
-
-<h2>Federal Judge Rules Trump Media Truth Social Preferential Access Service Unconstitutional</h2>
-<p>A federal judge denied Trump Media &amp; Technology Group's motion to dismiss a lawsuit challenging its Truth API service, ruling that the $100,000 monthly program providing real-time access to Truth Social posts likely violates the First and Fifth Amendments by granting preferential access to official government statements.</p><p>Filed by media and transparency groups, the lawsuit argues the paid service constitutes unconstitutional government speech restrictions and self-dealing. While the judge found the plaintiffs likely to succeed on their constitutional claims, a definitive injunction barring the service requires further legal briefing on its precise scope.</p>
-<p>Dec 30 · <a href="https://variety.com/2026/digital/news/judge-rules-trump-media-preferential-truth-social-posts-unconstitutional-1236985660/">variety.com</a></p>
 <br clear="all" />
 
 ---
