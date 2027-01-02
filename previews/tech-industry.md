@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 ```
 
+<h2>US Data Center Developers Offer Cash Payments to Secure Local Support</h2>
+<p>US data center developers are increasingly offering direct cash payments, household rebates, and financial incentives to local residents to secure backing for their infrastructure projects. Companies are also hiring local liaisons and placing community advocates on payroll to persuade hesitant populations.</p><p>The strategy highlights growing community resistance and polarization surrounding massive artificial intelligence and cloud computing facilities. While some towns welcome the substantial financial windfalls, other residents view these direct monetary offers as controversial attempts to bypass rigorous local environmental and land-use reviews.</p>
+<p>Jan 1 · <a href="https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5">ft.com</a></p>
+<br clear="all" />
+
 <h2>Social Media Platforms Introduce User-Controlled Recommendation Algorithms</h2>
 <a name="story-31624"><img src="https://wsrv.nl/?url=https%3A%2F%2Ftechcrunch.com%2Fwp-content%2Fuploads%2F2026%2F06%2Fimage.jpeg%3Fw%3D680&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Social platforms like Threads, Instagram, TikTok, and Bluesky are shifting power back to users by introducing AI-driven tools that allow people to customize and train their own recommendation algorithms. Instead of a rigid, one-size-fits-all feed, users can explicitly adjust topic preferences to curate what they see.</p><p>These features range from TikTok's keyword sliders and Meta's temporary preference controls to Bluesky's open marketplace of custom feeds. By moving toward a streaming-like model, platforms aim to boost engagement while giving users granular control to filter out unwanted content and tailor their digital experiences.</p>
@@ -88,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml
 <h2>Snap Inc. Reaches Settlement With State Attorneys General Over Teen Safety</h2>
 <p>Snap Inc. agreed to a settlement with a bipartisan coalition of state attorneys general to resolve a child safety lawsuit. The company will pay hundreds of millions of dollars over eight years and implement stricter product safeguards, including enhanced parental controls, time limits, and default quiet hours for teen accounts.</p><p>The agreement follows a massive settlement by Meta earlier in the year and marks a turning point for social media platforms facing regulatory scrutiny over youth mental health. Snap's deal includes specific messaging changes, such as a default seven-day chat retention period for minors, while other tech companies face similar pending litigation.</p>
 <p>Dec 30 · <a href="https://www.axios.com/2026/12/30/snap-meta-social-media-settlement">axios.com</a> | <a href="https://www.sec.gov/Archives/edgar/data/1564408/000119312526514090/d194242d8k.htm">sec.gov</a></p>
-<br clear="all" />
-
-<h2>Intel Discusses Technology Access and Investment with Startup RosaicLabs</h2>
-<a name="story-31505"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.reuters.com%2Fresizer%2Fv2%2FTJLI5SNDBFOJPDT4FMK2F4MZJ4.jpg%3Fauth%3D29e00a6b299464ba96a6dda697f2d722cd78c5b89fb2ba5cdd132abfbc1dfc52%26height%3D1005%26width%3D1920%26quality%3D80%26smart%3Dtrue&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Intel has discussed investing in data center CPU startup RosaicLabs and plans to provide the firm with access to proprietary chip technology. The move is intended to assist the early-stage developer with its custom processor design efforts.</p><p>The arrangement involves sharing Atom-class x86 processor technology and RTL code to help the startup build custom chips. The partnership connects Intel CEO Lip-Bu Tan with a venture tied to a frequent co-investor, raising questions regarding governance and oversight.</p>
-<p>Dec 30 · <a href="https://www.theinformation.com/articles/intel-ceo-talks-startup-acquisition-help-cpu-slump">theinformation.com</a></p>
 <br clear="all" />
 
 ---

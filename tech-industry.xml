@@ -3,9 +3,17 @@
   <title>tech-industry</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-industry.xml</id>
-  <updated>2027-01-01T18:02:00+00:00</updated>
+  <updated>2027-01-01T18:05:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/tech-industry.png?v=260-75-50</logo>
+  <entry>
+    <title>US Data Center Developers Offer Cash Payments to Secure Local Support</title>
+    <link href="https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5" rel="alternate" />
+    <id>https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5::v242</id>
+    <published>2027-01-01T18:05:00+00:00</published>
+    <updated>2027-01-01T18:05:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5">ft.com</a></small></p><hr/><p>US data center developers are increasingly offering direct cash payments, household rebates, and financial incentives to local residents to secure backing for their infrastructure projects. Companies are also hiring local liaisons and placing community advocates on payroll to persuade hesitant populations.</p><p>The strategy highlights growing community resistance and polarization surrounding massive artificial intelligence and cloud computing facilities. While some towns welcome the substantial financial windfalls, other residents view these direct monetary offers as controversial attempts to bypass rigorous local environmental and land-use reviews.</p><hr/><small>2 Jan 2027, 00:05 UTC | #31616 | t61</small>]]></content>
+  </entry>
   <entry>
     <title>Social Media Platforms Introduce User-Controlled Recommendation Algorithms</title>
     <link href="https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/" rel="alternate" />
