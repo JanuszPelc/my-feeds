@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Arcee AI Releases Neo-Flash and Neo-Lite Base Models</h2>
+<p>Arcee AI released Neo-Flash-Base and Neo-Lite-Base, two ultra-sparse mixture-of-experts pre-trained language models featuring extreme expert sparsity ratios of 144x and 128x respectively. Neo-Lite-Base spans 206 billion parameters and was trained on 65 trillion tokens, while Neo-Flash-Base utilizes a looped transformer architecture with 426 billion total parameters.</p><p>The models introduce architectural innovations such as layer looping to double effective depth, native long-context capabilities up to 512K tokens, and specialized synthetic data pipelines. These advancements deliver significant compute efficiency gains, enabling improved math, reasoning, and agentic coding performance while keeping active parameters low per token pass.</p>
+<p>Jan 1 · <a href="https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base">arcee.ai</a></p>
+<br clear="all" />
+
 <h2>Microsoft Researchers Introduce TRELLIS.3 Unified 3D Generation Model</h2>
 <a name="story-31640"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdgwave.net%2Fassets%2Fuploads%2Fmicrosoft-trellis-generation-pipeline.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Microsoft Research and Tsinghua University introduce TRELLIS.3, a unified 3D generation model designed for agent-driven workflows. The system decouples model training from workflow design, enabling creators and AI agents to generate, edit, refine, and assemble 3D geometry within specified spatial regions using explicit surface displacement fields.</p><p>Built on a 3.88-billion-parameter sparse Transformer, TRELLIS.3 uses flow matching directly on unit-sphere vectors without relying on variational autoencoders. This architecture allows individual geometric operations to be chained together iteratively at inference time, supporting tasks from coarse whole-shape drafting to local outpainting and detailed surface sculpting.</p>
@@ -90,12 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-31539"><img src="https://wsrv.nl/?url=https%3A%2F%2F0.academia-photos.com%2Fattachment_thumbnails%2F88294765%2Fmini_magick20220705-19516-g38ktt.png%3F1657048727&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Shrooms.md is an MIT-licensed skill designed for AI agents that recontextualizes their prompts to stimulate creative problem-solving when models become stuck in repetitive loops. Users can invoke the tool through various command-line dosing options ranging from light tasks to heroic sessions.</p><p>Drawing humorous inspiration from mid-twentieth-century research on psychedelics and creative problem-solving, the project provides a structured mixture of almanac data and classic texts to help clear out uninspired agent outputs and encourage novel ideation during prolonged development workflows.</p>
 <p>Dec 30 · <a href="https://github.com/xraymemory/shrooms.md">github.com</a> | <a href="https://news.ycombinator.com/item?id=51120843">hacker news</a></p>
-<br clear="all" />
-
-<h2>How LLMs Work: Transformer Layers, Attention, and Next-Token Prediction Explained</h2>
-<a name="story-31537"><img src="https://wsrv.nl/?url=https%3A%2F%2Fai.nidhivichare.com%2Fimages%2Fllm.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Jonathan Huang walks through the internals of a language model using a small worked example, from token embeddings through transformer layers to next-token prediction. Each layer combines attention, which moves information between tokens, and an MLP, which processes each token independently, with outputs added back into a shared residual stream.</p><p>The attention section covers queries and keys, learned weight matrices, rotary position embeddings for word order, scaling by the square root of the head dimension, causal masking, softmax, and value/output projections, while the MLP section covers up projection, ReLU nonlinearity, and down projection. A closing comparison notes GPT-3's 12,288-dimensional embeddings and Qwen4-35B's mixture-of-experts layers.</p>
-<p>Dec 30 · <a href="https://www.jonathanlhuang.com/llms/">jonathanlhuang.com</a> | <a href="https://news.ycombinator.com/item?id=51120884">hacker news</a></p>
 <br clear="all" />
 
 ---
