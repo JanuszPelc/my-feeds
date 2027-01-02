@@ -40,7 +40,7 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml
 <h2><img src="images/ai-news.png" width="28" align="texttop" /> &nbsp;Anthropic Engineering Head Rahul Patil Apologizes for Privacy Incidents and Pledges Audits</h2>
 <a name="story-31605"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimages.news18.com%2Fibnkhabar%2Fuploads%2F2026%2F02%2FAnthropic-CTO-Rahul-Patil-2026-02-1e58662ed784d24e12b108cb16ed3265-16x9.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Anthropic engineering head Rahul Patil issued a public apology addressing two recent privacy incidents involving the company's AI systems. He acknowledged significant flaws in user privacy and anti-fraud mechanisms, including the transmission of Claude chat titles to an external anti-fraud vendor since 2024.</p><p>In response to the privacy lapses, Patil outlined corrective measures, committing to comprehensive internal and external audits of Anthropic's data collection practices and vendor relationships. The company also previously rolled back an anti-fraud test on the Claude Desktop app that drew heavy user criticism over data collection.</p>
-<p>Jan 1 · <a href="https://x.com/anthropicai/status/2138823724597948788">x.com</a></p>
+<p>Jan 1 · <a href="https://x.com/anthropicai/status/2138823724597948788">x.com</a> | <a href="https://news.ycombinator.com/item?id=51141937">hacker news</a></p>
 <br clear="all" />
 
 <h2><img src="images/ai-news.png" width="28" align="texttop" /> &nbsp;SpaceX Super Intelligence Releases Grok 5 in Beta</h2>
