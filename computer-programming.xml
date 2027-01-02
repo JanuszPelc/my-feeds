@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Thunderbolt Runtime for Bolt Programming Language Introduced</title>
+    <link href="https://sr.ht/~sircmpwn/thunderbolt/" rel="alternate" />
+    <id>https://sr.ht/~sircmpwn/thunderbolt/::v242</id>
+    <published>2027-01-02T07:55:00+00:00</published>
+    <updated>2027-01-02T07:55:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fopengraph.githubassets.com%2F2de98d308da2f861029a7f095d7bea91298f683b98ae446beedbaa7bf5332751%2Fwolfenrain%2Fbolt&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://sr.ht/~sircmpwn/thunderbolt/">sr.ht</a> | <a href="https://lobste.rs/s/kujhxj/thunderbolt_runtime_for_bolt_scripting">lobsters</a></small></p><hr/><p>Thunderbolt is an early-stage runtime designed specifically for the Bolt programming language, depending on a personal tree of the language maintained by the developer. The project documentation provides comprehensive build and installation instructions utilizing modern build systems like muon and meson for local testing.</p><p>The initiative maintains an active community discussion channel on Libera Chat under the #thunderbolt network. Developers can configure custom local test environments by populating source module paths or integrating the upstream Bolt tree as a Meson subproject to facilitate direct source compilation.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fopengraph.githubassets.com%2F2de98d308da2f861029a7f095d7bea91298f683b98ae446beedbaa7bf5332751%2Fwolfenrain%2Fbolt&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Jan 2027, 15:27 UTC | #31657</small>]]></content>
+  </entry>
+  <entry>
     <title>Krabby Rust Compiler Project Details Architecture and Lexer Updates</title>
     <link href="https://bal-e.org/speed/krabby/2027/a-busy-three-months/" rel="alternate" />
     <id>https://bal-e.org/speed/krabby/2027/a-busy-three-months/::v242</id>

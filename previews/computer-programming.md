@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Thunderbolt Runtime for Bolt Programming Language Introduced</h2>
+<a name="story-31657"><img src="https://wsrv.nl/?url=https%3A%2F%2Fopengraph.githubassets.com%2F2de98d308da2f861029a7f095d7bea91298f683b98ae446beedbaa7bf5332751%2Fwolfenrain%2Fbolt&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Thunderbolt is an early-stage runtime designed specifically for the Bolt programming language, depending on a personal tree of the language maintained by the developer. The project documentation provides comprehensive build and installation instructions utilizing modern build systems like muon and meson for local testing.</p><p>The initiative maintains an active community discussion channel on Libera Chat under the #thunderbolt network. Developers can configure custom local test environments by populating source module paths or integrating the upstream Bolt tree as a Meson subproject to facilitate direct source compilation.</p>
+<p>Jan 2 · <a href="https://sr.ht/~sircmpwn/thunderbolt/">sr.ht</a> | <a href="https://lobste.rs/s/kujhxj/thunderbolt_runtime_for_bolt_scripting">lobsters</a></p>
+<br clear="all" />
+
 <h2>Krabby Rust Compiler Project Details Architecture and Lexer Updates</h2>
 <a name="story-31656"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5612AQHFGcyAO8Ntnw%2Farticle-cover_image-shrink_720_1280%2FB56ZiUGkVGHUAM-%2F0%2F1754831414668%3Fe%3D2147483647%26v%3Dbeta%26t%3Dn9CDJ_6goVdvMD77s0A46D6bLgBY55wwf6n0-a4_Wa0&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>The Krabby Rust compiler project recently transitioned to the Capillary query-based architecture, separating query declarations from definitions to flatten the crate graph and improve build performance. Developers have also advanced the implementation of Cargo emulation, introduced lexer fuzzing foundations, and optimized token stream representations for better efficiency.</p><p>Future development plans prioritize implementing persistence within the Capillary framework, incorporating independent query versioning to unlock major compilation caching speedups. Additionally, contributors are actively working on foundational parser infrastructure, exploring lazy edition parameters, and expanding test coverage to support more robust and scalable compilation workflows.</p>
@@ -86,11 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31590"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.fasterthanli.me%2Fcontent%2Farticles%2Fwhere-to-find-me-2027%2Fmy-mastodon-account-deletion%402x~3c1d6d1920d60215.jxl&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Software developer Amos Wenger reflects on his professional transition toward building projects with artificial intelligence, which he credits with enabling complex physical simulations and personal creative work. He details his decision to delete his Mastodon account following persistent online hostility regarding his embrace of AI tools.</p><p>Wenger also shares his experiences navigating a severe medical misdiagnosis during 2026, detailing how he utilized data analysis tools to reassess his treatment after conventional psychiatric care failed. Consequently, he announces his withdrawal from the Rust community due to ideological dogma and outlines his plans for 2027.</p>
 <p>Dec 31 · <a href="https://fasterthanli.me/articles/where-to-find-me-2027">fasterthanli.me</a> | <a href="https://lobste.rs/s/k5ermq/where_find_me">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51129979">hacker news</a></p>
-<br clear="all" />
-
-<h2>Doug Moen on Open Source Limitations, Curv, and STEPS</h2>
-<p>In an interview with Alex Alejandre, programmer Doug Moen discusses the limitations of open source software, arguing that modern codebases are too complex for individual users to fully comprehend or modify. He shares his vision for a simplified, document-oriented personal computing environment inspired by Alan Kay’s STEPS project.</p><p>Moen also created Curv, a programming language for generating mathematical art and 3D-printable models using ideas from APL and K. Beyond computing, he explores consciousness and mental self-regulation through Buddhist jhana meditation techniques, drawing parallels between reprogramming one's brain and controlling software operating systems.</p>
-<p>Dec 31 · <a href="https://alexalejandre.com/interviews/doug-moen/">alexalejandre.com</a> | <a href="https://lobste.rs/s/szojpw/lobsters_interview_with_doug_moen">lobsters</a></p>
 <br clear="all" />
 
 ---
