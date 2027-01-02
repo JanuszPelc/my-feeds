@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 ```
 
+<h2>European Commission Considers Copyright Law Adjustments for AI Training Data Negotiations</h2>
+<a name="story-31649"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.factmr.com%2Fimages%2Freports%2Fai-training-data-licensing-%26-royalty-brokerage-services-market-europe-country-market-share-analysis%2C-2026-%26-2036.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The European Commission is preparing a review of the bloc's copyright legislation to enhance the bargaining power of publishers, musicians, and other rights holders. Officials aim to ensure that creators secure fair compensation and improved negotiating terms with artificial intelligence laboratories regarding the use of their content for model training.</p><p>This initiative follows mounting tension between creative industries and the tech sector over intellectual property rights. While industry groups advocate for stronger protections and mandatory remuneration frameworks, technology firms contend that rigid licensing rules could hinder innovation and competitiveness within the rapidly growing European artificial intelligence market.</p>
+<p>Jan 2 · <a href="https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0">ft.com</a></p>
+<br clear="all" />
+
 <h2>State Tech and AI Laws Take Effect Across the US in 2027</h2>
 <a name="story-31627"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.allianceforagreeneconomy.org%2Fwp-content%2Fuploads%2F2026%2F06%2FIMG_7078-1-scaled.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Several states are implementing new technology and artificial intelligence regulations addressing online mental health hazards, energy consumption, and undisclosed deepfakes. These rules introduce bans on algorithmic social media feeds for minors, mandate transparency frameworks for frontier AI developers, and establish strict age-gating requirements across multiple jurisdictions.</p><p>Key measures include California's digital age assurance framework and data center environmental mandates, New York's restricted chatbot rules and SAFE for Kids Act, and Colorado's revised automated decision-making oversight. Meanwhile, Virginia is enforcing distinct energy rate classes for large data centers to manage regional power demands.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/tech-policy.xml
 <a name="story-31518"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdzilla.com%2Fwp-content%2Fuploads%2F2026%2F03%2Fimage-200-683x1024.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>President Donald Trump signed bipartisan legislation banning prediction markets from offering financial contracts tied to terrorism, assassination, war, U.S. military operations, or an individual's death. The measure passed both the House and Senate unanimously, aiming to prevent individuals from profiting off tragedies or utilizing classified information.</p><p>Formally designated as the DEATH BETS Act, the law prohibits entities registered with the Commodity Futures Trading Commission from listing such wagers. While the agency previously possessed broad authority to restrict controversial contracts, the legislation codifies these limits and adds a specific statutory ban on death-related speculation.</p>
 <p>Dec 30 · <a href="https://www.politico.com/news/2026/12/30/trump-signs-ban-on-prediction-market-death-bets-01231024">politico.com</a></p>
-<br clear="all" />
-
-<h2>Russia Warns Elon Musk Over SpaceX Starlink Use in Ukraine</h2>
-<a name="story-31490"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.cnn.com%2Fapi%2Fv1%2Fimages%2Fstellar%2Fprod%2F240325200900-npw-musk-starlink-russia.jpg%3Fc%3D16x9%26q%3Dw_1280%2Cc_fill&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Russia warned SpaceX founder Elon Musk in late summer that the company's Starlink satellites would become legitimate military targets if Ukraine continued using them for offensive strikes behind front lines. The warning highlights the growing geopolitical influence and vulnerability of commercial satellite networks in modern warfare.</p><p>As the dominant provider of satellite internet, SpaceX has frequently navigated complex diplomatic and military pressures since the war began. Musk has occasionally clashed with the Pentagon and world leaders while maintaining vital communication infrastructure for Ukrainian forces across the conflict zone.</p>
-<p>Dec 30 · <a href="https://www.wsj.com/world/elon-musk-superpower-ukraine-3e9fbe8a?st=12Z5cV">wsj.com</a></p>
 <br clear="all" />
 
 ---
