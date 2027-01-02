@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>Researchers Demonstrate Remote Full-Chain Exploit Against Starlink User Terminal at 40C3</title>
+    <link href="https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal" rel="alternate" />
+    <id>https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal::v242</id>
+    <published>2027-01-02T12:08:00+00:00</published>
+    <updated>2027-01-02T12:08:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fpasqualepillitteri.it%2Fuploads%2Fimg%2Fnews%2Fstarlink-terminal-hack-fixed-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal">media.ccc.de</a> | <a href="https://lobste.rs/s/ju2ymr/spacex_odyssey_hacking_starlink_user">lobsters</a></small></p><hr/><p>Researchers presented a full-chain remote code execution exploit against the SpaceX Starlink user terminal at the 40C3 conference. Unlike previous methods requiring physical access via voltage glitching, this attack needs only local network access to compromise the device, defeat ASLR, and manipulate the musl mallocng allocator.</p><p>The attack chain combines firmware analysis, a remote code execution vulnerability, and a kernel exploit to escape the AppArmor sandbox and obtain root access. The presenters disclosed these findings to SpaceX, which subsequently deployed mitigations to address the vulnerabilities and secure the network infrastructure against similar threats.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fpasqualepillitteri.it%2Fuploads%2Fimg%2Fnews%2Fstarlink-terminal-hack-fixed-cover.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Jan 2027, 18:43 UTC | #31664</small>]]></content>
+  </entry>
+  <entry>
     <title>India Clears Starlink, Jio and OneWeb for Satellite Internet Services</title>
     <link href="https://www.livemint.com/technology/tech-news/india-clears-starlink-jio-and-oneweb-for-satellite-internet-services-but-spectrum-approval-is-still-pending-11798621232895.html" rel="alternate" />
     <id>https://www.livemint.com/technology/tech-news/india-clears-starlink-jio-and-oneweb-for-satellite-internet-services-but-spectrum-approval-is-still-pending-11798621232895.html::v242</id>
