@@ -3,7 +3,7 @@
   <title>computer-programming</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml</id>
-  <updated>2027-01-02T10:38:00+00:00</updated>
+  <updated>2027-01-02T13:15:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
@@ -71,9 +71,9 @@
     <link href="https://thelastshelf.org/" rel="alternate" />
     <id>https://thelastshelf.org/::v242</id>
     <published>2027-01-01T01:38:00+00:00</published>
-    <updated>2027-01-02T04:24:00+00:00</updated>
+    <updated>2027-01-02T13:15:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia.istockphoto.com%2Fid%2F1352653419%2Fvector%2Fplenty-of-books-on-the-shelves-in-blue-shadows-vector-illustration.jpg%3Fs%3D612x612%26w%3D0%26k%3D20%26c%3DoUnu4QgRV3Si1OoeVl38fBLfoXsX01NKKbcqm1-vFCU%3D&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://thelastshelf.org/">thelastshelf.org</a> | <a href="https://news.ycombinator.com/item?id=51137492">hacker news</a></small></p><hr/><p>The Last Shelf is a free, open-source application designed to help preserve digital literature by distributing books and papers across a decentralized network using BitTorrent. Users can search a catalog containing 157 million titles, select specific files to keep locally, and share them with other network participants without requiring accounts.</p><p>Operating independently from other digital repositories such as Anna's Archive and Library Genesis, the project relies exclusively on publicly available metadata and torrent lists. The application avoids hosting files directly, instead functioning solely as a catalog and peer-to-peer coordinator designed to prevent the permanent loss of vulnerable library collections.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.istockphoto.com%2Fid%2F1352653419%2Fvector%2Fplenty-of-books-on-the-shelves-in-blue-shadows-vector-illustration.jpg%3Fs%3D612x612%26w%3D0%26k%3D20%26c%3DoUnu4QgRV3Si1OoeVl38fBLfoXsX01NKKbcqm1-vFCU%3D&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Jan 2027, 13:29 UTC | #31615 | h70</small>]]></content>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://thelastshelf.org/">thelastshelf.org</a> | <a href="https://news.ycombinator.com/item?id=51137492">hacker news</a></small></p><hr/><p>The Last Shelf is a free, open-source application designed to help preserve digital literature by distributing books and papers across a decentralized network using BitTorrent. Users can search a catalog containing 157 million titles, select specific files to keep locally, and share them with other network participants without requiring accounts.</p><p>Operating independently from other digital repositories such as Anna's Archive and Library Genesis, the project relies exclusively on publicly available metadata and torrent lists. The application avoids hosting files directly, instead functioning solely as a catalog and peer-to-peer coordinator designed to prevent the permanent loss of vulnerable library collections.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.istockphoto.com%2Fid%2F1352653419%2Fvector%2Fplenty-of-books-on-the-shelves-in-blue-shadows-vector-illustration.jpg%3Fs%3D612x612%26w%3D0%26k%3D20%26c%3DoUnu4QgRV3Si1OoeVl38fBLfoXsX01NKKbcqm1-vFCU%3D&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Jan 2027, 13:29 UTC | #31615 | h75</small>]]></content>
   </entry>
   <entry>
     <title>Long-Time Mac User Switches to Fedora Linux Citing macOS Decline</title>

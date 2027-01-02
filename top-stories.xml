@@ -3,9 +3,18 @@
   <title>top-stories</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/top-stories.xml</id>
-  <updated>2027-01-02T11:19:00+00:00</updated>
+  <updated>2027-01-02T13:15:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/top-stories.png?v=340-75-50</logo>
+  <entry>
+    <title>The Last Shelf Open-Source Book Preservation App</title>
+    <link href="https://thelastshelf.org/" rel="alternate" />
+    <id>https://thelastshelf.org/::v242</id>
+    <published>2027-01-02T13:15:00+00:00</published>
+    <updated>2027-01-02T13:15:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia.istockphoto.com%2Fid%2F1352653419%2Fvector%2Fplenty-of-books-on-the-shelves-in-blue-shadows-vector-illustration.jpg%3Fs%3D612x612%26w%3D0%26k%3D20%26c%3DoUnu4QgRV3Si1OoeVl38fBLfoXsX01NKKbcqm1-vFCU%3D&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://thelastshelf.org/">thelastshelf.org</a> | <a href="https://news.ycombinator.com/item?id=51137492">hacker news</a></small></p><hr/><p>The Last Shelf is a free, open-source application designed to help preserve digital literature by distributing books and papers across a decentralized network using BitTorrent. Users can search a catalog containing 157 million titles, select specific files to keep locally, and share them with other network participants without requiring accounts.</p><p>Operating independently from other digital repositories such as Anna's Archive and Library Genesis, the project relies exclusively on publicly available metadata and torrent lists. The application avoids hosting files directly, instead functioning solely as a catalog and peer-to-peer coordinator designed to prevent the permanent loss of vulnerable library collections.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.istockphoto.com%2Fid%2F1352653419%2Fvector%2Fplenty-of-books-on-the-shelves-in-blue-shadows-vector-illustration.jpg%3Fs%3D612x612%26w%3D0%26k%3D20%26c%3DoUnu4QgRV3Si1OoeVl38fBLfoXsX01NKKbcqm1-vFCU%3D&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>1 Jan 2027, 13:29 UTC | #31615 | h75</small>]]></content>
+  </entry>
   <entry>
     <title>Hakeem Jeffries Calls for Pause on Advanced AI Model Development</title>
     <link href="https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38" rel="alternate" />
@@ -260,14 +269,5 @@
     <updated>2026-12-30T13:38:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fdevio2024-media.developers.io%2Fimage%2Fupload%2Ff_auto%2Fq_auto%2Fv1776066284%2F2026%2F04%2F13%2Fexgz2fmglwki5h4e4622.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://x.com/addyosmani/status/2137276318526148657">x.com</a> | <a href="https://www.reddit.com/r/technology/comments/1ywjifk/claude_users_erupt_over_secret_anthropic_tracking/">r/technology</a> | <a href="https://news.ycombinator.com/item?id=51097445">hacker news</a></small></p><hr/><p>Anthropic has disabled a hidden device-inspection module in the Claude Desktop application following user discoveries and criticism regarding data collection. The company stated that the component, known internally as Umber Finch, was deployed as a temporary test aimed at identifying account farms and unauthorized service resellers.</p><p>Security researchers previously found that the bundled module was capable of scanning numerous system details, sparking intense privacy backlash and malware comparisons. Anthropic clarified that the mechanism did not read user chat logs, and the company has since removed the controversial code from recent application builds.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fdevio2024-media.developers.io%2Fimage%2Fupload%2Ff_auto%2Fq_auto%2Fv1776066284%2F2026%2F04%2F13%2Fexgz2fmglwki5h4e4622.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>28 Dec 2026, 20:08 UTC | #31351 | h70,t97</small>]]></content>
-  </entry>
-  <entry>
-    <title>Singapore Charges Megaspeed in Nvidia Chip Smuggling Scandal</title>
-    <link href="https://www.bbc.com/news/articles/c6wyy9080x2mo" rel="alternate" />
-    <id>https://www.bbc.com/news/articles/c6wyy9080x2mo::v242</id>
-    <published>2026-12-28T13:15:00+00:00</published>
-    <updated>2026-12-28T16:04:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fd20ohkaloyme4g.cloudfront.net%2Fimg%2Fdocument_thumbnails%2Fea2e4866ce83fd956d66525ba0687efd%2Fthumb_1200_1553.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.bbc.com/news/articles/c6wyy9080x2mo">bbc.com</a> | <a href="https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct">police.gov.sg</a> | <a href="https://www.reddit.com/r/technology/comments/1yvk42e/singapore_charges_former_nvidia_customer/">r/technology</a></small></p><hr/><p>Singapore prosecutors charged Megaspeed International with two offences under the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act, making it the first company prosecuted anywhere over Nvidia chip diversion allegations. A convicted firm faces a fine of up to S$1m or twice the value of the criminal proceeds. Megaspeed's lawyers sought an eight-week adjournment, saying they had barely been told the charges.</p><p>The obscure Singapore cloud firm became a global story in October, when it emerged Nvidia CEO Jensen Huang had an affair with former Megaspeed executive Alice Huang, suspected by US officials of being a Chinese spy — a claim Beijing denies. Megaspeed, Southeast Asia's biggest Nvidia chip buyer, is investigated over falsely declared server purchases and is separately probed by Washington over suspected US export-control breaches.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fd20ohkaloyme4g.cloudfront.net%2Fimg%2Fdocument_thumbnails%2Fea2e4866ce83fd956d66525ba0687efd%2Fthumb_1200_1553.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>28 Dec 2026, 13:15 UTC | #31339 | t97</small>]]></content>
   </entry>
 </feed>
