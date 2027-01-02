@@ -3,7 +3,7 @@
   <title>ai-news</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml</id>
-  <updated>2027-01-02T06:25:00+00:00</updated>
+  <updated>2027-01-02T08:26:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
@@ -11,8 +11,8 @@
     <link href="https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base" rel="alternate" />
     <id>https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base::v242</id>
     <published>2027-01-01T23:52:00+00:00</published>
-    <updated>2027-01-01T23:52:00+00:00</updated>
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base">arcee.ai</a></small></p><hr/><p>Arcee AI released Neo-Flash-Base and Neo-Lite-Base, two ultra-sparse mixture-of-experts pre-trained language models featuring extreme expert sparsity ratios of 144x and 128x respectively. Neo-Lite-Base spans 206 billion parameters and was trained on 65 trillion tokens, while Neo-Flash-Base utilizes a looped transformer architecture with 426 billion total parameters.</p><p>The models introduce architectural innovations such as layer looping to double effective depth, native long-context capabilities up to 512K tokens, and specialized synthetic data pipelines. These advancements deliver significant compute efficiency gains, enabling improved math, reasoning, and agentic coding performance while keeping active parameters low per token pass.</p><hr/><small>2 Jan 2027, 06:50 UTC | #31629 | t67</small>]]></content>
+    <updated>2027-01-02T08:26:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base">arcee.ai</a></small></p><hr/><p>Arcee AI released Neo-Flash-Base and Neo-Lite-Base, two ultra-sparse mixture-of-experts pre-trained language models featuring extreme expert sparsity ratios of 144x and 128x respectively. Neo-Lite-Base spans 206 billion parameters and was trained on 65 trillion tokens, while Neo-Flash-Base utilizes a looped transformer architecture with 426 billion total parameters.</p><p>The models introduce architectural innovations such as layer looping to double effective depth, native long-context capabilities up to 512K tokens, and specialized synthetic data pipelines. These advancements deliver significant compute efficiency gains, enabling improved math, reasoning, and agentic coding performance while keeping active parameters low per token pass.</p><hr/><small>2 Jan 2027, 06:50 UTC | #31629 | t70</small>]]></content>
   </entry>
   <entry>
     <title>Microsoft Researchers Introduce TRELLIS.3 Unified 3D Generation Model</title>
