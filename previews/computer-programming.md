@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Krabby Rust Compiler Project Details Architecture and Lexer Updates</h2>
+<a name="story-31656"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5612AQHFGcyAO8Ntnw%2Farticle-cover_image-shrink_720_1280%2FB56ZiUGkVGHUAM-%2F0%2F1754831414668%3Fe%3D2147483647%26v%3Dbeta%26t%3Dn9CDJ_6goVdvMD77s0A46D6bLgBY55wwf6n0-a4_Wa0&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>The Krabby Rust compiler project recently transitioned to the Capillary query-based architecture, separating query declarations from definitions to flatten the crate graph and improve build performance. Developers have also advanced the implementation of Cargo emulation, introduced lexer fuzzing foundations, and optimized token stream representations for better efficiency.</p><p>Future development plans prioritize implementing persistence within the Capillary framework, incorporating independent query versioning to unlock major compilation caching speedups. Additionally, contributors are actively working on foundational parser infrastructure, exploring lazy edition parameters, and expanding test coverage to support more robust and scalable compilation workflows.</p>
+<p>Jan 2 · <a href="https://bal-e.org/speed/krabby/2027/a-busy-three-months/">bal-e.org</a> | <a href="https://lobste.rs/s/srglcb/busy_three_months">lobsters</a></p>
+<br clear="all" />
+
 <h2>Eli Bendersky Publishes Introduction to Dependent Types in Lean 4</h2>
 <p>Eli Bendersky presents an introductory overview of dependent types using the Lean 4 programming language and proof assistant. The post demonstrates how encoding values like sequence lengths directly into types enables the compiler to catch invalid operations, such as mismatched sequence zipping or out-of-bounds indexing, at compile time.</p><p>By allowing types to depend on values, Lean extends static guarantees beyond traditional generics, handling runtime-determined dimensions and complex mathematical invariants like matrix nullspaces. The article also touches on the Curry-Howard correspondence, illustrating how propositions and correctness proofs are verified before being erased during compilation.</p>
 <p>Jan 1 · <a href="https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/">eli.thegreenplace.net</a> | <a href="https://lobste.rs/s/qnnvqr/lean_introduction_dependent_types">lobsters</a></p>
@@ -85,12 +91,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <h2>Doug Moen on Open Source Limitations, Curv, and STEPS</h2>
 <p>In an interview with Alex Alejandre, programmer Doug Moen discusses the limitations of open source software, arguing that modern codebases are too complex for individual users to fully comprehend or modify. He shares his vision for a simplified, document-oriented personal computing environment inspired by Alan Kay’s STEPS project.</p><p>Moen also created Curv, a programming language for generating mathematical art and 3D-printable models using ideas from APL and K. Beyond computing, he explores consciousness and mental self-regulation through Buddhist jhana meditation techniques, drawing parallels between reprogramming one's brain and controlling software operating systems.</p>
 <p>Dec 31 · <a href="https://alexalejandre.com/interviews/doug-moen/">alexalejandre.com</a> | <a href="https://lobste.rs/s/szojpw/lobsters_interview_with_doug_moen">lobsters</a></p>
-<br clear="all" />
-
-<h2>Hundred Rabbits Details Permacomputing Principles</h2>
-<a name="story-31580"><img src="https://wsrv.nl/?url=https%3A%2F%2F100r.ca%2Fmedia%2Fcontent%2Fblog%2Fper101_063.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Devine of the Hundred Rabbits design studio details permacomputing principles in a talk transcript from Critical Signals 2025. Operating entirely from secondhand devices aboard an 1982 sailboat powered by solar panels, the studio explores how modern technology aggressively conflicts with sustainable nomadic living and ecological limits.</p><p>The framework divides permacomputing into three adaptation stages based on resource availability: frugal, salvage, and collapse computing. Emphasizing the value of absence, the presentation argues for eliminating inappropriate technologies, stopping the production of unrepairable hardware, and returning to tools that foster human independence rather than systemic dependence.</p>
-<p>Dec 31 · <a href="https://100r.co/site/permacomputing_101.html">100r.co</a> | <a href="https://lobste.rs/s/ousfca/permacomputing_101_2025">lobsters</a></p>
 <br clear="all" />
 
 ---

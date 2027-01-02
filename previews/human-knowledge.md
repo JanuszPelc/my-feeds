@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 ```
 
+<h2>Dan Wang Publishes 2026 Annual Letter</h2>
+<a name="story-31644"><img src="https://wsrv.nl/?url=https%3A%2F%2Fimgv2-2-f.scribdassets.com%2Fimg%2Fdocument%2F903598495%2Foriginal%2Fe7df24c2cf%2F1%3Fv%3D1&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Writer Dan Wang published his annual letter, reflecting on artificial intelligence, personal privacy, and human agency. The piece discusses his participation in an ETH Zurich study where an AI agent compiled a detailed dossier on him, highlighting how easily models aggregate public information and recognize distinctive writing styles.</p><p>Drawing parallels to Eugen Weber's history of rural modernization in France and James C. Scott's concepts of state evasion in Zomia, Wang argues that individuals should adopt peasant-like tactics of resistance and noncompliance against digital surveillance and the handover of personal power to AI systems.</p>
+<p>Jan 2 · <a href="https://danwang.co/2026-letter/">danwang.co</a> | <a href="https://news.ycombinator.com/item?id=51150548">hacker news</a></p>
+<br clear="all" />
+
 <h2>Stewart Brand, Creator of the Whole Earth Catalog, Dies at 88</h2>
 <a name="story-31654"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpreview.redd.it%2F3s7141rqhmx71.jpg%3Fwidth%3D1440%26format%3Dpjpg%26auto%3Dwebp%26s%3D8fa6e5b4083db0e47237f3e5c97107f4357cef66&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Stewart Brand, the visionary futurist, writer, and creator of the influential 1960s "Whole Earth Catalog," has died at the age of 88 in Petaluma, California. His countercultural publication famously provided generations of readers with access to tools for self-sufficiency, shaping early environmentalism and personal computing culture.</p><p>Beyond the catalog, Brand co-founded pioneering organizations including the WELL, one of the earliest online communities, and the Long Now Foundation, which advocates for long-term thinking. His diverse career also encompassed environmental advocacy, architecture writing, and efforts to preserve biodiversity through cutting-edge scientific initiatives.</p>
@@ -88,12 +94,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml
 <a name="story-31440"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FHSOcGEub0AAbMcT%3Fformat%3Dwebp%26name%3Dlarge&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>DeepSeek kernel optimization researcher Liu Shengyu published a year-end reflection examining how rapidly advancing artificial intelligence is transforming his work. He discusses the paradoxical reality of training AI to write kernels, automating his own specialized role, while warning of geopolitical risks and corporate monopolies shaping the global AI landscape.</p><p>Liu rejects the fatalistic "Big Sleep Theory," arguing that active human participation remains necessary to drive foundation models forward. Choosing to stay at DeepSeek, he emphasizes his hope that open-source AI improvements will genuinely elevate ordinary living standards rather than centralize unchecked power among closed-source Western competitors.</p>
 <p>Dec 29 · <a href="https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer">fredgao.com</a> | <a href="https://news.ycombinator.com/item?id=51093131">hacker news</a></p>
-<br clear="all" />
-
-<h2>Lobsters Community Meetup Scheduled for 40th Chaos Communication Congress</h2>
-<a name="story-31403"><img src="https://wsrv.nl/?url=https%3A%2F%2Fplatform.theverge.com%2Fwp-content%2Fuploads%2Fsites%2F2%2F2026%2F03%2F268393_Clawcon_HField_0001.jpg%3Fquality%3D90%26strip%3Dall%26crop%3D0%2C0%2C100%2C100%26w%3D1440&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>The 40th Chaos Communication Congress is hosting a dedicated meetup for users, developers, and enthusiasts of Lobsters, the computing-focused link-sharing and discussion community. Scheduled for December 2026, the session aims to bring together community members to discuss the platform and share viewpoints.</p><p>Taking place at the Milliways Dome, the self-organized gathering will be led by community participants felixs and foxboron. The event offers an informal space for individuals interested in the site's governance, development, and collaborative culture to connect in person during the conference.</p>
-<p>Dec 28 · <a href="https://events.ccc.de/congress/2026/hub/en/event/lobsters-meetup/">events.ccc.de</a> | <a href="https://lobste.rs/s/m9biid/40c3_lobste_rs_meetup">lobsters</a></p>
 <br clear="all" />
 
 ---

@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Krabby Rust Compiler Project Details Architecture and Lexer Updates</title>
+    <link href="https://bal-e.org/speed/krabby/2027/a-busy-three-months/" rel="alternate" />
+    <id>https://bal-e.org/speed/krabby/2027/a-busy-three-months/::v242</id>
+    <published>2027-01-02T06:26:00+00:00</published>
+    <updated>2027-01-02T06:26:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5612AQHFGcyAO8Ntnw%2Farticle-cover_image-shrink_720_1280%2FB56ZiUGkVGHUAM-%2F0%2F1754831414668%3Fe%3D2147483647%26v%3Dbeta%26t%3Dn9CDJ_6goVdvMD77s0A46D6bLgBY55wwf6n0-a4_Wa0&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://bal-e.org/speed/krabby/2027/a-busy-three-months/">bal-e.org</a> | <a href="https://lobste.rs/s/srglcb/busy_three_months">lobsters</a></small></p><hr/><p>The Krabby Rust compiler project recently transitioned to the Capillary query-based architecture, separating query declarations from definitions to flatten the crate graph and improve build performance. Developers have also advanced the implementation of Cargo emulation, introduced lexer fuzzing foundations, and optimized token stream representations for better efficiency.</p><p>Future development plans prioritize implementing persistence within the Capillary framework, incorporating independent query versioning to unlock major compilation caching speedups. Additionally, contributors are actively working on foundational parser infrastructure, exploring lazy edition parameters, and expanding test coverage to support more robust and scalable compilation workflows.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.licdn.com%2Fdms%2Fimage%2Fv2%2FD5612AQHFGcyAO8Ntnw%2Farticle-cover_image-shrink_720_1280%2FB56ZiUGkVGHUAM-%2F0%2F1754831414668%3Fe%3D2147483647%26v%3Dbeta%26t%3Dn9CDJ_6goVdvMD77s0A46D6bLgBY55wwf6n0-a4_Wa0&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Jan 2027, 13:56 UTC | #31656</small>]]></content>
+  </entry>
+  <entry>
     <title>Eli Bendersky Publishes Introduction to Dependent Types in Lean 4</title>
     <link href="https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/" rel="alternate" />
     <id>https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/::v242</id>
