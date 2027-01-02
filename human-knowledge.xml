@@ -3,9 +3,18 @@
   <title>human-knowledge</title>
   <link href="https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml" rel="self" type="application/atom+xml" />
   <id>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/human-knowledge.xml</id>
-  <updated>2027-01-01T15:13:00+00:00</updated>
+  <updated>2027-01-01T18:07:00+00:00</updated>
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/human-knowledge.png?v=85-75-50</logo>
+  <entry>
+    <title>Greg Epstein Argues Silicon Valley Focus on Artificial Intelligence Resembles Religion</title>
+    <link href="https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/" rel="alternate" />
+    <id>https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/::v242</id>
+    <published>2027-01-01T18:07:00+00:00</published>
+    <updated>2027-01-01T18:07:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Ftherevealer.org%2Fwp-content%2Fuploads%2F2024%2F11%2FMain-AI-image.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/">thereader.mitpress.mit.edu</a> | <a href="https://news.ycombinator.com/item?id=51147543">hacker news</a></small></p><hr/><p>Harvard and MIT humanist chaplain Greg Epstein argues that Silicon Valley's intense focus on artificial intelligence has evolved into a secular religion, complete with dogmatic belief systems, sacred texts, and intricate rituals that closely mirror traditional faiths and historical theological frameworks established over centuries.</p><p>The essay highlights specific movements like Way of the Future to demonstrate how modern techno-optimism adopts fervent religious zeal. By examining these striking parallels, the work explores the broader cultural implications of treating advanced technology as an omnipotent force capable of human salvation.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Ftherevealer.org%2Fwp-content%2Fuploads%2F2024%2F11%2FMain-AI-image.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Jan 2027, 00:21 UTC | #31636</small>]]></content>
+  </entry>
   <entry>
     <title>Bert Hubert Discusses the Decline of Serious Software Development in New Essay</title>
     <link href="https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/" rel="alternate" />
@@ -172,14 +181,5 @@
     <updated>2026-12-28T07:11:00+00:00</updated>
     <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.sierraleonemonitor.com%2Fwp-content%2Fuploads%2F2026%2F06%2FBolle-Jos-.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
     <content type="html"><![CDATA[<p><small>Links: <a href="https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country">pulitzercenter.org</a> | <a href="https://news.ycombinator.com/item?id=51072509">hacker news</a></small></p><hr/><p>Dutch fugitive and international drug kingpin Jos Leijdekkers has allegedly established a massive cocaine trafficking hub in Sierra Leone, operating openly with high-level political protection. Over recent years, Leijdekkers transformed the West African nation into a major transit route for Colombian narcotics destined for Europe.</p><p>Operating under an alias, Leijdekkers reportedly funds state infrastructure, bribes officials, and maintains close ties to the country's political elite, including President Julius Maada Bio. While international authorities increase bounties and investigate the infiltration, local officials have largely avoided addressing the deep narco-capture of the state.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.sierraleonemonitor.com%2Fwp-content%2Fuploads%2F2026%2F06%2FBolle-Jos-.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>28 Dec 2026, 01:55 UTC | #31335 | h35</small>]]></content>
-  </entry>
-  <entry>
-    <title>Josh Strange Examines Anti-Competitive Restrictions on Frontier AI Models</title>
-    <link href="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/" rel="alternate" />
-    <id>https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/::v242</id>
-    <published>2026-12-27T19:35:00+00:00</published>
-    <updated>2026-12-28T07:32:00+00:00</updated>
-    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.comet.com%2Fsite%2Fwp-content%2Fuploads%2F2025%2F07%2Fpretraining_tokens_log_plot_legend_title-1-1024x607.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
-    <content type="html"><![CDATA[<p><small>Links: <a href="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/">joshstrange.com</a> | <a href="https://news.ycombinator.com/item?id=51074546">hacker news</a></small></p><hr/><p>In a recent essay, writer Josh Strange examines how major artificial intelligence labs like Anthropic and OpenAI are implementing restrictive usage policies under the guise of safety. These new rules explicitly ban users from employing frontier models for pre-training or building competing alternatives, effectively pulling up the ladder behind them.</p><p>Strange argues that such anti-competitive measures exacerbate societal divides by concentrating powerful capabilities exclusively within large tech companies and elite partners. He warns that restricting access to advanced language models threatens technological innovation, fosters corporate and government surveillance, and ultimately endangers open-weight models as the last bastion of digital freedom.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.comet.com%2Fsite%2Fwp-content%2Fuploads%2F2025%2F07%2Fpretraining_tokens_log_plot_legend_title-1-1024x607.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>28 Dec 2026, 01:30 UTC | #31334 | h85</small>]]></content>
   </entry>
 </feed>
