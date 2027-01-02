@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>India Clears Starlink, Jio and OneWeb for Satellite Internet Services</title>
+    <link href="https://www.livemint.com/technology/tech-news/india-clears-starlink-jio-and-oneweb-for-satellite-internet-services-but-spectrum-approval-is-still-pending-11798621232895.html" rel="alternate" />
+    <id>https://www.livemint.com/technology/tech-news/india-clears-starlink-jio-and-oneweb-for-satellite-internet-services-but-spectrum-approval-is-still-pending-11798621232895.html::v242</id>
+    <published>2027-01-02T07:56:00+00:00</published>
+    <updated>2027-01-02T07:56:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fassets.telegraphindia.com%2Ftelegraph%2F2024%2FFeb%2F1707133110_new-project-10.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.livemint.com/technology/tech-news/india-clears-starlink-jio-and-oneweb-for-satellite-internet-services-but-spectrum-approval-is-still-pending-11798621232895.html">livemint.com</a></small></p><hr/><p>The Indian government has granted satellite communication licences to Starlink, Reliance Jio, and OneWeb, marking a significant regulatory milestone for satellite broadband services. However, commercial operations cannot begin immediately because the companies must still receive spectrum assignments and satisfy remaining security and technical requirements.</p><p>The Department of Telecommunications issued the Unified Licences with Global Mobile Personal Communication by Satellite authorisation following parliamentary disclosures. Meanwhile, the government is defending its decision to allocate satellite spectrum administratively rather than through auctions, citing the Telecommunications Act 2023 and international practices established by the International Telecommunication Union.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fassets.telegraphindia.com%2Ftelegraph%2F2024%2FFeb%2F1707133110_new-project-10.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Jan 2027, 15:53 UTC | #31648 | t58</small>]]></content>
+  </entry>
+  <entry>
     <title>HexaCluster Releases pg_statement_rollback v1.7 for PostgreSQL</title>
     <link href="https://www.postgresql.org/about/news/pg_statement_rollback-v17-has-been-released-3509/" rel="alternate" />
     <id>https://www.postgresql.org/about/news/pg_statement_rollback-v17-has-been-released-3509/::v242</id>
