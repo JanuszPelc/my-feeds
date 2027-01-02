@@ -8,6 +8,11 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Implementing a Lisp Interpreter in SQL</h2>
+<p>Every New Year's Eve, the author publishes a technical project built entirely in pure SQL using PostgreSQL without user-defined functions or procedural languages. This year's project is a Lisp interpreter based on the Make A Lisp dialect, implemented inside a single SQL query using a recursive CTE virtual machine.</p><p>The interpreter uses JSONB to manage state, emulating a Turing machine with a stack, heap, and registers. While SQL lacks native recursive functions or memory manipulation, recursive Common Table Expressions emulate a loop that processes and evaluates nested Lisp S-expressions represented as JSONB arrays.</p>
+<p>Jan 1 · <a href="https://explainextended.com/2025/12/31/happy-new-year-17/">explainextended.com</a> | <a href="https://lobste.rs/s/zautck/lisp_interpreter_sql">lobsters</a></p>
+<br clear="all" />
+
 <h2>Paolo Melchiorre Discusses Software Craftsmanship and Open AI</h2>
 <a name="story-31641"><img src="https://wsrv.nl/?url=https%3A%2F%2Finnoforge.sg%2Fwp-content%2Fuploads%2F2025%2F05%2Fmaxresdefault-1-2-1024x576.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Software engineer and independent consultant Paolo Melchiorre reflects on simplicity, craftsmanship, and resourcefulness in modern computing. Drawing parallels between early computing limitations and current trends, he argues that doing more with limited resources fosters genuine creativity rather than relying solely on expensive, high-powered proprietary tools.</p><p>Turning to artificial intelligence, the author advocates for a future shaped by free software values. He emphasizes the need for truly open AI models, accessible training data, and smaller, efficient systems that run on affordable hardware, reducing industry dependence on proprietary subscriptions and opaque commercial benchmarks.</p>
@@ -87,12 +92,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31555"><img src="https://wsrv.nl/?url=https%3A%2F%2Fhabrastorage.org%2Fgetpro%2Fhabr%2Fpost_images%2F41b%2Fad6%2F4c8%2F41bad64c88d9a859d2ba0eb3b7b437bf.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Hugo Daniel demonstrates how to implement vector drawing application concepts, such as layer hierarchies, transformations, constructive solid geometry, and strokes, directly inside fragment shaders using 2D signed distance fields. By constructing custom structures and composable functions in WGSL, developers can manipulate complex shapes fluidly without relying on traditional vertex-based geometry primitives.</p><p>The technique translates classic vector workflows into shader code, enabling operations like drawing subtracted holes with borders, blending shapes into squircles, and masking complex landscapes. Practical examples illustrate how transform matrices and premultiplied alpha compositing simplify layered animations for demoscene productions, offering powerful control over interactive graphical elements.</p>
 <p>Dec 31 · <a href="https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/">hugodaniel.com</a> | <a href="https://lobste.rs/s/erkoqx/drawing_2d_sdfs_as_if_they_were_vector">lobsters</a></p>
-<br clear="all" />
-
-<h2>Installing Anubis on SteamOS Using Systemd System Extensions</h2>
-<a name="story-31553"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.arstechnica.net%2Fwp-content%2Fuploads%2F2013%2F12%2Fsteamos-terminal-1152x648.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Xe Iaso outlines a method for installing the Anubis scraper-bot reverse proxy onto SteamOS without breaking its immutable file system. Because SteamOS uses a read-only root partition, standard package managers fail or leave changes vulnerable to system updates, necessitating a different approach.</p><p>The guide demonstrates utilizing systemd system extensions to layer software modifications via OverlayFS, copying an EROFS filesystem image into extension directories. It also details configuring boot-time service startup, creating custom packaging workflows, and the broader implications for managing immutable Linux environments.</p>
-<p>Dec 30 · <a href="https://xeiaso.net/blog/2026/anubis-steam-deck/">xeiaso.net</a> | <a href="https://lobste.rs/s/oycu6b/how_install_anubis_on_steamos">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51125868">hacker news</a></p>
 <br clear="all" />
 
 ---

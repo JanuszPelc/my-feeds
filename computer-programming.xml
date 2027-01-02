@@ -7,6 +7,14 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Implementing a Lisp Interpreter in SQL</title>
+    <link href="https://explainextended.com/2025/12/31/happy-new-year-17/" rel="alternate" />
+    <id>https://explainextended.com/2025/12/31/happy-new-year-17/::v242</id>
+    <published>2027-01-01T18:55:00+00:00</published>
+    <updated>2027-01-01T18:55:00+00:00</updated>
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://explainextended.com/2025/12/31/happy-new-year-17/">explainextended.com</a> | <a href="https://lobste.rs/s/zautck/lisp_interpreter_sql">lobsters</a></small></p><hr/><p>Every New Year's Eve, the author publishes a technical project built entirely in pure SQL using PostgreSQL without user-defined functions or procedural languages. This year's project is a Lisp interpreter based on the Make A Lisp dialect, implemented inside a single SQL query using a recursive CTE virtual machine.</p><p>The interpreter uses JSONB to manage state, emulating a Turing machine with a stack, heap, and registers. While SQL lacks native recursive functions or memory manipulation, recursive Common Table Expressions emulate a loop that processes and evaluates nested Lisp S-expressions represented as JSONB arrays.</p><hr/><small>2 Jan 2027, 02:55 UTC | #31642</small>]]></content>
+  </entry>
+  <entry>
     <title>Paolo Melchiorre Discusses Software Craftsmanship and Open AI</title>
     <link href="https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/" rel="alternate" />
     <id>https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/::v242</id>
