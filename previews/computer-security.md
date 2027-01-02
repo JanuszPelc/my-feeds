@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.xml
 ```
 
+<h2>Plaud Discloses Security Incident Exposing User Recordings and AI Summaries</h2>
+<a name="story-31625"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.squaredtech.co%2Fwp-content%2Fuploads%2F2026%2F02%2FPlaud-Note-2-1024x447.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>AI notetaking company Plaud has disclosed a recent cybersecurity incident affecting a subset of its customers, revealing that unauthorized actors accessed certain audio recordings, transcriptions, and AI-generated summaries. The security breach was discovered on December 15 and impacted a limited portion of the company's AWS cloud storage infrastructure.</p><p>Plaud stated that the unauthorized access has been fully remediated and that affected users are currently being notified via email. Although the firm has found no evidence of data misuse, it is providing ninety days of free membership to impacted personal and team workspaces as a gesture of goodwill.</p>
+<p>Jan 1 · <a href="https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/">engadget.com</a> | <a href="https://security.plaud.ai/notice">security.plaud.ai</a> | <a href="https://news.ycombinator.com/item?id=51140232">hacker news</a></p>
+<br clear="all" />
+
 <h2>Localhost Supports Automatic Subdomains Resolving to Loopback</h2>
 <a name="story-31631"><img src="https://wsrv.nl/?url=https%3A%2F%2Ffiles.codingninjas.in%2Farticle_images%2Fcustom-upload-1684329032-f9139580.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Localhost features built-in automatic subdomains that resolve directly to the loopback address 127.0.0.1. Developers can use any arbitrary subdomain name or multi-level nested structure without needing to manually modify the local hosts file.</p><p>Browsers treat these localhost subdomains as secure contexts even without HTTPS configuration. This behavior streamlines the local development and testing of complex multi-domain web applications and services by eliminating common setup friction.</p>
@@ -89,11 +95,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-security.x
 <a name="story-31546"><img src="https://wsrv.nl/?url=https%3A%2F%2Fpentester.ca%2Fassets%2Fimages%2Fblogs%2Ftroomi%2Fprivesc-roleid.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Security researcher Kae disclosed severe broken object-level authorization vulnerabilities in the Troomi Wireless parent portal API. The systemic flaws allowed any authenticated user to access, modify, or control accounts and children's devices, including call logs, contacts, and real-time settings without ownership verification.</p><p>Additional vulnerabilities permitted privilege escalation to administrator roles, exfiltration of user data, and the potential distribution of malware by replacing system application binaries. Although Troomi addressed the authorization issues following disclosure, the company did not notify affected users or implement a formal bug bounty program.</p>
 <p>Dec 30 · <a href="https://pentester.ca/blog/troomi">pentester.ca</a> | <a href="https://lobste.rs/s/li5lgt/troomi_wireless_military_grade_security">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51108351">hacker news</a></p>
-<br clear="all" />
-
-<h2>Techiavellian Explores Security Risks of OpenType Font Substitution and Clipboard Spoofing</h2>
-<p>OpenType font features allow embedded substitution rules that change displayed text without altering the underlying data. While recent projects utilize this capability for privacy features like PII redaction, it also enables malicious clipboard spoofing, where copied text differs from what users see on screen.</p><p>To demonstrate these security risks, a developer created a client-side WebAssembly tool called ttf.wtf to patch fonts and swap targeted strings or regular expressions. The article notes that AI coding assistants readily helped build the tool, and advises users to carefully verify text before copying and pasting.</p>
-<p>Dec 30 · <a href="https://techiavellian.com/fonts-can-do-what/">techiavellian.com</a> | <a href="https://lobste.rs/s/fzmi8w/fonts_can_do_what">lobsters</a></p>
 <br clear="all" />
 
 ---

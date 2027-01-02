@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-security.png?v=20-75-50</logo>
   <entry>
+    <title>Plaud Discloses Security Incident Exposing User Recordings and AI Summaries</title>
+    <link href="https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/" rel="alternate" />
+    <id>https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/::v242</id>
+    <published>2027-01-01T18:59:00+00:00</published>
+    <updated>2027-01-01T18:59:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fwww.squaredtech.co%2Fwp-content%2Fuploads%2F2026%2F02%2FPlaud-Note-2-1024x447.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/">engadget.com</a> | <a href="https://security.plaud.ai/notice">security.plaud.ai</a> | <a href="https://news.ycombinator.com/item?id=51140232">hacker news</a></small></p><hr/><p>AI notetaking company Plaud has disclosed a recent cybersecurity incident affecting a subset of its customers, revealing that unauthorized actors accessed certain audio recordings, transcriptions, and AI-generated summaries. The security breach was discovered on December 15 and impacted a limited portion of the company's AWS cloud storage infrastructure.</p><p>Plaud stated that the unauthorized access has been fully remediated and that affected users are currently being notified via email. Although the firm has found no evidence of data misuse, it is providing ninety days of free membership to impacted personal and team workspaces as a gesture of goodwill.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.squaredtech.co%2Fwp-content%2Fuploads%2F2026%2F02%2FPlaud-Note-2-1024x447.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Jan 2027, 04:13 UTC | #31625 | t83</small>]]></content>
+  </entry>
+  <entry>
     <title>Localhost Supports Automatic Subdomains Resolving to Loopback</title>
     <link href="https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/" rel="alternate" />
     <id>https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/::v242</id>
