@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programming.xml
 ```
 
+<h2>Paolo Melchiorre Discusses Software Craftsmanship and Open AI</h2>
+<a name="story-31641"><img src="https://wsrv.nl/?url=https%3A%2F%2Finnoforge.sg%2Fwp-content%2Fuploads%2F2025%2F05%2Fmaxresdefault-1-2-1024x576.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Software engineer and independent consultant Paolo Melchiorre reflects on simplicity, craftsmanship, and resourcefulness in modern computing. Drawing parallels between early computing limitations and current trends, he argues that doing more with limited resources fosters genuine creativity rather than relying solely on expensive, high-powered proprietary tools.</p><p>Turning to artificial intelligence, the author advocates for a future shaped by free software values. He emphasizes the need for truly open AI models, accessible training data, and smaller, efficient systems that run on affordable hardware, reducing industry dependence on proprietary subscriptions and opaque commercial benchmarks.</p>
+<p>Jan 1 · <a href="https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/">paulox.net</a> | <a href="https://lobste.rs/s/uhjlwk/doing_more_with_less_age_ai">lobsters</a></p>
+<br clear="all" />
+
 <h2>Qubes OS Releases Virtio-GPU Technical Preview</h2>
 <p>An initial public technical preview of the Qubes virtio-gpu graphics stack has been released, introducing modern desktop features like per-monitor fractional display scaling, touchpad gestures, multi-touch input, and GPU rendering. This alternative integration aims to modernize graphical workflows within the security-focused operating system.</p><p>The release is an early work-in-progress provided without guarantees of security, reliability, or performance, and is intended for testing on secondary hardware. Setup requires a development build, a Wayland session in dom0, and specific kernel configurations, with current support focused primarily on AMD and Intel integrated graphics drivers.</p>
 <p>Jan 1 · <a href="https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790">forum.qubes-os.org</a> | <a href="https://lobste.rs/s/gmvfn9/qubes_virtio_gpu_technical_preview">lobsters</a></p>
@@ -87,12 +93,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/computer-programmin
 <a name="story-31553"><img src="https://wsrv.nl/?url=https%3A%2F%2Fcdn.arstechnica.net%2Fwp-content%2Fuploads%2F2013%2F12%2Fsteamos-terminal-1152x648.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Xe Iaso outlines a method for installing the Anubis scraper-bot reverse proxy onto SteamOS without breaking its immutable file system. Because SteamOS uses a read-only root partition, standard package managers fail or leave changes vulnerable to system updates, necessitating a different approach.</p><p>The guide demonstrates utilizing systemd system extensions to layer software modifications via OverlayFS, copying an EROFS filesystem image into extension directories. It also details configuring boot-time service startup, creating custom packaging workflows, and the broader implications for managing immutable Linux environments.</p>
 <p>Dec 30 · <a href="https://xeiaso.net/blog/2026/anubis-steam-deck/">xeiaso.net</a> | <a href="https://lobste.rs/s/oycu6b/how_install_anubis_on_steamos">lobsters</a> | <a href="https://news.ycombinator.com/item?id=51125868">hacker news</a></p>
-<br clear="all" />
-
-<h2>RSS Evaluated as an Alternative Social Media Protocol for Mindful Reading</h2>
-<a name="story-31549"><img src="https://wsrv.nl/?url=https%3A%2F%2Fstatic0.howtogeekimages.com%2Fwordpress%2Fwp-content%2Fuploads%2F2025%2F07%2Frss-social-media.jpg%3F%26fit%3Dcrop%26w%3D1600%26h%3D900&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>A personal blog essay by Chrs56k argues that RSS functions as an ideal alternative social media platform, offering a slower, more deliberate pace compared to traditional corporate networks. The author contends that massive online town squares overwhelm human psychology, whereas decentralized, text-based feeds foster healthier engagement.</p><p>Highlighting RSS for its lack of intrusive notifications, real-time pings, and algorithmic acceleration, the piece compares it favorably to both mainstream corporate platforms and the Fediverse. By encouraging thoughtful responses on personal blogs rather than rapid-fire hot takes, the protocol revives an older, more intentional web culture.</p>
-<p>Dec 30 · <a href="https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html">chrs.wales</a> | <a href="https://news.ycombinator.com/item?id=51123718">hacker news</a></p>
 <br clear="all" />
 
 ---

@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/computer-programming.png?v=20-75-50</logo>
   <entry>
+    <title>Paolo Melchiorre Discusses Software Craftsmanship and Open AI</title>
+    <link href="https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/" rel="alternate" />
+    <id>https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/::v242</id>
+    <published>2027-01-01T18:21:00+00:00</published>
+    <updated>2027-01-01T18:21:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Finnoforge.sg%2Fwp-content%2Fuploads%2F2025%2F05%2Fmaxresdefault-1-2-1024x576.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/">paulox.net</a> | <a href="https://lobste.rs/s/uhjlwk/doing_more_with_less_age_ai">lobsters</a></small></p><hr/><p>Software engineer and independent consultant Paolo Melchiorre reflects on simplicity, craftsmanship, and resourcefulness in modern computing. Drawing parallels between early computing limitations and current trends, he argues that doing more with limited resources fosters genuine creativity rather than relying solely on expensive, high-powered proprietary tools.</p><p>Turning to artificial intelligence, the author advocates for a future shaped by free software values. He emphasizes the need for truly open AI models, accessible training data, and smaller, efficient systems that run on affordable hardware, reducing industry dependence on proprietary subscriptions and opaque commercial benchmarks.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Finnoforge.sg%2Fwp-content%2Fuploads%2F2025%2F05%2Fmaxresdefault-1-2-1024x576.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Jan 2027, 02:12 UTC | #31641</small>]]></content>
+  </entry>
+  <entry>
     <title>Qubes OS Releases Virtio-GPU Technical Preview</title>
     <link href="https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790" rel="alternate" />
     <id>https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790::v242</id>

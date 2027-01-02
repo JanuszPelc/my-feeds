@@ -8,6 +8,12 @@
 https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 ```
 
+<h2>Microsoft Researchers Introduce TRELLIS.3 Unified 3D Generation Model</h2>
+<a name="story-31640"><img src="https://wsrv.nl/?url=https%3A%2F%2Fdgwave.net%2Fassets%2Fuploads%2Fmicrosoft-trellis-generation-pipeline.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
+<p>Microsoft Research and Tsinghua University introduce TRELLIS.3, a unified 3D generation model designed for agent-driven workflows. The system decouples model training from workflow design, enabling creators and AI agents to generate, edit, refine, and assemble 3D geometry within specified spatial regions using explicit surface displacement fields.</p><p>Built on a 3.88-billion-parameter sparse Transformer, TRELLIS.3 uses flow matching directly on unit-sphere vectors without relying on variational autoencoders. This architecture allows individual geometric operations to be chained together iteratively at inference time, supporting tasks from coarse whole-shape drafting to local outpainting and detailed surface sculpting.</p>
+<p>Jan 1 · <a href="https://microsoft.github.io/TRELLIS.3/">microsoft.github.io</a> | <a href="https://news.ycombinator.com/item?id=51148915">hacker news</a></p>
+<br clear="all" />
+
 <h2>Armin Ronacher on Why AI Agents Do Not Hallucinate in Loops</h2>
 <a name="story-31638"><img src="https://wsrv.nl/?url=https%3A%2F%2Fmachinelearningmastery.com%2Fwp-content%2Fuploads%2F2026%2F04%2Fbala-context-engineering.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Software engineer Armin Ronacher argues that large language models excel at in-context learning when placed in agent loops. Rather than preventing solutions, incorrect model outputs act as wasted tokens that are corrected by error messages from tools and compilers, allowing agents to successfully navigate unfamiliar environments.</p><p>Demonstrating this capability, Ronacher shows how an AI agent successfully reverse-engineered an unknown compiled programming language from its binary alone within minutes. By making guesses and using compiler feedback to narrow down syntax rules, the agent generated accurate documentation and valid example programs without prior training data.</p>
@@ -90,12 +96,6 @@ https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/ai-news.xml
 <a name="story-31537"><img src="https://wsrv.nl/?url=https%3A%2F%2Fai.nidhivichare.com%2Fimages%2Fllm.png&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
 <p>Jonathan Huang walks through the internals of a language model using a small worked example, from token embeddings through transformer layers to next-token prediction. Each layer combines attention, which moves information between tokens, and an MLP, which processes each token independently, with outputs added back into a shared residual stream.</p><p>The attention section covers queries and keys, learned weight matrices, rotary position embeddings for word order, scaling by the square root of the head dimension, causal masking, softmax, and value/output projections, while the MLP section covers up projection, ReLU nonlinearity, and down projection. A closing comparison notes GPT-3's 12,288-dimensional embeddings and Qwen4-35B's mixture-of-experts layers.</p>
 <p>Dec 30 · <a href="https://www.jonathanlhuang.com/llms/">jonathanlhuang.com</a> | <a href="https://news.ycombinator.com/item?id=51120884">hacker news</a></p>
-<br clear="all" />
-
-<h2>SpaceX Used Anthropic Models to Train Grok Chatbot</h2>
-<a name="story-31513"><img src="https://wsrv.nl/?url=https%3A%2F%2Fwww.numerama.com%2Fwp-content%2Fuploads%2F2026%2F05%2F1-8.jpg&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" width="30%" align="right" /></a>
-<p>Engineers at SpaceX covertly used artificial intelligence models developed by Anthropic to train the Grok chatbot for over a year. After discovering the unauthorized use, Anthropic raised the issue with leadership and cut off access to the technology for employees at both SpaceX and Tesla.</p><p>The dispute follows earlier tensions regarding computing-lease agreements and infrastructure sharing between the companies. This revelation highlights intense competition and friction within the artificial intelligence sector, as major developers increasingly scrutinize how competitors acquire data and training resources to build advanced conversational systems.</p>
-<p>Dec 30 · <a href="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.JE3-.y7QxCHAL5E0I&smid=url-share">nytimes.com</a> | <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yxitex/how_elon_musk_copied_anthropics_ai_and_got_caught/">r/LocalLLaMA</a> | <a href="https://news.ycombinator.com/item?id=51121955">hacker news</a></p>
 <br clear="all" />
 
 ---

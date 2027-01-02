@@ -7,6 +7,15 @@
   <icon>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</icon>
   <logo>https://raw.githubusercontent.com/JanuszPelc/my-feeds/master/images/ai-news.png?v=150-67-50</logo>
   <entry>
+    <title>Microsoft Researchers Introduce TRELLIS.3 Unified 3D Generation Model</title>
+    <link href="https://microsoft.github.io/TRELLIS.3/" rel="alternate" />
+    <id>https://microsoft.github.io/TRELLIS.3/::v242</id>
+    <published>2027-01-01T18:13:00+00:00</published>
+    <updated>2027-01-01T18:13:00+00:00</updated>
+    <media:thumbnail url="https://wsrv.nl/?url=https%3A%2F%2Fdgwave.net%2Fassets%2Fuploads%2Fmicrosoft-trellis-generation-pipeline.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" />
+    <content type="html"><![CDATA[<p><small>Links: <a href="https://microsoft.github.io/TRELLIS.3/">microsoft.github.io</a> | <a href="https://news.ycombinator.com/item?id=51148915">hacker news</a></small></p><hr/><p>Microsoft Research and Tsinghua University introduce TRELLIS.3, a unified 3D generation model designed for agent-driven workflows. The system decouples model training from workflow design, enabling creators and AI agents to generate, edit, refine, and assemble 3D geometry within specified spatial regions using explicit surface displacement fields.</p><p>Built on a 3.88-billion-parameter sparse Transformer, TRELLIS.3 uses flow matching directly on unit-sphere vectors without relying on variational autoencoders. This architecture allows individual geometric operations to be chained together iteratively at inference time, supporting tasks from coarse whole-shape drafting to local outpainting and detailed surface sculpting.</p><p><img src="https://wsrv.nl/?url=https%3A%2F%2Fdgwave.net%2Fassets%2Fuploads%2Fmicrosoft-trellis-generation-pipeline.webp&amp;w=1200&amp;h=1200&amp;fit=inside&amp;we&amp;output=jpg&amp;bg=white" /></p><hr/><small>2 Jan 2027, 02:07 UTC | #31640</small>]]></content>
+  </entry>
+  <entry>
     <title>Armin Ronacher on Why AI Agents Do Not Hallucinate in Loops</title>
     <link href="https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/" rel="alternate" />
     <id>https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/::v242</id>
